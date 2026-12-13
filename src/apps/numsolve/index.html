@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NumSolve | Step-by-step maths solver for NumWorks</title>
+<meta name="description" content="Equations, derivatives, sign and variation tables: NumSolve explains every step, French curriculum, in your browser and on your NumWorks.">
+<link rel="canonical" href="https://mynumgames.com/apps/numsolve/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="alternate" hreflang="en" href="https://mynumgames.com/apps/numsolve/"><link rel="alternate" hreflang="fr" href="https://mynumgames.com/fr/apps/numsolve/"><link rel="alternate" hreflang="x-default" href="https://mynumgames.com/apps/numsolve/">
+<meta property="og:site_name" content="NumGames">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NumSolve | Step-by-step maths solver for NumWorks">
+<meta property="og:description" content="Equations, derivatives, sign and variation tables: NumSolve explains every step, French curriculum, in your browser and on your NumWorks.">
+<meta property="og:url" content="https://mynumgames.com/apps/numsolve/">
+<meta property="og:image" content="https://mynumgames.com/solve-assets/17accd5cf59e/og.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="520">
+<meta property="og:image:alt" content="NumSolve">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2224">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/handjet-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/site.css?v=848b65bf15">
+<link rel="stylesheet" href="/website/social/links.css">
+<link rel="stylesheet" href="/solve-assets/17accd5cf59e/solve.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap top-in">
+<a class="logo" href="/" aria-label="NumGames"><img src="/favicon.svg" width="26" height="31" alt=""><span>NUM<b>GAMES</b></span></a>
+<nav class="nav" aria-label="Main"><a href="/?view=games">Games</a><a href="/apps/" aria-current="page">Apps</a><a href="/?view=calc">My calculator</a><a href="/?view=calculators">Calculators</a><a href="/?view=help">Help</a></nav>
+<a class="lang" href="/fr/apps/numsolve/" hreflang="fr" lang="fr" title="Lire en français">Français</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="sv" data-numsolve data-assets="/solve-assets/17accd5cf59e/" data-study="/apps/study/" data-sync="on" data-photo="on">
+  <p class="sv-back"><a href="/apps/">Apps</a> <span aria-hidden="true">/</span> NumSolve</p>
+  <section class="sv-hero"><h1>Solve it, and see every step</h1><p class="lead">Type your exercise: NumSolve gives the answer, every step with the rule behind it, and checks the result. The same app runs on your NumWorks, offline.</p>
+    <p class="note sv-honest">The maths runs with no AI and no internet: an exact engine written by Num Games, following the methods of your class. When it can’t do something, it says so instead of guessing. Only reading a photo (if you use it) goes through an AI.</p><p class="note sv-honest"><strong>NumSolve follows the French school curriculum: its answers and explanations are in French.</strong></p></section>
+  <noscript><p class="sv-error">NumSolve needs JavaScript to calculate in your browser.</p></noscript>
+  <p class="note" id="sv-loading" role="status">Loading the engine…</p>
+  <div class="sv-workspace" id="sv-workspace" hidden>
+    <div class="sv-main">
+      <section class="sv-panel" aria-label="What you want to do">
+        <div class="sv-tabs" role="tablist" aria-label="What you want to do"><button type="button" role="tab" class="sv-tab" id="sv-tab-solve" data-mode="solve" aria-selected="true" aria-controls="sv-work">Solve</button><button type="button" role="tab" class="sv-tab" id="sv-tab-verify" data-mode="verify" aria-selected="false" aria-controls="sv-work">Check my answer</button><button type="button" role="tab" class="sv-tab" id="sv-tab-step" data-mode="step" aria-selected="false" aria-controls="sv-work">Check my steps</button><button type="button" role="tab" class="sv-tab" id="sv-tab-practice" data-mode="practice" aria-selected="false" aria-controls="sv-work">Practice</button></div>
+        <div class="sv-settings">
+          <label class="sv-field">Your class (French system)<select id="sv-level"></select></label>
+          <div class="sv-field"><span id="sv-detail-label">Detail</span><div class="sv-seg" role="group" aria-labelledby="sv-detail-label" id="sv-details"><button type="button" class="sv-chip" data-detail="0" aria-pressed="true">Essential</button><button type="button" class="sv-chip" data-detail="1" aria-pressed="false">Detailed</button><button type="button" class="sv-chip" data-detail="2" aria-pressed="false">Teacher</button></div></div>
+          <label class="sv-field">Angles<select id="sv-angle"><option value="rad">Radians</option><option value="deg">Degrees</option></select></label>
+          <label class="sv-check"><input type="checkbox" id="sv-complex"> Complex solutions (ℂ)</label>
+          <label class="sv-check"><input type="checkbox" id="sv-hints"> Learning mode: hints first</label>
+        </div>
+        <form class="sv-form" id="sv-work" autocomplete="off">
+          <div class="sv-practice" id="sv-practice" hidden>
+            <p class="note">A random exercise; write your answer, NumSolve checks it and can show the solution.</p>
+            <div class="sv-inline">
+              <label class="sv-field">Exercises<select id="sv-kind"></select></label>
+              <label class="sv-field">Difficulty<select id="sv-diff"><option value="1">Easy</option><option value="2">Medium</option><option value="3">Hard</option></select></label>
+              <button type="button" class="btn btn-2" id="sv-new">New exercise</button>
+            </div>
+            <label class="sv-check"><input type="checkbox" id="sv-adapt"> Automatic difficulty: up after 3 right in a row, down after 2 mistakes</label>
+            <p class="sv-score" id="sv-score" aria-live="polite"></p>
+          </div>
+          <label class="sv-field sv-big" for="sv-in"><span id="sv-in-label">Your exercise</span></label>
+          <input id="sv-in" class="sv-input" spellcheck="false" autocapitalize="off" placeholder="x^2-5x+6=0, deriver(x^3), signe((x-1)(x+2))…">
+          <label class="sv-field sv-big" for="sv-in2" id="sv-in2-wrap" hidden><span id="sv-in2-label"></span></label>
+          <input id="sv-in2" class="sv-input" spellcheck="false" autocapitalize="off" hidden>
+          <div class="sv-symbols" role="group" aria-label="Symbols"><button type="button" class="sv-sym" data-insert="^2">²</button><button type="button" class="sv-sym" data-insert="^">^</button><button type="button" class="sv-sym" data-insert="racine(">√</button><button type="button" class="sv-sym" data-insert="π">π</button><button type="button" class="sv-sym" data-insert="e^(">e^</button><button type="button" class="sv-sym" data-insert="ln(">ln</button><button type="button" class="sv-sym" data-insert="&lt;=">≤</button><button type="button" class="sv-sym" data-insert="&gt;=">≥</button><button type="button" class="sv-sym" data-insert="!=">≠</button><button type="button" class="sv-sym" data-insert=";">;</button><button type="button" class="sv-sym" data-insert="()">( )</button><button type="button" class="sv-sym" data-insert="abs(">|x|</button></div>
+          <p class="note sv-syntax">Type: x^2 for x², racine(x) or √x, pi or π, <= for ≤, ; between two numbers, e^x, ln(x). Commands are French words: deriver, factoriser, signe…</p>
+          <div class="sv-actions"><button type="submit" class="btn" id="sv-run">Solve</button>
+            <button type="button" class="btn btn-2" id="sv-photo-go" hidden>Read a photo</button>
+            <input type="file" id="sv-photo" accept="image/*" capture="environment" hidden></div>
+          <p class="note" id="sv-photo-note" hidden>Photograph one exercise, not your face or your name. The photo is read by an AI (Anthropic); Num Games doesn’t keep it. 20 photos a day, free account needed.</p>
+          <p class="note" id="sv-photo-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="sv-panel sv-result" id="sv-result" aria-live="polite" hidden></section>
+      <section class="sv-panel sv-more" aria-label="Going further">
+        <div class="sv-tabs sv-more-tabs" role="tablist" aria-label="Going further"><button type="button" role="tab" class="sv-tab" id="sv-more-tab-examples" data-more="examples" aria-selected="true" tabindex="0" aria-controls="sv-more-examples">Examples</button><button type="button" role="tab" class="sv-tab" id="sv-more-tab-path" data-more="path" aria-selected="false" tabindex="-1" aria-controls="sv-more-path">Progress</button><button type="button" role="tab" class="sv-tab" id="sv-more-tab-import" data-more="import" aria-selected="false" tabindex="-1" aria-controls="sv-more-import">Import</button><button type="button" role="tab" class="sv-tab" id="sv-more-tab-methods" data-more="methods" aria-selected="false" tabindex="-1" aria-controls="sv-more-methods">Methods</button><button type="button" role="tab" class="sv-tab" id="sv-more-tab-papers" data-more="papers" aria-selected="false" tabindex="-1" aria-controls="sv-more-papers" hidden>Mock papers</button></div>
+        <div class="sv-more-panel" role="tabpanel" id="sv-more-examples" aria-labelledby="sv-more-tab-examples">
+          <label class="sv-field">Chapter<select id="sv-chapter"></select></label>
+          <ul class="sv-actions-list" id="sv-actions"></ul>
+          <p class="note sv-study" id="sv-study" hidden></p>
+        </div>
+        <div class="sv-more-panel" role="tabpanel" id="sv-more-path" aria-labelledby="sv-more-tab-path" hidden>
+          <p class="note">Your progress in your class’s exercises, kept in this browser only. An exercise type is mastered after 3 right answers on Hard.</p>
+          <div id="sv-revise" aria-live="polite"></div>
+          <ol class="sv-path" id="sv-path"></ol>
+          <p class="note"><button type="button" class="sv-text-button" id="sv-path-reset">Clear my progress</button></p>
+          <div class="sv-transfer-in" id="sv-transfer-in" role="status" hidden></div>
+          <h3>On another device</h3>
+          <p class="note">The transfer link carries your settings and practice counters (not your exercises or your imported list). Open it on the other device: nothing changes until you accept.</p>
+          <p><button type="button" class="btn btn-2" id="sv-transfer">Copy a transfer link</button> <span class="note" id="sv-transfer-status" role="status"></span></p>
+          <label class="sv-check" id="sv-sync-wrap" hidden><input type="checkbox" id="sv-sync"> Sync settings and progress with my account</label>
+          <button type="button" class="btn btn-2" id="sv-sync-erase" hidden>Erase from my account</button>
+          <p class="note" id="sv-sync-status" role="status"></p>
+        </div>
+        <div class="sv-more-panel" role="tabpanel" id="sv-more-import" aria-labelledby="sv-more-tab-import" hidden>
+          <p class="note">Paste your exercises (one per line) or open a .txt file: NumSolve prepares them all, then you open them one by one. The list stays in this browser.</p>
+          <label class="sv-field" for="sv-import-text">Your exercises</label>
+          <textarea id="sv-import-text" class="sv-input sv-textarea" rows="4" spellcheck="false" placeholder="x^2-5x+6=0
+deriver(x^3-3x)
+pgcd(84;36)"></textarea>
+          <div class="sv-inline">
+            <button type="button" class="btn btn-2" id="sv-import-go">Prepare the list</button>
+            <label class="btn btn-2 sv-file">Open a .txt file<input type="file" id="sv-import-file" accept=".txt,text/plain" hidden></label>
+            <button type="button" class="sv-text-button" id="sv-import-clear" hidden>Clear the list</button>
+          </div>
+          <p class="note" id="sv-import-status" role="status"></p>
+          <ol class="sv-actions-list" id="sv-list"></ol>
+        </div>
+        <div class="sv-more-panel" role="tabpanel" id="sv-more-methods" aria-labelledby="sv-more-tab-methods" hidden>
+          <p class="note">The sheets for your class (in French). Each example opens in the solver.</p>
+          <div id="sv-methods"></div>
+        </div>
+        <div class="sv-more-panel" role="tabpanel" id="sv-more-papers" aria-labelledby="sv-more-tab-papers" hidden>
+          <p class="note">Full papers written by Num Games in the format of the French brevet or bac (in French): do them on paper, then open each question’s step-by-step correction and tick what you got right.</p>
+          <label class="sv-field">Paper<select id="sv-paper"></select></label>
+          <div id="sv-paper-body"></div>
+        </div>
+      </section>
+    </div>
+    <aside class="sv-side" aria-labelledby="sv-calc-title">
+      <section class="sv-panel sv-sticky">
+        <h2 id="sv-calc-title">On your calculator</h2>
+        <p>The same app on your NumWorks (N0110, N0115, N0120), set up for you:</p>
+        <label class="sv-field">Your class (French system)<select id="sv-c-level"></select></label>
+        <label class="sv-field">Theme<select id="sv-c-theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
+        <label class="sv-field">Angles<select id="sv-c-angle"><option value="rad">Radians</option><option value="deg">Degrees</option></select></label>
+        <label class="sv-field">Detail<select id="sv-c-detail"><option value="0">Essential</option><option value="1">Detailed</option><option value="2">Teacher</option></select></label>
+        <label class="sv-check"><input type="checkbox" id="sv-c-learn"> Learning mode: hints first</label>
+        <div class="sv-actions"><button type="button" class="btn" id="sv-send">Send to my calculator</button></div>
+        <progress id="sv-progress" max="100" value="0" hidden></progress>
+        <p class="note" id="sv-status" role="status"></p>
+        <p class="sv-error" id="sv-error" role="alert" hidden></p>
+        <p class="note" id="sv-usb-note" hidden>Sending uses the USB cable and works in Chrome or Edge on a computer.</p>
+        <p class="note">The solver here is free to use. Sending it to your calculator needs a free Num Games account.</p>
+        <ul class="sv-facts"><li>Everything is calculated on the calculator: no internet needed.</li><li>The history and any settings you change on the calculator are cleared when you leave the app: NumSolve writes nothing to its memory.</li><li>The same modes as here: solve, check, practice, chapters, methods.</li></ul>
+      </section>
+    </aside>
+  </div>
+  <section class="sv-how" aria-labelledby="sv-how-title">
+    <h2 id="sv-how-title">Good to know</h2>
+    <ul><li>NumSolve follows the French curriculum, from 6e (age 11) to university. Your class decides which methods are used: in Seconde, no discriminant.</li><li>Every step says what is done and why. Teacher mode adds the properties and conditions.</li><li>Every solution is checked: put back into the problem, or confirmed by an independent calculation. Anything not proven is marked.</li><li>In exam mode a NumWorks hides NumSolve like every added app, and you should expect to reinstall it afterwards: that is on purpose, to keep exams fair.</li></ul>
+    <p class="note">Your exercises, imported list and progress stay in your browser: the maths runs on your computer and nothing is sent. One exception, if you use it: a photo of an exercise is sent to Anthropic (Claude) to be read; we keep neither the photo nor the text, only how many photos you sent that day (2 days). A shared link contains the exercise: you choose who gets it. The “other device” link holds only your settings and counters, after the # in the address: your browser never sends that part to the site.</p>
+  </section>
+</div>
+<script type="module" src="/solve-assets/17accd5cf59e/app.mjs"></script>
+<p class="ctas"><a class="btn btn-2" href="/?view=help&amp;lang=en&amp;pip=1&amp;pip_page=app&amp;pip_app=solve">Get support</a></p>
+</main>
+<section class="contact-band" aria-labelledby="contact-h"><div class="wrap contact-in"><div><h2 id="contact-h">Questions? Partnerships? Press?</h2><p>Write to us at this address:</p></div><a class="contact-mail" href="mailto:mynumgames@gmail.com">mynumgames@gmail.com</a></div></section>
+<footer class="foot"><div class="wrap foot-in">
+<div><p class="logo-t">NUM<b>GAMES</b></p><p>Free games for NumWorks, Casio and TI.</p><p class="foot-contact"><span class="foot-h">Contact us</span>Questions, partnerships, press: <a href="mailto:mynumgames@gmail.com">mynumgames@gmail.com</a></p><div class="ng-social ng-social--footer" data-no-tr>
+    <div><p class="ng-social-title">Follow NumGames</p></div>
+    <div class="ng-social-links" role="group" aria-label="Follow NumGames"><a href="https://www.youtube.com/@mynumgames" target="_blank" rel="noopener noreferrer">YouTube<span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@numgames2" target="_blank" rel="noopener noreferrer">TikTok<span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/mynumgames/" target="_blank" rel="noopener noreferrer">Instagram<span aria-hidden="true">↗</span></a></div>
+  </div></div>
+<div><p class="foot-h">Games</p><ul><li><a href="/games/">All games</a></li><li><a href="/apps/">Apps</a></li><li><a href="/apps/maker/">NumMaker</a></li><li><a href="/apps/video/">NumVideo</a></li></ul></div>
+<div><p class="foot-h">By calculator</p><ul><li><a href="/calculators/n0110/">NumWorks N0110</a></li><li><a href="/calculators/n0115/">NumWorks N0115</a></li><li><a href="/calculators/n0120/">NumWorks N0120</a></li><li><a href="/calculators/graph35e2/">Casio Graph 35+E II</a></li><li><a href="/calculators/graph90e/">Casio Graph 90+E</a></li><li><a href="/calculators/graphmathplus/">Casio Graph Math+</a></li><li><a href="/calculators/fxcg50/">Casio fx-CG50</a></li><li><a href="/calculators/fxcg100/">Casio fx-CG100</a></li><li><a href="/calculators/fxcg10/">Casio fx-CG10</a></li><li><a href="/calculators/fxcg20/">Casio fx-CG20</a></li><li><a href="/calculators/ti84pce/">TI-84 Plus CE</a></li><li><a href="/calculators/ti84pcepython/">TI-84 Plus CE Python</a></li><li><a href="/calculators/ti83pce/">TI-83 Premium CE</a></li><li><a href="/calculators/ti84evo/">TI-84 Evo</a></li><li><a href="/calculators/tinspirecx/">TI-Nspire CX</a></li><li><a href="/calculators/tinspirecxcas/">TI-Nspire CX CAS</a></li><li><a href="/calculators/tinspirecx2/">TI-Nspire CX II</a></li><li><a href="/calculators/tinspirecx2cas/">TI-Nspire CX II CAS</a></li></ul></div>
+<div><p class="foot-h">Guides</p><ul><li><a href="/how-to-install-games-on-numworks/">How to install</a></li><li><a href="/how-to-install-a-nwa-file-on-numworks/">Install a .nwa file</a></li><li><a href="/numstore-alternative/">NumGames vs NumStore</a></li><li><a href="/numworks-exam-mode-and-games/">Exam mode</a></li><li><a href="/about/">About</a></li></ul></div>
+<div><p class="foot-h">Legal</p><ul><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/subprocessors/">Subprocessors</a></li><li><a href="/legal-notice/">Legal notice</a></li><li><a href="/privacy-choices/">Privacy choices</a></li></ul></div>
+</div><p class="wrap fine">NumGames is a fan project and is not affiliated with NumWorks. NumWorks is a trademark of NumWorks SAS. Game names belong to their owners.</p></footer>
+</body>
+</html>

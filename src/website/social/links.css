@@ -1,0 +1,52 @@
+.ng-social {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 24px;
+  color: var(--ink);
+}
+.ng-social--home, .ng-social--install, .ng-social--download {
+  padding: 14px clamp(12px, 3vw, 22px);
+  background: var(--panel);
+  border: 2px solid var(--line);
+  border-inline-start: 4px solid var(--accent-text);
+}
+.ng-social--home {
+  margin: 28px auto 0;
+}
+.ng-home-social {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 clamp(16px, 4vw, 32px);
+}
+.ng-social--install, .ng-social--download { margin-top: 16px; }
+.ng-social--footer { margin-top: 16px; }
+.ng-social-title {
+  margin: 0;
+  font: 800 25px/1 Handjet, monospace;
+}
+.ng-social--footer .ng-social-title { font-size: 21px; }
+.ng-social-message, .ng-social-status {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+.ng-social-status { flex-basis: 100%; margin: 0; }
+.ng-social-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.ng-social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 10px;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.ng-social-links a span { color: var(--accent-text); }
+.ng-social-links a:hover, .ng-social-links a:focus-visible { text-decoration: underline; }
+.ng-social-links a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }

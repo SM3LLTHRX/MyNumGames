@@ -1,0 +1,308 @@
+{
+  "version": "2026-12-05",
+  "school_year": "2026-2027",
+  "about": "NumSolve's curriculum registry: which classes see which chapters, and what each action does. The engine does not read it; the calculator app (generated chapters.h) and the web page do. Edit this file to follow a programme change, then run node apps/solve/tools/gen-curriculum.mjs. Every example is run through the engine by the tests: an action marked available or partial must answer its example.",
+  "checked": "The level each notion is attached to follows the spec's catalogue (spec §6-9), not a line-by-line reading of the official texts. A teacher should check it against the sources below before it is presented as official.",
+  "statuses": {
+    "available": "Disponible",
+    "partial": "Partiellement disponible",
+    "dev": "En développement",
+    "unavailable": "Non disponible"
+  },
+  "sources": [
+    {"id": "bo", "title": "Bulletin officiel de l'Éducation nationale (programmes publiés)", "url": "https://www.education.gouv.fr/bulletin-officiel"},
+    {"id": "eduscol", "title": "Éduscol, programmes et ressources de mathématiques", "url": "https://eduscol.education.fr/"}
+  ],
+  "groups": [
+    {"id": "college", "label": "Collège", "levels": ["6e", "5e", "4e", "3e"]},
+    {"id": "lycee", "label": "Lycée général", "levels": ["2nde", "1re-spe", "1re-tc", "tle-spe", "tle-comp", "tle-exp"]},
+    {"id": "techno", "label": "Lycée technologique", "levels": ["1re-techno", "tle-techno"]},
+    {"id": "pro", "label": "Voie professionnelle", "levels": ["pro"]},
+    {"id": "sup", "label": "Études supérieures", "levels": ["sup"]},
+    {"id": "libre", "label": "Mode libre", "levels": ["libre"]}
+  ],
+  "levels": [
+    {"id": "6e", "label": "6e", "rank": 1, "track": 0, "programme": "Programme de 6e en vigueur depuis la rentrée 2024 (cycle 3)", "source": "bo",
+     "chapters": ["calc", "arith", "prop", "geo-col", "stats"]},
+    {"id": "5e", "label": "5e", "rank": 2, "track": 0, "programme": "Nouveau programme de 5e (rentrée 2025)", "source": "bo",
+     "chapters": ["calc", "arith", "prop", "litt", "eq-col", "geo-col", "stats", "proba-col"]},
+    {"id": "4e", "label": "4e", "rank": 3, "track": 0, "programme": "Programme du cycle 4 (2020), encore applicable en 4e", "source": "bo",
+     "chapters": ["calc", "arith", "prop", "litt", "eq-col", "geo-col", "stats", "proba-col"]},
+    {"id": "3e", "label": "3e", "rank": 4, "track": 0, "programme": "Programme du cycle 4 (2020), encore applicable en 3e", "source": "bo",
+     "chapters": ["calc", "arith", "prop", "litt", "eq-col", "fonc-col", "geo-col", "stats", "proba-col", "brevet"]},
+    {"id": "2nde", "label": "Seconde", "rank": 5, "track": 0, "programme": "Programme de seconde générale et technologique (nouveau programme, voir le BO)", "source": "bo",
+     "chapters": ["calc", "litt", "eq-lyc", "fonc-2nde", "systemes", "stats", "proba-lyc", "geo-rep"]},
+    {"id": "1re-spe", "label": "1re spécialité maths", "rank": 6, "track": 1, "programme": "Programme de première, spécialité mathématiques (nouveau programme, voir le BO)", "source": "bo",
+     "chapters": ["litt", "eq-lyc", "second-degre", "derivation", "suites", "exponentielle", "trigo", "stats", "proba-lyc", "produit-scalaire", "numerique", "va"]},
+    {"id": "1re-tc", "label": "1re sans spécialité maths", "rank": 6, "track": 2, "programme": "Enseignement de mathématiques en première sans spécialité (voir le BO)", "source": "bo",
+     "chapters": ["prop", "eq-lyc", "suites", "stats"]},
+    {"id": "tle-spe", "label": "Terminale spécialité maths", "rank": 7, "track": 1, "programme": "Programme de terminale, spécialité mathématiques (programme antérieur à la réforme de 2027)", "source": "bo",
+     "chapters": ["suites", "limites", "derivation", "exponentielle", "logarithme", "trigo", "integration", "denombrement", "proba-tle", "geo-espace", "equadiff", "numerique", "va", "lois", "bac"]},
+    {"id": "tle-comp", "label": "Terminale maths complémentaires", "rank": 7, "track": 4, "programme": "Mathématiques complémentaires (programme antérieur à la réforme de 2027)", "source": "bo",
+     "chapters": ["suites", "derivation", "exponentielle", "logarithme", "integration", "proba-tle", "equadiff", "va", "stats2", "lois", "bac"]},
+    {"id": "tle-exp", "label": "Terminale maths expertes", "rank": 7, "track": 8, "programme": "Mathématiques expertes (programme antérieur à la réforme de 2027)", "source": "bo",
+     "chapters": ["arith-exp", "complexes", "matrices"]},
+    {"id": "1re-techno", "label": "1re technologique", "rank": 6, "track": 16, "programme": "Tronc commun de mathématiques de la voie technologique (voir le BO)", "source": "bo",
+     "chapters": ["prop", "eq-lyc", "second-degre", "derivation", "suites", "stats", "stats2"]},
+    {"id": "tle-techno", "label": "Terminale technologique", "rank": 7, "track": 16, "programme": "Tronc commun et enseignements de la voie technologique (voir le BO)", "source": "bo",
+     "chapters": ["prop", "suites", "derivation", "exponentielle", "logarithme", "integration", "proba-tle", "stats2"]},
+    {"id": "pro", "label": "Voie professionnelle", "rank": 5, "track": 32, "programme": "Mathématiques de la voie professionnelle (CAP, baccalauréat professionnel)", "source": "bo",
+     "chapters": ["calc", "prop", "eq-col", "fonc-col", "geo-col", "stats"]},
+    {"id": "sup", "label": "Études supérieures", "rank": 8, "track": 0, "programme": "Hors programme scolaire : premiers cycles du supérieur", "source": "eduscol",
+     "chapters": ["limites", "derivation", "integration", "fractions-sup", "denombrement", "proba-tle", "complexes", "matrices", "sommes", "equadiff", "equadiff-sup", "numerique", "dl", "geo-espace", "va", "stats2", "lois", "lois-sup", "alglin"]},
+    {"id": "libre", "label": "Mode libre", "rank": 0, "track": 0, "programme": "Toutes les méthodes, sans restriction de niveau", "source": "eduscol",
+     "chapters": ["calc", "arith", "prop", "litt", "eq-lyc", "second-degre", "systemes", "derivation", "limites", "integration", "suites", "exponentielle", "logarithme", "trigo", "geo-col", "stats", "denombrement", "proba-tle", "complexes", "matrices", "sommes", "geo-rep", "produit-scalaire", "geo-espace", "equadiff", "equadiff-sup", "numerique", "dl", "va", "stats2", "lois", "lois-sup", "brevet", "bac", "alglin"]}
+  ],
+  "chapters": [
+    {"id": "calc", "label": "Calcul numérique", "domain": "nombres", "actions": [
+      {"id": "calc.prio", "label": "Priorités opératoires", "example": "3+4*2^2", "methods": ["priorites"], "difficulty": 1, "status": "available"},
+      {"id": "calc.frac", "label": "Calculer avec des fractions", "example": "17/4+5/6", "methods": ["fractions"], "difficulty": 1, "status": "available"},
+      {"id": "calc.pow", "label": "Puissances", "example": "2^5*2^3", "methods": ["puissances"], "difficulty": 2, "status": "available"},
+      {"id": "calc.sci", "label": "Puissances de 10", "example": "10^3*10^-5", "methods": ["puissances"], "difficulty": 2, "status": "available"},
+      {"id": "calc.sqrt", "label": "Racines carrées", "example": "racine(50)+racine(18)", "methods": ["racines"], "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "arith", "label": "Arithmétique", "domain": "nombres", "actions": [
+      {"id": "arith.div", "label": "Division euclidienne", "example": "division(47;5)", "difficulty": 1, "status": "available"},
+      {"id": "arith.prime", "label": "Nombre premier ?", "example": "premier(97)", "difficulty": 2, "status": "available"},
+      {"id": "arith.decomp", "label": "Décomposer en facteurs premiers", "example": "decomposer(360)", "difficulty": 2, "status": "available"},
+      {"id": "arith.pgcd", "label": "PGCD", "example": "pgcd(84;36)", "methods": ["euclide"], "difficulty": 2, "status": "available"},
+      {"id": "arith.ppcm", "label": "PPCM", "example": "ppcm(12;18)", "difficulty": 2, "status": "available"}
+    ]},
+    {"id": "prop", "label": "Proportionnalité et pourcentages", "domain": "gestion", "actions": [
+      {"id": "prop.fourth", "label": "Quatrième proportionnelle", "example": "proportion(3;12;5)", "difficulty": 1, "status": "available"},
+      {"id": "prop.percent", "label": "Prendre un pourcentage", "example": "pourcentage(20;150)", "difficulty": 1, "status": "available"},
+      {"id": "prop.scale", "label": "Échelle", "example": "echelle(2;50000)", "difficulty": 1, "status": "available"},
+      {"id": "prop.evolution", "label": "Taux d'évolution", "example": "evolution(80;100)", "difficulty": 2, "status": "available"},
+      {"id": "prop.evolutions", "label": "Évolutions successives", "example": "evolutions(10;-10)", "difficulty": 2, "status": "available"},
+      {"id": "prop.reciprocal", "label": "Évolution réciproque", "example": "evolution_reciproque(25)", "difficulty": 3, "status": "available"},
+      {"id": "prop.ttc", "label": "Prix TTC / HT", "example": "ttc(100;20)", "difficulty": 1, "status": "available"}
+    ]},
+    {"id": "litt", "label": "Calcul littéral", "domain": "algebre", "actions": [
+      {"id": "litt.reduce", "label": "Réduire", "example": "reduire(3x+2-x+5)", "difficulty": 1, "status": "available"},
+      {"id": "litt.expand", "label": "Développer", "example": "developper((x+3)(2x-1))", "methods": ["distributivite", "identites"], "difficulty": 2, "status": "available"},
+      {"id": "litt.factor", "label": "Factoriser", "example": "factoriser(x^2-9)", "methods": ["facteur_commun", "identites"], "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "eq-col", "label": "Équations et inéquations", "domain": "algebre", "actions": [
+      {"id": "eq.linear", "label": "Équation du premier degré", "example": "2x+3=7", "methods": ["isoler"], "difficulty": 1, "status": "available"},
+      {"id": "eq.product", "label": "Équation produit nul", "example": "(x-1)(x+2)=0", "methods": ["produit_nul"], "difficulty": 2, "status": "available"},
+      {"id": "eq.square", "label": "Équation x² = a", "example": "x^2=16", "difficulty": 2, "status": "available"},
+      {"id": "ineq.linear", "label": "Inéquation du premier degré", "example": "3x-5<7", "methods": ["isoler"], "difficulty": 2, "status": "available"}
+    ]},
+    {"id": "eq-lyc", "label": "Équations et inéquations", "domain": "algebre", "actions": [
+      {"id": "eq.linear", "label": "Équation du premier degré", "example": "2x+3=7", "methods": ["isoler"], "difficulty": 1, "status": "available"},
+      {"id": "eq.product", "label": "Équation produit nul", "example": "(x-1)(x+2)=0", "methods": ["produit_nul"], "difficulty": 2, "status": "available"},
+      {"id": "eq.quotient", "label": "Équation ou inéquation quotient", "example": "x/(x-1)>=2", "methods": ["tableau_signes"], "difficulty": 3, "status": "available"},
+      {"id": "ineq.sign", "label": "Tableau de signes", "example": "signe((x-1)(x+2))", "methods": ["tableau_signes"], "difficulty": 3, "status": "available"},
+      {"id": "eq.abs", "label": "Valeur absolue", "example": "abs(x-2)<3", "difficulty": 3, "status": "available"},
+      {"id": "eq.sqrt", "label": "Équation avec une racine", "example": "racine(x+1)=x-1", "difficulty": 4, "status": "available"},
+      {"id": "eq.poly", "label": "Équation polynomiale", "example": "x^3-6x^2+11x-6=0", "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "fonc-col", "label": "Fonctions", "domain": "fonctions", "actions": [
+      {"id": "fonc.image", "label": "Calculer une image", "example": "calculer(2*3-1)", "difficulty": 1, "status": "available"},
+      {"id": "fonc.antecedent", "label": "Chercher un antécédent", "example": "2x-1=7", "difficulty": 2, "status": "available"},
+      {"id": "fonc.define", "label": "Définir f(x) = … puis l'utiliser", "example": "f(x)=x^2-3x", "difficulty": 2, "status": "available"}
+    ]},
+    {"id": "fonc-2nde", "label": "Fonctions", "domain": "fonctions", "actions": [
+      {"id": "fonc.domain", "label": "Ensemble de définition", "example": "domaine(racine(x-2))", "difficulty": 2, "status": "available"},
+      {"id": "fonc.sign", "label": "Signe d'une fonction affine", "example": "signe(-2x+6)", "difficulty": 2, "status": "available"},
+      {"id": "fonc.variations", "label": "Variations (fonctions de référence)", "example": "variations(x^2-4x)", "difficulty": 3, "status": "available"},
+      {"id": "fonc.ineq", "label": "Inéquation f(x) < k", "example": "1/x>2", "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "systemes", "label": "Systèmes d'équations", "domain": "algebre", "actions": [
+      {"id": "sys.2x2", "label": "Système de deux équations", "example": "2x+3y=7;x-y=1", "methods": ["substitution", "combinaison"], "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "second-degre", "label": "Second degré", "domain": "algebre", "actions": [
+      {"id": "eq2.solve", "label": "Résoudre une équation", "example": "x^2-5x+6=0", "methods": ["discriminant", "factorisation"], "difficulty": 3, "status": "available"},
+      {"id": "eq2.delta", "label": "Calculer le discriminant", "example": "discriminant(2x^2-3x+1)", "methods": ["discriminant"], "difficulty": 2, "status": "available"},
+      {"id": "eq2.factor", "label": "Factoriser", "example": "factoriser(x^2-5x+6)", "methods": ["racines"], "difficulty": 3, "status": "available"},
+      {"id": "eq2.canonical", "label": "Forme canonique", "example": "canonique(x^2-4x+1)", "difficulty": 3, "status": "available"},
+      {"id": "eq2.sign", "label": "Tableau de signes", "example": "signe(x^2-x-2)", "difficulty": 3, "status": "available"},
+      {"id": "eq2.variations", "label": "Tableau de variations", "example": "variations(x^2-4x)", "difficulty": 3, "status": "available"},
+      {"id": "eq2.ineq", "label": "Résoudre une inéquation", "example": "x^2-x-2<0", "difficulty": 3, "status": "available"},
+      {"id": "eq2.complex", "label": "Racines complexes (Δ < 0)", "example": "x^2+x+1=0", "difficulty": 4, "status": "available", "complex": true}
+    ]},
+    {"id": "derivation", "label": "Dérivation", "domain": "analyse", "actions": [
+      {"id": "der.compute", "label": "Calculer une dérivée", "example": "deriver(x^3-3x^2+2)", "methods": ["formules_derivees"], "difficulty": 2, "status": "available"},
+      {"id": "der.product", "label": "Produit et quotient", "example": "deriver(x*e^x)", "methods": ["formules_derivees"], "difficulty": 3, "status": "available"},
+      {"id": "der.tangent", "label": "Équation de tangente", "example": "tangente(x^2;1)", "difficulty": 3, "status": "available"},
+      {"id": "der.variations", "label": "Variations et extremums", "example": "variations(x^3-3x)", "difficulty": 3, "status": "available"},
+      {"id": "der.study", "label": "Étude complète", "example": "etude(x^3-3x)", "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "suites", "label": "Suites numériques", "domain": "analyse", "actions": [
+      {"id": "seq.arith", "label": "Suite arithmétique", "example": "suite(u0=2;r=3;n=10)", "difficulty": 2, "status": "available"},
+      {"id": "seq.geom", "label": "Suite géométrique", "example": "suite(u0=3;q=2;n=5)", "difficulty": 2, "status": "available"},
+      {"id": "seq.threshold", "label": "À partir de quel rang ?", "example": "1.05^n>2", "methods": ["logarithme"], "difficulty": 3, "status": "available"},
+      {"id": "seq.recurrence", "label": "Suite définie par récurrence", "example": "recurrence(u0=2 ; u(n+1)=0,5u(n)+3 ; n=10)", "methods": ["suites"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "exponentielle", "label": "Fonction exponentielle", "domain": "analyse", "actions": [
+      {"id": "exp.eq", "label": "Équation avec exp", "example": "e^x=3", "difficulty": 3, "status": "available"},
+      {"id": "exp.deriv", "label": "Dériver", "example": "deriver(x*e^x)", "difficulty": 3, "status": "available"},
+      {"id": "exp.ineq", "label": "Inéquation avec exp", "example": "e^(-x)>=2", "difficulty": 3, "status": "available"},
+      {"id": "exp.substitution", "label": "Changement de variable X = eˣ", "example": "e^(2x)-3e^x+2=0", "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "logarithme", "label": "Logarithme népérien", "domain": "analyse", "actions": [
+      {"id": "ln.eq", "label": "Équation avec ln", "example": "ln(2x)=ln(x+3)", "difficulty": 3, "status": "available"},
+      {"id": "ln.ineq", "label": "Inéquation avec ln", "example": "ln(x)<2", "difficulty": 3, "status": "available"},
+      {"id": "ln.deriv", "label": "Dériver", "example": "deriver(ln(2x-1))", "difficulty": 3, "status": "available"},
+      {"id": "ln.limit", "label": "Croissances comparées", "example": "limite(ln(x)/x;inf)", "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "trigo", "label": "Trigonométrie", "domain": "analyse", "actions": [
+      {"id": "trig.values", "label": "Valeurs remarquables", "example": "cos(pi/3)", "difficulty": 2, "status": "available"},
+      {"id": "trig.eq", "label": "Équation cos x = a, sin x = a", "example": "cos(x)=1/2", "methods": ["cercle_trigo"], "difficulty": 3, "status": "available"},
+      {"id": "trig.deriv", "label": "Dériver", "example": "deriver(sin(2x))", "difficulty": 3, "status": "available"},
+      {"id": "trig.ineq", "label": "Inéquation trigonométrique", "example": "sin(x)>=1/2", "methods": ["cercle_trigo"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "limites", "label": "Limites", "domain": "analyse", "actions": [
+      {"id": "lim.infinity", "label": "Limite en l'infini", "example": "limite((2x^2+1)/(x^2-3);inf)", "difficulty": 3, "status": "available"},
+      {"id": "lim.point", "label": "Limite en un point", "example": "limite((2x+1)/(x-3);3)", "difficulty": 3, "status": "available"},
+      {"id": "lim.growth", "label": "Croissances comparées", "example": "lim(e^x/x;inf)", "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "integration", "label": "Primitives et intégrales", "domain": "analyse", "actions": [
+      {"id": "int.primitive", "label": "Primitive", "example": "primitive(3x^2)", "difficulty": 3, "status": "available"},
+      {"id": "int.ln", "label": "Primitive de 1/x", "example": "primitive(1/x)", "difficulty": 3, "status": "available"},
+      {"id": "int.definite", "label": "Intégrale", "example": "integrale(x^2;0;1)", "difficulty": 3, "status": "available"},
+      {"id": "int.exp", "label": "Intégrale avec exp", "example": "integrale(e^x;0;1)", "difficulty": 3, "status": "available"},
+      {"id": "int.parts", "label": "Intégration par parties", "example": "primitive(x*cos(x))", "methods": ["integrales"], "difficulty": 5, "status": "available"}
+    ]},
+    {"id": "denombrement", "label": "Dénombrement", "domain": "probabilites", "actions": [
+      {"id": "count.factorial", "label": "Factorielle", "example": "factorielle(6)", "difficulty": 2, "status": "available"},
+      {"id": "count.arrangement", "label": "Arrangements", "example": "arrangement(5;2)", "difficulty": 3, "status": "available"},
+      {"id": "count.combination", "label": "Combinaisons", "example": "combinaison(5;2)", "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "proba-col", "label": "Probabilités", "domain": "probabilites", "actions": [
+      {"id": "proba.simple", "label": "Probabilité d'un événement (calcul de fractions)", "example": "3/8+1/4", "difficulty": 1, "status": "available"},
+      {"id": "proba.tree", "label": "Arbre de probabilités", "example": "arbre(0,4;0,5;0,5)", "methods": ["arbres"], "difficulty": 2, "status": "available"}
+    ]},
+    {"id": "proba-lyc", "label": "Probabilités", "domain": "probabilites", "actions": [
+      {"id": "proba.calc", "label": "Calculer une probabilité", "example": "0.3*0.6+0.7*0.2", "difficulty": 2, "status": "available"},
+      {"id": "proba.conditional", "label": "Probabilités conditionnelles", "example": "arbre(p(A)=0,3 ; pA(B)=0,6 ; pnonA(B)=0,2)", "methods": ["arbres"], "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "proba-tle", "label": "Loi binomiale", "domain": "probabilites", "actions": [
+      {"id": "binom.eq", "label": "P(X = k)", "example": "binomiale(10;0.3;4)", "difficulty": 3, "status": "available"},
+      {"id": "binom.le", "label": "P(X ≤ k)", "example": "binomiale_inf(10;0.5;3)", "difficulty": 3, "status": "available"},
+      {"id": "binom.ge", "label": "P(X ≥ k)", "example": "binomiale_sup(10;0.5;8)", "difficulty": 3, "status": "available"},
+      {"id": "proba.normal", "label": "Loi normale", "example": "normale(100;15;85;115)", "methods": ["loi_normale"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "alglin", "label": "Algèbre linéaire", "domain": "algebre", "actions": [
+      {"id": "lin.eigen", "label": "Valeurs propres et diagonalisation", "example": "valeurs_propres([[2;1;1];[1;2;1];[1;1;2]])", "methods": ["valeurs_propres"], "difficulty": 5, "status": "available"},
+      {"id": "lin.complexeig", "label": "Valeurs propres complexes", "example": "valeurs_propres([[0;-1];[1;0]])", "methods": ["valeurs_propres"], "difficulty": 5, "status": "available"},
+      {"id": "lin.rank", "label": "Rang, noyau et image d'une matrice", "example": "rang([[1;2;3];[4;5;6];[7;8;9]])", "methods": ["rang"], "difficulty": 4, "status": "available"},
+      {"id": "lin.param", "label": "Système à une infinité de solutions (paramétrage)", "example": "x+y+z=1;x+2y+3z=2;2x+3y+4z=3", "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "va", "label": "Variables aléatoires", "domain": "probabilites", "actions": [
+      {"id": "va.law", "label": "Espérance, variance, écart type", "example": "esperance((0;1;2);(1/4;1/2;1/4))", "methods": ["esperance"], "difficulty": 3, "status": "available"},
+      {"id": "va.game", "label": "Gain moyen d'un jeu", "example": "esperance((-2;5);(0,6;0,4))", "methods": ["esperance"], "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "lois", "label": "Lois géométrique, uniforme, exponentielle", "domain": "probabilites", "actions": [
+      {"id": "law.geo", "label": "Loi géométrique P(X = k)", "example": "geometrique(1/6;3)", "methods": ["lois"], "difficulty": 3, "status": "available"},
+      {"id": "law.geo_le", "label": "Loi géométrique P(X ≤ k)", "example": "geometrique_inf(1/6;3)", "methods": ["lois"], "difficulty": 3, "status": "available"},
+      {"id": "law.unif", "label": "Loi uniforme sur [a ; b]", "example": "uniforme(0;10;2;5)", "methods": ["lois"], "difficulty": 3, "status": "available"},
+      {"id": "law.exp", "label": "Loi exponentielle", "example": "exponentielle(0,5;0;2)", "methods": ["lois"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "lois-sup", "label": "Loi de Poisson", "domain": "probabilites", "actions": [
+      {"id": "law.poisson", "label": "P(X = k)", "example": "poisson(2;3)", "methods": ["lois"], "difficulty": 4, "status": "available"},
+      {"id": "law.poisson_le", "label": "P(X ≤ k)", "example": "poisson_inf(2;2)", "methods": ["lois"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "stats2", "label": "Statistiques à deux variables", "domain": "statistiques", "actions": [
+      {"id": "stats2.reg", "label": "Ajustement affine (moindres carrés)", "example": "regression((1;2;3;4;5);(2;4,1;5,9;8,2;9,8))", "methods": ["regression"], "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "geo-col", "label": "Géométrie", "domain": "geometrie", "actions": [
+      {"id": "geo.pythagore", "label": "Théorème de Pythagore", "example": "pythagore(3;4)", "difficulty": 2, "status": "available"},
+      {"id": "geo.pythagore_side", "label": "Pythagore : un côté de l'angle droit", "example": "pythagore(hyp=5;3)", "difficulty": 2, "status": "available"},
+      {"id": "geo.converse", "label": "Réciproque de Pythagore", "example": "reciproque_pythagore(3;4;5)", "difficulty": 2, "status": "available"},
+      {"id": "geo.thales", "label": "Théorème de Thalès", "example": "thales(AM=2;AB=6;AN=3)", "difficulty": 3, "status": "available"},
+      {"id": "geo.trigo", "label": "Trigonométrie du triangle rectangle", "example": "trigo(adj=4;hyp=5)", "difficulty": 3, "status": "available"},
+      {"id": "geo.figures", "label": "Aires et volumes", "example": "aire(disque; r=3)", "methods": ["aires_volumes"], "difficulty": 1, "status": "available"}
+    ]},
+    {"id": "stats", "label": "Statistiques", "domain": "statistiques", "actions": [
+      {"id": "stats.summary", "label": "Moyenne, médiane, quartiles", "example": "stats(12;15;9;14)", "difficulty": 2, "status": "available"}
+    ]},
+    {"id": "brevet", "label": "Mode Brevet", "domain": "examen", "actions": [
+      {"id": "brevet.eq", "label": "Équation type brevet", "example": "5x-3=2x+9", "difficulty": 2, "status": "available"},
+      {"id": "brevet.expand", "label": "Développer et réduire", "example": "developper((2x-3)^2)", "difficulty": 2, "status": "available"},
+      {"id": "brevet.pythagore", "label": "Pythagore", "example": "pythagore(6;8)", "difficulty": 2, "status": "available"},
+      {"id": "brevet.product", "label": "Équation produit nul", "example": "(x-3)(2x+1)=0", "difficulty": 2, "status": "available"},
+      {"id": "brevet.factor", "label": "Factoriser une différence de carrés", "example": "factoriser(x^2-9)", "difficulty": 2, "status": "available"},
+      {"id": "brevet.fractions", "label": "Calcul avec des fractions", "example": "3/4+5/6*2/5", "difficulty": 2, "status": "available"},
+      {"id": "brevet.thales", "label": "Thalès", "example": "thales(AM=3;AB=5;AN=4)", "difficulty": 2, "status": "available"},
+      {"id": "brevet.trigo", "label": "Trigonométrie", "example": "trigo(adj=4;hyp=5)", "difficulty": 2, "status": "available"},
+      {"id": "brevet.percent", "label": "Pourcentage d'évolution", "example": "evolution(80;92)", "difficulty": 2, "status": "available"},
+      {"id": "brevet.stats", "label": "Statistiques", "example": "stats(12;15;9;14;10)", "difficulty": 2, "status": "available"},
+      {"id": "brevet.pgcd", "label": "Arithmétique (PGCD)", "example": "pgcd(84;36)", "difficulty": 2, "status": "available"}
+    ]},
+    {"id": "bac", "label": "Mode Bac", "domain": "examen", "actions": [
+      {"id": "bac.study", "label": "Étude de fonction (exponentielle)", "example": "etude(x*e^(-x))", "difficulty": 4, "status": "available"},
+      {"id": "bac.limit", "label": "Limite en l'infini", "example": "limite((2x+1)/(x-3);inf)", "difficulty": 3, "status": "available"},
+      {"id": "bac.ln", "label": "Inéquation avec ln", "example": "ln(x)>1", "difficulty": 3, "status": "available"},
+      {"id": "bac.deriv", "label": "Dérivée d'une composée", "example": "deriver(ln(x^2+1))", "difficulty": 3, "status": "available"},
+      {"id": "bac.sequence", "label": "Suite arithmético-géométrique", "example": "recurrence(u0=2;u(n+1)=0,5u(n)+3;n=5)", "difficulty": 4, "status": "available"},
+      {"id": "bac.binom", "label": "Loi binomiale P(X ≤ k)", "example": "binomiale_inf(20;0,3;5)", "difficulty": 3, "status": "available"},
+      {"id": "bac.integral", "label": "Intégrale par parties", "example": "integrale(x*e^x;0;1)", "difficulty": 4, "status": "available"},
+      {"id": "bac.ode", "label": "Équation différentielle", "example": "equadiff(y'=-2y+4;y(0)=1)", "difficulty": 3, "status": "available"},
+      {"id": "bac.plane", "label": "Plan dans l'espace", "example": "plan(A(1;0;0);B(0;1;0);C(0;0;1))", "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "arith-exp", "label": "Arithmétique", "domain": "nombres", "actions": [
+      {"id": "arith.div", "label": "Division euclidienne", "example": "division(-17;5)", "difficulty": 2, "status": "available"},
+      {"id": "arith.pgcd", "label": "PGCD (algorithme d'Euclide)", "example": "pgcd(252;198)", "methods": ["euclide"], "difficulty": 3, "status": "available"},
+      {"id": "arith.decomp", "label": "Décomposition en facteurs premiers", "example": "decomposer(5040)", "difficulty": 3, "status": "available"},
+      {"id": "arith.congruence", "label": "Congruences et Bézout", "example": "congruence(3;2;7)", "methods": ["euclide"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "complexes", "label": "Nombres complexes", "domain": "algebre", "actions": [
+      {"id": "cx.calc", "label": "Calculer avec i", "example": "(2+3i)(1-i)", "difficulty": 3, "status": "available"},
+      {"id": "cx.eq2", "label": "Équation du second degré dans ℂ", "example": "x^2+x+1=0", "difficulty": 4, "status": "available", "complex": true},
+      {"id": "cx.module", "label": "Module", "example": "module(3+4i)", "methods": ["forme_exp"], "difficulty": 3, "status": "available"},
+      {"id": "cx.arg", "label": "Argument", "example": "argument(-1+i√3)", "methods": ["forme_exp"], "difficulty": 4, "status": "available"},
+      {"id": "cx.conj", "label": "Conjugué", "example": "conj(2+3i)", "difficulty": 2, "status": "available"},
+      {"id": "cx.polar", "label": "Forme exponentielle", "example": "forme_exp(1+i)", "methods": ["forme_exp"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "matrices", "label": "Matrices", "domain": "algebre", "actions": [
+      {"id": "mat.det", "label": "Déterminant", "example": "det([[1;2];[3;4]])", "difficulty": 3, "status": "available"},
+      {"id": "mat.inverse", "label": "Inverse", "example": "inverse([[1;2];[3;4]])", "difficulty": 4, "status": "available"},
+      {"id": "mat.product", "label": "Produit et puissances", "example": "[[1;2];[3;4]]*[[0;1];[1;0]]", "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "sommes", "label": "Sommes", "domain": "analyse", "actions": [
+      {"id": "sum.finite", "label": "Somme de k = a à b", "example": "somme(k^2;1;10)", "difficulty": 3, "status": "available"}
+    ]},
+    {"id": "geo-rep", "label": "Géométrie repérée", "domain": "geometrie", "actions": [
+      {"id": "rep.vector", "label": "Coordonnées d'un vecteur", "example": "vecteur(A(1;2);B(4;-2))", "methods": ["geometrie_reperee"], "difficulty": 1, "status": "available"},
+      {"id": "rep.mid", "label": "Milieu d'un segment", "example": "milieu(A(1;2);B(4;-2))", "methods": ["geometrie_reperee"], "difficulty": 1, "status": "available"},
+      {"id": "rep.dist", "label": "Distance entre deux points", "example": "distance(A(1;2);B(4;6))", "methods": ["geometrie_reperee"], "difficulty": 2, "status": "available"},
+      {"id": "rep.line", "label": "Équation de droite par deux points", "example": "droite(A(1;2);B(3;6))", "methods": ["geometrie_reperee"], "difficulty": 2, "status": "available"}
+    ]},
+    {"id": "produit-scalaire", "label": "Produit scalaire", "domain": "geometrie", "actions": [
+      {"id": "dot.coords", "label": "Produit scalaire avec des coordonnées", "example": "scalaire((1;2);(-2;1))", "methods": ["geometrie_reperee"], "difficulty": 2, "status": "available"}
+    ]},
+    {"id": "geo-espace", "label": "Géométrie dans l'espace", "domain": "geometrie", "actions": [
+      {"id": "space.vector", "label": "Vecteurs de l'espace", "example": "vecteur(A(1;2;3);B(0;5;-1))", "methods": ["geometrie_reperee"], "difficulty": 2, "status": "available"},
+      {"id": "space.dist", "label": "Distance dans l'espace", "example": "distance((0;0;0);(1;1;1))", "methods": ["geometrie_reperee"], "difficulty": 2, "status": "available"},
+      {"id": "space.dot", "label": "Produit scalaire dans l'espace", "example": "scalaire((1;2;3);(4;5;6))", "methods": ["geometrie_reperee"], "difficulty": 3, "status": "available"},
+      {"id": "space.plane", "label": "Équation cartésienne d'un plan", "example": "plan(A(1;0;0);B(0;1;0);C(0;0;1))", "methods": ["geometrie_reperee"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "equadiff", "label": "Équations différentielles", "domain": "analyse", "actions": [
+      {"id": "ode.first", "label": "y' = ay + b avec condition initiale", "example": "equadiff(y' = 2y + 3 ; y(0) = 1)", "methods": ["equations_differentielles"], "difficulty": 4, "status": "available"},
+      {"id": "ode.rhs", "label": "y' = ay + f(x) (polynôme ou exponentielle)", "example": "equadiff(y' = 3y + x ; y(0) = 0)", "methods": ["equations_differentielles"], "difficulty": 5, "status": "available"}
+    ]},
+    {"id": "fractions-sup", "label": "Fractions rationnelles", "domain": "analyse", "actions": [
+      {"id": "pf.decomp", "label": "Décomposition en éléments simples", "example": "elements_simples(1/(x^2-1))", "methods": ["elements_simples"], "difficulty": 4, "status": "available"},
+      {"id": "pf.multi", "label": "Pôle double et facteur x² + bx + c", "example": "elements_simples(1/((x-1)^2*(x^2+1)))", "methods": ["elements_simples"], "difficulty": 5, "status": "available"},
+      {"id": "pf.entire", "label": "Avec partie entière", "example": "elements_simples((x^3+1)/(x^2-1))", "methods": ["elements_simples"], "difficulty": 4, "status": "available"},
+      {"id": "int.rational", "label": "Primitive d'une fraction rationnelle", "example": "primitive(1/(x^2-1))", "methods": ["elements_simples"], "difficulty": 4, "status": "available"},
+      {"id": "int.arctan", "label": "Primitive en arctan", "example": "primitive((x+2)/(x^2+2x+5))", "methods": ["elements_simples"], "difficulty": 5, "status": "available"}
+    ]},
+    {"id": "equadiff-sup", "label": "Équations différentielles du second ordre", "domain": "analyse", "actions": [
+      {"id": "ode.second", "label": "ay'' + by' + cy = k (constante)", "example": "equadiff(y'' - 3y' + 2y = 4 ; y(0) = 0 ; y'(0) = 1)", "methods": ["equations_differentielles"], "difficulty": 5, "status": "available"},
+      {"id": "ode.osc", "label": "Oscillateur : y'' + ω²y = 0", "example": "equadiff(y'' + 4y = 0)", "methods": ["equations_differentielles"], "difficulty": 4, "status": "available"},
+      {"id": "ode.second.rhs", "label": "Second membre P(x) ou P(x)·e^(mx)", "example": "equadiff(y'' - y = x e^x)", "methods": ["equations_differentielles"], "difficulty": 5, "status": "available"},
+      {"id": "ode.reso", "label": "Second membre en cos(ωx) : résonance", "example": "equadiff(y'' + y = cos(x) ; y(0) = 0 ; y'(0) = 0)", "methods": ["equations_differentielles"], "difficulty": 5, "status": "available"}
+    ]},
+    {"id": "numerique", "label": "Méthodes numériques", "domain": "analyse", "actions": [
+      {"id": "num.bisect", "label": "Dichotomie", "example": "dichotomie(x^3+x-1 ; 0 ; 1 ; 10)", "methods": ["methodes_numeriques"], "difficulty": 3, "status": "available"},
+      {"id": "num.newton", "label": "Méthode de Newton", "example": "newton(x^2-2 ; 1)", "methods": ["methodes_numeriques"], "difficulty": 4, "status": "available"},
+      {"id": "num.euler", "label": "Méthode d'Euler", "example": "euler(y' = y ; y(0) = 1 ; h = 0,1 ; n = 10)", "methods": ["methodes_numeriques"], "difficulty": 4, "status": "available"}
+    ]},
+    {"id": "dl", "label": "Développements limités", "domain": "analyse", "actions": [
+      {"id": "dl.zero", "label": "Développement limité en 0", "example": "dl(e^x ; 0 ; 4)", "methods": ["taylor"], "difficulty": 4, "status": "available"},
+      {"id": "dl.point", "label": "Développement limité en un point a", "example": "dl(ln(x) ; 1 ; 3)", "methods": ["taylor"], "difficulty": 5, "status": "available"}
+    ]}
+  ]
+}

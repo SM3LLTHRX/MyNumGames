@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NumCards | Des cartes de révision sur ta NumWorks</title>
+<meta name="description" content="Crée ou choisis des cartes de révision, colle tes listes ou ton export Quizlet/Anki, et révise-les sur ta NumWorks avec la répétition espacée, hors ligne.">
+<link rel="canonical" href="https://mynumgames.com/fr/apps/cards/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="alternate" hreflang="en" href="https://mynumgames.com/apps/cards/"><link rel="alternate" hreflang="fr" href="https://mynumgames.com/fr/apps/cards/"><link rel="alternate" hreflang="x-default" href="https://mynumgames.com/apps/cards/">
+<meta property="og:site_name" content="NumGames">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NumCards | Des cartes de révision sur ta NumWorks">
+<meta property="og:description" content="Crée ou choisis des cartes de révision, colle tes listes ou ton export Quizlet/Anki, et révise-les sur ta NumWorks avec la répétition espacée, hors ligne.">
+<meta property="og:url" content="https://mynumgames.com/fr/apps/cards/">
+<meta property="og:image" content="https://mynumgames.com/cards-assets/0bb7e943b4ba/og.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="520">
+<meta property="og:image:alt" content="NumCards">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2224">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/handjet-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/site.css?v=848b65bf15">
+<link rel="stylesheet" href="/website/social/links.css">
+<link rel="stylesheet" href="/cards-assets/0bb7e943b4ba/cards.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap top-in">
+<a class="logo" href="/fr/" aria-label="NumGames"><img src="/favicon.svg" width="26" height="31" alt=""><span>NUM<b>GAMES</b></span></a>
+<nav class="nav" aria-label="Main"><a href="/fr/?view=games">Jeux</a><a href="/fr/apps/" aria-current="page">Apps</a><a href="/fr/?view=calc">Ma calculatrice</a><a href="/fr/?view=calculators">Calculatrices</a><a href="/fr/?view=help">Aide</a></nav>
+<a class="lang" href="/apps/cards/" hreflang="en" lang="en" title="Read in English">English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="nc" data-numcards data-assets="/cards-assets/0bb7e943b4ba/">
+  <p class="nc-back"><a href="/fr/apps/">Applis</a> <span aria-hidden="true">/</span> NumCards</p>
+  <section class="nc-hero"><h1>Tes cartes de révision sur ta NumWorks</h1><p class="lead">Choisis des paquets ou crée les tiens, on fabrique l’appli. Sur la calculatrice, l’appli te repose chaque carte juste avant que tu l’oublies.</p><p class="note nc-honest">La calculatrice ne donne pas la date aux applis : par défaut, NumCards compte en séances de révision (une par lancement où tu révises). Si tu préfères des jours, tu confirmes la date au lancement. Les notes (À revoir, Difficile, Bien, Facile) c’est toi qui les donnes : personne ne corrige tes réponses.</p></section>
+  <noscript><p class="nc-error">Active JavaScript pour créer tes cartes.</p></noscript>
+  <p class="nc-error" id="nc-load-error" hidden>La page n’a pas pu charger les paquets. Recharge-la.</p>
+  <div class="nc-workspace" id="nc-workspace" hidden>
+    <div class="nc-main">
+      <div class="nc-tabs" role="tablist" aria-label="Où trouver des cartes">
+        <button type="button" role="tab" class="nc-tab" id="nc-tab-library" aria-controls="nc-pane-library">Bibliothèque</button>
+        <button type="button" role="tab" class="nc-tab" id="nc-tab-mine" aria-controls="nc-pane-mine">Mes paquets <span class="nc-tab-n" id="nc-n-mine"></span></button>
+        <button type="button" role="tab" class="nc-tab" id="nc-tab-import" aria-controls="nc-pane-import">Importer</button>
+      </div>
+
+      <section class="nc-panel nc-pane" id="nc-pane-library" role="tabpanel" aria-labelledby="nc-tab-library">
+        <p class="note">Paquets écrits par Num Games. Ajoute-les tels quels, ou copie-les dans tes paquets pour les modifier.</p>
+        <div class="nc-level-row"><span id="nc-level-label">Niveau</span><div class="nc-seg" id="nc-levels" role="group" aria-labelledby="nc-level-label"></div></div>
+        <ul class="nc-decks" id="nc-library"></ul>
+        <p class="note" id="nc-library-none" hidden>Aucun paquet à ce niveau pour l’instant.</p>
+      </section>
+
+      <section class="nc-panel nc-pane" id="nc-pane-mine" role="tabpanel" aria-labelledby="nc-tab-mine" hidden>
+        <div id="nc-mine-list">
+          <div class="nc-row-head"><p class="note">Tes paquets restent dans ce navigateur. Rien n’est envoyé tant que tu n’installes pas l’appli.</p><button type="button" class="btn nc-btn" id="nc-new-deck">Nouveau paquet</button></div>
+          <ul class="nc-decks" id="nc-mine"></ul>
+          <p class="note" id="nc-mine-none">Pas encore de paquet. Crée-en un, copie un paquet de la bibliothèque ou importe une liste.</p>
+        </div>
+        <div class="nc-editor" id="nc-editor" hidden>
+          <div class="nc-row-head"><h2 id="nc-editor-title"></h2><button type="button" class="btn nc-btn" id="nc-editor-done">Terminé</button></div>
+          <div class="nc-deck-fields">
+            <label class="nc-field nc-wide">Nom du paquet<input id="nc-d-name" maxlength="48" placeholder="Ex. : Vocabulaire allemand, chapitre 3" autocomplete="off"></label>
+            <label class="nc-field">Matière<input id="nc-d-subject" maxlength="40" placeholder="Ex. : Allemand" autocomplete="off"></label>
+            <label class="nc-field">Niveau<input id="nc-d-level" maxlength="40" placeholder="Ex. : 4e" autocomplete="off"></label>
+            <label class="nc-field nc-color">Couleur<input id="nc-d-color" type="color"></label>
+          </div>
+          <p class="nc-error" id="nc-d-error" hidden></p>
+          <div class="nc-edit-grid">
+            <div class="nc-cards-col">
+              <div class="nc-toolbar">
+                <label class="nc-sr" for="nc-c-q">Chercher dans les cartes</label>
+                <input id="nc-c-q" type="search" placeholder="Chercher…" autocomplete="off">
+                <label class="nc-inline">Afficher
+                  <select id="nc-c-filter"><option value="all">Toutes</option><option value="problems">À corriger</option><option value="reversible">Dans les deux sens</option></select></label>
+                <label class="nc-inline"><input type="checkbox" id="nc-c-all"> Tout sélectionner</label>
+                <button type="button" class="nc-text-button" id="nc-c-delete" hidden></button>
+                <span class="note" id="nc-c-count" aria-live="polite"></span>
+              </div>
+              <ol class="nc-cards" id="nc-cards"></ol>
+              <p class="note" id="nc-cards-none" hidden></p>
+              <button type="button" class="btn btn-2 nc-btn" id="nc-add-card">+ Ajouter une carte</button>
+            </div>
+            <aside class="nc-screen-col" aria-labelledby="nc-screen-title">
+              <div class="nc-sticky-screen">
+                <h3 id="nc-screen-title">Sur l’écran</h3>
+                <div class="nc-calc" id="nc-calc" aria-live="polite"><p class="nc-calc-empty">Clique sur une carte pour la voir ici.</p></div>
+                <button type="button" class="nc-text-button" id="nc-calc-flip" hidden>Retourner</button>
+                <p class="note">Aperçu approché de l’écran 320 × 240.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="nc-panel nc-pane" id="nc-pane-import" role="tabpanel" aria-labelledby="nc-tab-import" hidden>
+        <p class="note">Colle une liste (une carte par ligne) ou choisis un fichier CSV, TSV ou TXT. Quizlet : « Exporter », puis colle le texte. Anki : « Exporter » en « Notes en texte brut ».</p>
+        <div class="nc-import-opts">
+          <label class="nc-field">Ajouter à<select id="nc-i-target"></select></label>
+          <label class="nc-field">Entre la question et la réponse<select id="nc-i-sep"><option value="auto">Deviner</option><option value="tab">Tabulation</option><option value=";">Point-virgule ;</option><option value=",">Virgule ,</option><option value=" - ">Tiret « - »</option><option value=" : ">Deux-points « : »</option><option value="|">Barre |</option><option value="=">Égal =</option></select></label>
+          <label class="nc-field">Entre deux cartes<select id="nc-i-cardsep"><option value="line">Un retour à la ligne</option><option value="blank">Une ligne vide</option></select></label>
+        </div>
+        <label class="nc-field">Ta liste<textarea id="nc-i-text" rows="8" spellcheck="false" placeholder="Chien ; dog
+Chat ; cat
+Cheval ; horse"></textarea></label>
+        <label class="nc-field">Ou un fichier<input id="nc-i-file" type="file" accept=".csv,.tsv,.txt,text/csv,text/plain,text/tab-separated-values"></label>
+        <p class="note" id="nc-i-detected" aria-live="polite"></p>
+        <p class="nc-count" id="nc-i-ready" aria-live="polite"></p>
+        <p class="nc-warn" id="nc-i-skipped" hidden></p>
+        <div class="nc-table-wrap" id="nc-i-table-wrap" hidden><table class="nc-table"><thead><tr><th>Ligne</th><th>Recto (question)</th><th>Verso (réponse)</th><th>État</th></tr></thead><tbody id="nc-i-rows"></tbody></table></div>
+        <p class="note" id="nc-i-more" hidden></p>
+        <button type="button" class="btn nc-btn" id="nc-i-add" disabled>Ajouter</button>
+        <p class="note" id="nc-i-status" role="status"></p>
+      </section>
+    </div>
+
+    <aside class="nc-side" aria-labelledby="nc-app-title">
+      <section class="nc-panel nc-sticky">
+        <h2 id="nc-app-title">Ton appli</h2>
+        <h3>Dans l’appli</h3>
+        <ul class="nc-picked" id="nc-picked"></ul>
+        <p class="note" id="nc-picked-empty">Ajoute un paquet de la bibliothèque ou un des tiens.</p>
+        <label class="nc-field">Nom affiché dans l’appli<input id="nc-title" maxlength="31" placeholder="Mes cartes" autocomplete="off"></label>
+        <h3>Place sur la calculatrice</h3>
+        <div class="nc-meter" id="nc-meter" role="img"><span class="nc-m-engine" id="nc-m-engine"></span><span class="nc-m-content" id="nc-m-content"></span></div>
+        <p class="nc-legend"><span class="nc-key nc-key-engine"></span>appli <span class="nc-key nc-key-content"></span>cartes <span class="nc-key nc-key-free"></span>libre</p>
+        <p class="nc-total" id="nc-total" aria-live="polite"></p>
+        <label class="nc-field">Place que tu veux utiliser<select id="nc-budget"></select></label>
+        <p class="note">Garde de la place pour tes jeux, ou prends tout.</p>
+        <button type="button" class="nc-text-button" id="nc-read-calc">Lire la place libre de ma calculatrice</button>
+        <p class="note" id="nc-calc-status" role="status"></p>
+        <p class="nc-warn" id="nc-blocked" hidden></p>
+        <div class="nc-actions">
+          <button type="button" class="btn" id="nc-send" disabled>Envoyer sur ma calculatrice</button>
+          <button type="button" class="btn btn-2" id="nc-practice" disabled>M’entraîner ici</button>
+        </div>
+        <progress id="nc-progress" max="100" value="0" hidden></progress>
+        <p class="note" id="nc-status" role="status"></p>
+        <p class="nc-error" id="nc-error" role="alert" hidden></p>
+        <p class="note" id="nc-usb-note" hidden>L’envoi en un clic demande Chrome ou Edge sur un ordinateur, avec la calculatrice branchée en USB.</p>
+        <p class="note">Gratuit. Créer et choisir des cartes ne demande pas de compte ; il en faut un (gratuit) pour envoyer.</p>
+      </section>
+    </aside>
+  </div>
+
+  <section class="nc-how" aria-labelledby="nc-how-title">
+    <h2 id="nc-how-title">Comment ça marche</h2>
+    <ul><li>Répétition espacée (algorithme FSRS) : une carte bien sue revient de plus en plus tard, une carte oubliée revient vite. La calculatrice calcule tout elle-même, sans internet.</li><li>Sur la calculatrice : OK pour retourner la carte, puis 1 à 4 pour noter (À revoir, Difficile, Bien, Facile). Retour arrière annule la dernière note, × met une carte en favori.</li><li>La progression est enregistrée sur la calculatrice après chaque carte. Si tu modifies une carte, seule cette carte repart à zéro ; les autres gardent leur suivi.</li><li>Modes de révision : intelligent (ce qui est dû d’abord), nouvelles cartes, erreurs, favoris, parcourir.</li><li>En mode examen, la NumWorks masque les applis comme celle-ci.</li></ul>
+    <p class="note">Tes paquets et ta progression d’entraînement restent dans ton navigateur. Le contenu de tes cartes n’est jamais envoyé à Num Games : l’appli est fabriquée ici même.</p>
+  </section>
+
+  <dialog class="nc-dialog" id="nc-preview" aria-labelledby="nc-preview-title">
+    <div class="nc-dialog-head"><h2 id="nc-preview-title"></h2><button type="button" class="btn btn-2" id="nc-preview-close">Fermer</button></div>
+    <p class="note nc-dialog-pad" id="nc-preview-meta"></p>
+    <ol class="nc-preview-list" id="nc-preview-body"></ol>
+  </dialog>
+
+  <dialog class="nc-dialog nc-review" id="nc-review" aria-labelledby="nc-review-title">
+    <div class="nc-dialog-head"><h2 id="nc-review-title">Entraînement</h2><span class="note" id="nc-r-left"></span>
+      <button type="button" class="btn btn-2" id="nc-r-close">Fermer</button></div>
+    <div class="nc-r-body">
+      <div class="nc-r-card" id="nc-r-card">
+        <p class="nc-r-deck" id="nc-r-deck"></p>
+        <p class="nc-r-front" id="nc-r-front"></p>
+        <p class="nc-r-hint note" id="nc-r-hint" hidden></p>
+        <hr id="nc-r-line" hidden>
+        <p class="nc-r-back" id="nc-r-back" hidden></p>
+        <p class="nc-r-extra note" id="nc-r-extra" hidden></p>
+      </div>
+      <div class="nc-r-actions">
+        <button type="button" class="btn" id="nc-r-show">Voir la réponse</button>
+        <div class="nc-grades" id="nc-r-grades" hidden><button type="button" class="btn nc-grade nc-g1" data-grade="1"><kbd>1</kbd> À revoir</button><button type="button" class="btn nc-grade nc-g2" data-grade="2"><kbd>2</kbd> Difficile</button><button type="button" class="btn nc-grade nc-g3" data-grade="3"><kbd>3</kbd> Bien</button><button type="button" class="btn nc-grade nc-g4" data-grade="4"><kbd>4</kbd> Facile</button></div>
+        <button type="button" class="nc-text-button" id="nc-r-undo" disabled><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg> Annuler</button>
+      </div>
+      <div class="nc-r-done" id="nc-r-done" hidden><h3>Séance terminée</h3><p id="nc-r-done-text"></p></div>
+      <p class="note">Clavier : Espace pour retourner, 1 à 4 pour noter, Retour arrière pour annuler.</p>
+      <p class="note">Ta progression ici reste dans ce navigateur (en jours), séparée de celle de la calculatrice.</p>
+    </div>
+  </dialog>
+</div>
+<script type="module" src="/cards-assets/0bb7e943b4ba/app.mjs"></script>
+<p class="ctas"><a class="btn btn-2" href="/fr/?view=help&amp;lang=fr&amp;pip=1&amp;pip_page=app&amp;pip_app=cards">Obtenir de l’aide</a></p>
+</main>
+<section class="contact-band" aria-labelledby="contact-h"><div class="wrap contact-in"><div><h2 id="contact-h">Une question ? Un partenariat ? La presse ?</h2><p>Écris-nous à cette adresse :</p></div><a class="contact-mail" href="mailto:mynumgames@gmail.com">mynumgames@gmail.com</a></div></section>
+<footer class="foot"><div class="wrap foot-in">
+<div><p class="logo-t">NUM<b>GAMES</b></p><p>Des jeux gratuits pour NumWorks, Casio et TI.</p><p class="foot-contact"><span class="foot-h">Nous contacter</span>Questions, partenariats, presse : <a href="mailto:mynumgames@gmail.com">mynumgames@gmail.com</a></p><div class="ng-social ng-social--footer" data-no-tr>
+    <div><p class="ng-social-title">Suis NumGames</p></div>
+    <div class="ng-social-links" role="group" aria-label="Suis NumGames"><a href="https://www.youtube.com/@mynumgames" target="_blank" rel="noopener noreferrer">YouTube<span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@numgames2" target="_blank" rel="noopener noreferrer">TikTok<span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/mynumgames/" target="_blank" rel="noopener noreferrer">Instagram<span aria-hidden="true">↗</span></a></div>
+  </div></div>
+<div><p class="foot-h">Jeux</p><ul><li><a href="/fr/jeux/">Tous les jeux</a></li><li><a href="/fr/apps/">Apps</a></li><li><a href="/fr/apps/maker/">NumMaker</a></li><li><a href="/fr/apps/video/">NumVideo</a></li></ul></div>
+<div><p class="foot-h">Par calculatrice</p><ul><li><a href="/fr/calculatrices/n0110/">NumWorks N0110</a></li><li><a href="/fr/calculatrices/n0115/">NumWorks N0115</a></li><li><a href="/fr/calculatrices/n0120/">NumWorks N0120</a></li><li><a href="/fr/calculatrices/graph35e2/">Casio Graph 35+E II</a></li><li><a href="/fr/calculatrices/graph90e/">Casio Graph 90+E</a></li><li><a href="/fr/calculatrices/graphmathplus/">Casio Graph Math+</a></li><li><a href="/fr/calculatrices/fxcg50/">Casio fx-CG50</a></li><li><a href="/fr/calculatrices/fxcg100/">Casio fx-CG100</a></li><li><a href="/fr/calculatrices/fxcg10/">Casio fx-CG10</a></li><li><a href="/fr/calculatrices/fxcg20/">Casio fx-CG20</a></li><li><a href="/fr/calculatrices/ti84pce/">TI-84 Plus CE</a></li><li><a href="/fr/calculatrices/ti84pcepython/">TI-84 Plus CE Python</a></li><li><a href="/fr/calculatrices/ti83pce/">TI-83 Premium CE</a></li><li><a href="/fr/calculatrices/ti84evo/">TI-84 Evo</a></li><li><a href="/fr/calculatrices/tinspirecx/">TI-Nspire CX</a></li><li><a href="/fr/calculatrices/tinspirecxcas/">TI-Nspire CX CAS</a></li><li><a href="/fr/calculatrices/tinspirecx2/">TI-Nspire CX II</a></li><li><a href="/fr/calculatrices/tinspirecx2cas/">TI-Nspire CX II CAS</a></li></ul></div>
+<div><p class="foot-h">Guides</p><ul><li><a href="/fr/installer-des-jeux-sur-numworks/">Installer</a></li><li><a href="/fr/installer-un-fichier-nwa-sur-numworks/">Installer un fichier .nwa</a></li><li><a href="/fr/alternative-numstore/">NumGames ou NumStore</a></li><li><a href="/fr/mode-examen-numworks/">Mode examen</a></li><li><a href="/fr/a-propos/">À propos</a></li></ul></div>
+<div><p class="foot-h">Légal</p><ul><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/conditions/">Conditions d’utilisation</a></li><li><a href="/fr/sous-traitants/">Sous-traitants</a></li><li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/choix-confidentialite/">Choix de confidentialité</a></li></ul></div>
+</div><p class="wrap fine">NumGames est un projet de fans, sans lien avec NumWorks. NumWorks est une marque de NumWorks SAS. Les noms des jeux appartiennent à leurs propriétaires.</p></footer>
+</body>
+</html>

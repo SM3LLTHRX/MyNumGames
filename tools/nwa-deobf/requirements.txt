@@ -1,0 +1,5 @@
+pyelftools>=0.31
+capstone>=5.0
+numpy>=1.24
+pygame>=2.1
+Pillow>=9.0

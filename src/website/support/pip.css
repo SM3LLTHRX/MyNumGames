@@ -1,0 +1,114 @@
+.pip-support, .pip-launch, .pip-center {
+  font: 400 15px/1.45 'DM Sans', system-ui, sans-serif;
+  color: var(--ink);
+}
+.pip-launch {
+  position: fixed;
+  z-index: 75;
+  inset-inline-end: max(18px, env(safe-area-inset-right));
+  inset-block-end: max(18px, env(safe-area-inset-bottom));
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  min-height: 44px;
+  font: 800 24px/1 Handjet, monospace;
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: var(--bevel), var(--sh-s);
+  border: 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+.pip-launch:hover { background: var(--accent-hi, var(--accent)); color: var(--on-accent); }
+.pip-mark {
+  flex: none;
+  width: 18px;
+  height: 16px;
+  display: inline-block;
+  background: currentColor;
+  color: inherit;
+  clip-path: polygon(11% 0,89% 0,89% 13%,100% 13%,100% 68%,89% 68%,89% 81%,44% 81%,22% 100%,22% 81%,11% 81%,11% 68%,0 68%,0 13%,11% 13%);
+  position: relative;
+}
+.pip-mark::after {
+  content: '';
+  position: absolute;
+  width: 3px;
+  height: 4px;
+  top: 5px;
+  left: 5px;
+  background: var(--accent);
+  box-shadow: 5px 0 0 var(--accent);
+}
+dialog.pip-support {
+  position: fixed;
+  inset: auto max(19px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) auto;
+  margin: 0;
+  width: min(480px, calc(100vw - 38px));
+  max-height: min(740px, calc(100dvh - 40px));
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: var(--panel);
+  box-shadow: var(--sh-p, var(--sh-s));
+  animation: pip-enter 160ms ease-out;
+}
+dialog.pip-support::backdrop { background: rgba(2, 7, 7, .53); }
+@keyframes pip-enter { from { opacity: 0; transform: translateY(8px); } }
+.pip-workspace { height: min(650px, calc(100dvh - 40px)); min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.pip-center .pip-workspace { height: min(760px, 82dvh); min-height: min(500px, 82dvh); background: var(--panel); box-shadow: var(--sh-s); }
+.pip-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding: 12px; background: var(--panel-2); border-block-end: 2px solid var(--line); }
+.pip-bar-title { margin: 0 auto 0 0; font: 800 25px/1 Handjet, monospace; color: var(--ink); }
+.pip-title { font: 800 30px/1 Handjet, monospace; margin: 0; }
+:is(.pip-support,.pip-center) :where(p, ul, ol) { margin-block: 0; }
+:is(.pip-support,.pip-center) :focus-visible, .pip-launch:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.pip-body { min-width: 0; min-height: 0; overflow: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 12px; padding: 16px; }
+.pip-stack { display: grid; gap: 10px; align-content: start; min-width: 0; }
+.pip-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.pip-btn {
+  min-height: 40px; border: 2px solid var(--line); background: var(--panel-2); color: var(--ink);
+  padding: 6px 10px; cursor: pointer; font: 800 20px/1 Handjet, monospace;
+}
+.pip-btn:hover:enabled { border-color: var(--accent-text); }
+.pip-btn:disabled { opacity: .55; cursor: default; }
+.pip-primary { background: var(--accent); color: var(--on-accent); }
+.pip-text-btn { min-height: 35px; background: transparent; border-color: transparent; color: var(--accent-text); padding: 2px 5px; font: 700 13px/1.2 'DM Sans', system-ui, sans-serif; }
+.pip-meta { font-size: 13px; color: var(--ink-2); }
+.pip-meta:empty, .pip-status:empty { display: none; }
+.pip-notice { padding: 10px; border-inline-start: 3px solid var(--accent); background: var(--panel-2); }
+.pip-item { display: grid; gap: 6px; padding: 10px; background: var(--panel-2); border: 1px solid var(--line); min-width: 0; overflow-wrap: anywhere; }
+.pip-chat-item { width: min(100%, 45rem); align-self: flex-start; }
+.pip-chat-item[data-sender="user"] { background: var(--panel-3); align-self: flex-end; }
+.pip-chat-item[data-sender="staff"] { border-inline-start: 3px solid var(--accent); }
+.pip-msg-head { display: flex; align-items: baseline; justify-content: space-between; font-size: 13px; }
+.pip-markdown { display: grid; gap: 7px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.pip-markdown :is(ul, ol) { padding-inline-start: 24px; }
+.pip-markdown pre { margin: 0; padding: 8px; background: var(--panel-3); overflow: auto; }
+.pip-markdown pre code { padding: 0; }
+.pip-msg-plain { white-space: pre-wrap; }
+.pip-bottom { padding: 10px 12px 12px; background: var(--panel-2); border-block-start: 2px solid var(--line); }
+.pip-composer { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 8px; }
+:is(.pip-center,.pip-support) :is(textarea, input, select) {
+  width: 100%; padding: 8px; background: var(--panel-3); border: 2px solid var(--line);
+  color: var(--ink); font: 400 16px/1.35 'DM Sans', system-ui, sans-serif;
+}
+.pip-composer textarea { resize: vertical; min-height: 44px; max-height: 132px; }
+.pip-report label { display: grid; gap: 4px; }
+.pip-status { margin-block-start: 7px; color: var(--accent-text); font-size: 13px; }
+.pip-close { font: 700 22px/1 'DM Sans', system-ui, sans-serif; min-width: 40px; }
+.pip-history-item { text-align: start; min-height: 48px; }
+.pip-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 520px) {
+  dialog.pip-support { inset: auto 0 0; width: 100%; max-width: none; max-height: min(780px, 100dvh); }
+  .pip-support .pip-workspace { height: min(780px, 100dvh); }
+  .pip-support .pip-bottom { padding-block-end: max(12px, env(safe-area-inset-bottom)); }
+  .pip-launch { inset-inline-end: max(12px, env(safe-area-inset-right)); inset-block-end: max(14px, env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { dialog.pip-support { animation: none; } }
+.pip-workspace [hidden], .pip-launch[hidden] { display: none; }
+.pip-row-meta { display: block; margin-top: 4px; font: 500 13px/1.3 'DM Sans', system-ui, sans-serif; }
+.pip-unread { min-width: 20px; text-align: center; padding: 2px 4px; background: var(--ink); color: var(--bg); font: 700 12px/1.3 'DM Sans', system-ui, sans-serif; }
+
+.pip-screenshot-preview { display: block; max-width: 100%; max-height: 32vh; object-fit: contain; }
+.pip-screenshots progress { width: 100%; }

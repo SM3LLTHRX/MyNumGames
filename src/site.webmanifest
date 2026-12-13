@@ -1,0 +1,16 @@
+{
+  "name": "NumGames",
+  "short_name": "NumGames",
+  "description": "134 free games for NumWorks, Casio and Texas Instruments. Browse by exact calculator model, compare validation status and choose a version to download.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0F2224",
+  "theme_color": "#0F2224",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

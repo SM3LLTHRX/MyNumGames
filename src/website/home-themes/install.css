@@ -1,0 +1,101 @@
+/* The install part of a theme page (install.js, mounted by the app on /themes/?theme=<id>). Scoped to .ngt; uses the app's
+   own tokens (NumGames.dc.html :root: --panel, --sh-s, --bevel, Handjet...): pixel type, hard shadows, no radius. */
+.ngt { display: block; }
+.ngt [hidden] { display: none !important; }
+.ngt-mode { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 32px; }
+.ngt-mode .ngt-btn[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.ngt-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+.ngt-dialog { width: min(94vw, 560px); max-width: none; padding: 24px; border: 0; background: var(--panel); color: var(--ink); box-shadow: var(--sh-p); }
+.ngt-dialog::backdrop { background: rgba(2, 7, 7, .8); }
+.ngt-dialog p { margin: 16px 0 24px; color: var(--ink-2); }
+.ngt-dialog-actions { display: flex; flex-wrap: wrap; gap: 16px; }
+.ngt-editors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px; margin-top: 20px; }
+.ngt-editor { display: grid; justify-items: start; align-content: start; gap: 12px; padding: 16px; background: var(--panel); box-shadow: var(--sh-s); }
+.ngt-editor-heading { display: flex; align-items: center; gap: 10px; }
+.ngt-editor-heading img { object-fit: cover; background: var(--panel-3); }
+.ngt-editor p { margin: 0; color: var(--ink-2); }
+.ngt-editor small { color: var(--ink-2); }
+.ngt-editor-dialog { width: min(96vw, 1150px); padding: 12px; }
+.ngt-editor-dialog iframe { display: block; width: 100%; height: 75dvh; margin-top: 12px; border: 0; background: var(--panel); }
+#ngt-storage { display: block; width: 100%; height: 22px; accent-color: var(--accent); }
+#ngt-storage-help { margin-bottom: 14px; }
+.ngt h2 { margin: 0; font: 800 clamp(34px, 6vw, 48px)/.95 Handjet, monospace; letter-spacing: .01em; }
+.ngt h3 { margin: 0; font: 800 26px/1.05 Handjet, monospace; letter-spacing: .02em; }
+.ngt-sec { margin: 0 0 56px; scroll-margin-top: 96px; }
+.ngt-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 24px; margin-bottom: 16px; }
+.ngt-hint { margin: 6px 0 0; color: var(--ink-2); }
+.ngt-tools { display: flex; align-items: center; gap: 12px 18px; flex-wrap: wrap; }
+.ngt-tools select { min-height: 44px; max-width: 100%; padding: 6px 12px; color: var(--ink); background: var(--panel-3); font: inherit; }
+.ngt-tools select:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.ngt-search { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 12px; min-width: 240px; cursor: text;
+  background: var(--panel-3); color: var(--ink-2); box-shadow: var(--sh-o), inset 3px 3px 0 0 rgba(0,0,0,.35); }
+.ngt-search svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: square; }
+.ngt-search input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--ink); font: inherit; font-size: 15px; }
+.ngt-search:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+.ngt-link { background: none; border: 0; padding: 6px 0; cursor: pointer; font: inherit; font-weight: 700; color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+.ngt-note { margin: 0 0 20px; padding: 14px 18px; background: var(--panel); box-shadow: var(--sh-o); color: var(--ink-2); }
+.ngt-note.warn { border-left: 8px solid var(--warn); }
+.ngt-count { margin: 0 0 12px; font: 800 24px/1 Handjet, monospace; letter-spacing: .03em; color: var(--ink); }
+
+.ngt-picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 14px; }
+.ngt-pick { position: relative; display: flex; align-items: center; gap: 12px; padding: 10px 12px; cursor: pointer; background: var(--panel);
+  color: var(--ink); box-shadow: var(--bevel), var(--sh-s); transition: transform .08s; }
+.ngt-pick:hover { transform: translate(-2px, -2px); }
+.ngt-pick input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.ngt-pick img { flex: none; width: 44px; height: 44px; image-rendering: pixelated; box-shadow: var(--sh-o); background: var(--panel-3); }
+.ngt-pick b { display: block; font: 800 22px/1 Handjet, monospace; letter-spacing: .02em; }
+.ngt-pick small { display: block; margin-top: 3px; font-size: 13px; color: var(--ink-2); }
+.ngt-pick::after { content: ""; flex: none; margin-left: auto; width: 22px; height: 22px; background: var(--panel-3); box-shadow: var(--sh-o); }
+.ngt-pick:has(input:checked) { background: var(--panel-2); box-shadow: var(--bevel), var(--sh-o), 0 0 0 4px var(--accent), 7px 7px 0 4px var(--line); }
+.ngt-pick:has(input:checked)::after { background: var(--accent); box-shadow: var(--sh-o), inset 0 0 0 5px var(--panel-2); }
+.ngt-pick:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 4px; }
+.ngt-pick.off { opacity: .45; cursor: not-allowed; }
+.ngt-pick.off:hover { transform: none; }
+.ngt-empty { grid-column: 1 / -1; padding: 24px; background: var(--panel); box-shadow: var(--sh-o); color: var(--ink-2); text-align: center; }
+.ngt-more { margin: 22px 0 0; text-align: center; }
+
+.ngt-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 22px 12px; border: 0; cursor: pointer;
+  font: 800 24px/1 Handjet, monospace; letter-spacing: .04em; text-transform: uppercase; background: var(--accent); color: var(--on-accent);
+  box-shadow: var(--bevel), var(--sh-b); }
+.ngt-btn:hover { background: var(--accent-hi); }
+.ngt-btn:active { transform: translate(3px, 3px); box-shadow: var(--bevel-in), var(--sh-press); }
+.ngt-btn.second { background: var(--panel-2); color: var(--ink); }
+.ngt-btn:disabled { opacity: .6; cursor: default; }
+
+.ngt-install { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 4px; }
+.ngt-steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 16px; }
+.ngt-steps li { counter-increment: s; display: grid; grid-template-columns: 52px 1fr; gap: 4px 16px; padding: 16px 18px; background: var(--panel); box-shadow: var(--sh-s); }
+.ngt-steps li::before { content: counter(s); grid-row: span 2; width: 52px; height: 52px; display: grid; place-items: center; background: var(--panel-2);
+  box-shadow: var(--bevel), var(--sh-o); font: 800 34px/1 Handjet, monospace; color: var(--accent-text); }
+.ngt-steps h3 { align-self: end; }
+.ngt-steps p { margin: 0; color: var(--ink-2); }
+.ngt-panel { position: sticky; top: 96px; padding: 20px; background: var(--panel); box-shadow: var(--sh-s); }
+.ngt-panel h3 { margin-bottom: 12px; }
+.ngt-summary { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0 0 18px; }
+.ngt-summary dt { color: var(--ink-2); }
+.ngt-summary dd { margin: 0; font-weight: 700; color: var(--ink); }
+.ngt-panel .ngt-btn { width: 100%; }
+.ngt-msg { margin: 14px 0 0; min-height: 1.5em; color: var(--ink-2); }
+.ngt-msg.ok { color: var(--ok); font-weight: 700; }
+.ngt-msg.bad { color: var(--ink); border-left: 6px solid var(--warn); padding-left: 10px; }
+.ngt-msg.warn { color: var(--ink); border-left: 6px solid var(--warn); padding-left: 10px; }
+.ngt-agree { display: flex; gap: 12px; align-items: flex-start; margin: 16px 0; color: var(--ink); }
+.ngt-agree input { flex: none; width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); }
+.ngt-bar { height: 16px; margin-top: 16px; background: var(--panel-3); box-shadow: var(--sh-o), var(--bevel-in); }
+.ngt-bar > div { height: 100%; width: 0; background: var(--accent); transition: width .2s steps(8); }
+
+@media (max-width: 900px) {
+  .ngt-install { grid-template-columns: 1fr; }
+  .ngt-panel { position: static; }
+}
+@media (max-width: 760px) {
+  .ngt-search { min-width: 0; flex: 1 1 100%; }
+  .ngt-tools { flex: 1 1 100%; }
+  .ngt-picks { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .ngt-pick { flex-direction: column; align-items: flex-start; gap: 8px; padding: 10px; }
+  .ngt-pick::after { position: absolute; top: 10px; right: 10px; }
+  .ngt-pick b { font-size: 20px; }
+  .ngt-steps li { grid-template-columns: 44px 1fr; padding: 14px; gap: 4px 14px; }
+  .ngt-steps li::before { width: 44px; height: 44px; font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) { .ngt-bar > div, .ngt-pick { transition: none; } }

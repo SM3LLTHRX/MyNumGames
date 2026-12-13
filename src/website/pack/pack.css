@@ -1,0 +1,146 @@
+/* Packs page (/?view=pack) in website/prototype/project/NumGames.dc.html. Tokens come from that page's :root
+   (design.md): panels, hard shadows, Handjet titles, the magenta accent. Colours and shadows that depend on state
+   are set inline by the page; this file is layout. */
+/* green text that reads on both themes (the site's --ok is made for dark panels) */
+.ng-pack { --pk-ok: var(--ok); }
+[data-theme="light"] .ng-pack { --pk-ok: #1D7A43; }
+.ng-pack { max-width: 1280px; margin: 0 auto; padding: 40px clamp(16px, 4vw, 32px) 120px; }
+.ng-pack-hero { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 40px; margin-bottom: 36px; }
+.ng-pack-steps { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.ng-pack-steps li { display: flex; align-items: center; gap: 10px; padding: 8px 14px 7px 8px; background: var(--panel); box-shadow: var(--sh-s);
+  font-family: Handjet, monospace; font-weight: 800; font-size: 20px; letter-spacing: .03em; text-transform: uppercase; }
+.ng-pack-steps li > span { width: 28px; height: 28px; display: grid; place-items: center; background: var(--accent); color: var(--on-accent); box-shadow: var(--sh-o); }
+
+.ng-pack-cols { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 32px; align-items: start; }
+.ng-pack-side { position: sticky; top: 96px; display: flex; flex-direction: column; gap: 24px;
+  /* taller than the window: the panel scrolls on its own (Install stays pinned at its bottom, below) */
+  max-height: calc(100vh - 112px); overflow-y: auto; overscroll-behavior: contain; padding: 0 10px 10px 0; margin-right: -10px;
+  scrollbar-width: thin; scrollbar-color: var(--ink-3) transparent; }
+
+/* the catalog */
+.ng-pack-tools { display: flex; flex-direction: column; gap: 14px; }
+.ng-pack-search { display: flex; align-items: center; gap: 10px; height: 50px; padding: 0 14px; background: var(--panel-3); color: var(--ink-2); }
+.ng-pack-search input { flex: 1; min-width: 0; background: transparent; border: 0; outline: none; color: var(--ink); font-size: 16px; }
+.ng-pack-cats { display: flex; flex-wrap: wrap; gap: 8px; }
+.ng-pack-cats button { min-height: 40px; padding: 7px 14px 5px; border: 0; cursor: pointer; font-family: Handjet, monospace; font-weight: 800;
+  font-size: 19px; letter-spacing: .03em; text-transform: uppercase; }
+.ng-pack-count { margin: 18px 0 12px; font-size: 15px; color: var(--ink-2); }
+.ng-pack-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.ng-pack-tile { display: grid; grid-template-columns: 55px minmax(0, 1fr); grid-template-rows: auto auto; gap: 12px 14px; padding: 14px;
+  background: var(--panel); }
+.ng-pack-tile img { image-rendering: pixelated; box-shadow: var(--sh-o); background: var(--screen); }
+.ng-pack-tile-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ng-pack-tile-txt strong { font-family: Handjet, monospace; font-weight: 800; font-size: 24px; line-height: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ng-pack-tile-txt > span { font-size: 14px; color: var(--ink-2); }
+.ng-pack-size { font-variant-numeric: tabular-nums; }
+.ng-pack-tile button { grid-column: 1 / -1; display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border: 0;
+  cursor: pointer; font-family: Handjet, monospace; font-weight: 800; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; }
+.ng-pack-tile button:active:not(:disabled) { transform: translate(2px, 2px); }
+.ng-pack-tile button:disabled { cursor: not-allowed; }
+
+/* the pack itself: a big cartridge */
+.ng-pack-cart { position: relative; padding: 22px 20px 20px; background: var(--panel-2); display: flex; flex-direction: column; gap: 12px; }
+.ng-pack-cart::before { content: ""; position: absolute; left: 20px; right: 20px; top: 0; height: 8px; background: var(--accent); }
+.ng-pack-cart-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 4px; }
+.ng-pack-label { font-family: Handjet, monospace; font-weight: 800; font-size: 30px; text-transform: uppercase; letter-spacing: .03em; }
+.ng-pack-n { font-size: 15px; color: var(--ink-2); }
+.ng-pack-name { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.ng-pack-name input { height: 52px; padding: 0 14px; background: var(--screen); color: var(--lcd); border: 0; outline: none;
+  box-shadow: var(--sh-o), inset 3px 3px 0 0 rgba(0, 0, 0, .45); font-family: Handjet, monospace; font-weight: 800; font-size: 28px; letter-spacing: .03em; }
+[data-theme="light"] .ng-pack-name input { background: var(--panel); color: var(--ink); box-shadow: var(--sh-o), inset 3px 3px 0 0 rgba(16, 32, 33, .12); }
+.ng-pack-name input:focus-visible { box-shadow: var(--sh-o), 0 0 0 3px var(--focus); }
+.ng-pack-help { margin: 0; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+.ng-pack-models { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.ng-pack-models button { min-height: 42px; border: 0; cursor: pointer; font-family: Handjet, monospace; font-weight: 800; font-size: 20px; }
+.ng-pack-empty { display: flex; align-items: center; gap: 14px; padding: 16px; background: var(--panel); box-shadow: inset 0 0 0 2px var(--ink-3); }
+.ng-pack-empty p { margin: 0; font-size: 15px; color: var(--ink-2); }
+.ng-pack-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; max-height: 330px; overflow: auto; }
+.ng-pack-list li { display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 0; background: var(--panel); box-shadow: var(--sh-o); }
+.ng-pack-dot { flex: none; width: 6px; align-self: stretch; }
+.ng-pack-list img { flex: none; image-rendering: pixelated; }
+.ng-pack-list-t { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.ng-pack-list-t strong { font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ng-pack-list-t small { font-size: 12px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.ng-pack-list-act { flex: none; display: flex; gap: 4px; }
+.ng-pack-list-act button { width: 32px; height: 32px; display: grid; place-items: center; border: 0; cursor: pointer; background: var(--panel-2); color: var(--ink); box-shadow: var(--bevel); }
+.ng-pack-list-act button:hover:not(:disabled) { background: var(--accent); color: var(--on-accent); }
+.ng-pack-list-act button:disabled { opacity: .35; cursor: default; }
+
+.ng-pack-meter { display: flex; flex-direction: column; gap: 10px; }
+.ng-pack-bar { position: relative; display: flex; height: 22px; background: var(--panel-3); box-shadow: var(--sh-o); overflow: hidden; }
+.ng-pack-bar > span { height: 100%; box-shadow: inset -2px 0 0 0 var(--line); }
+.ng-pack-bar i { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--ink); opacity: .55; }
+.ng-pack-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; }
+.ng-pack-stats div { padding: 8px 10px 6px; background: var(--panel); box-shadow: var(--sh-o); }
+.ng-pack-stats dt { font-size: 12px; font-weight: 600; color: var(--ink-2); }
+.ng-pack-stats dd { margin: 0; font-family: Handjet, monospace; font-weight: 800; font-size: 26px; line-height: 1; font-variant-numeric: tabular-nums; }
+.ng-pack-fit, .ng-pack-warn, .ng-pack-err, .ng-pack-ok { margin: 0; padding: 10px 12px; background: var(--panel); font-size: 14px; line-height: 1.45; }
+.ng-pack-err { background: var(--warn); color: #0B1416; font-weight: 600; box-shadow: var(--sh-o); }
+.ng-pack-ok { box-shadow: 0 0 0 3px var(--ok); font-weight: 600; }
+.ng-pack-prog { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; }
+.ng-pack-prog div { height: 14px; background: var(--panel-3); box-shadow: var(--sh-o); }
+.ng-pack-prog i { display: block; height: 100%; background: var(--accent); transition: width .2s steps(4); }
+.ng-pack-install { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 64px; padding: 16px 20px 13px; border: 0;
+  cursor: pointer; font-family: Handjet, monospace; font-weight: 800; font-size: 30px; letter-spacing: .04em; text-transform: uppercase; line-height: 1; }
+.ng-pack-install:disabled { opacity: .45; cursor: not-allowed; }
+/* in the scrolling panel, Install sticks to the bottom so it is always in reach */
+/* Install stays pinned at the bottom of the panel, on a strip of page background so nothing shows under it */
+.ng-pack-side .ng-pack-dock { position: sticky; bottom: -10px; z-index: 2; margin: -12px 0 -10px; padding: 12px 8px 10px 0;
+  background: var(--bg); display: flex; flex-direction: column; }
+.ng-pack-side .ng-pack-install:disabled { opacity: 1; filter: grayscale(.85) brightness(.85); }
+
+/* the calculator plugged in */
+.ng-pack-calc { display: flex; flex-direction: column; gap: 8px; padding: 12px; background: var(--panel); box-shadow: var(--sh-o); }
+.ng-pack-calc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.ng-pack-calc-top strong { font-family: Handjet, monospace; font-weight: 800; font-size: 22px; color: var(--ink); }
+.ng-pack-calc-l, .ng-pack-calc-after { margin: 0; font-size: 14px; line-height: 1.4; }
+.ng-pack-calc-after { font-weight: 700; }
+.ng-pack-link { align-self: flex-start; padding: 0; border: 0; background: none; cursor: pointer; color: var(--accent-text); font-size: 14px; font-weight: 600;
+  text-decoration: underline; text-underline-offset: 3px; }
+.ng-pack-check { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; border: 0; cursor: pointer; background: var(--panel-2);
+  color: var(--ink); font-family: Handjet, monospace; font-weight: 800; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; }
+.ng-pack-check:hover:not(:disabled) { background: var(--accent); color: var(--on-accent); }
+.ng-pack-check:disabled { opacity: .6; cursor: progress; }
+.ng-pack-tile .ng-pack-noroom { align-self: flex-start; margin-top: 4px; padding: 2px 6px 1px; background: var(--warn); color: #0B1416; font-size: 12px; font-weight: 700; }
+.ng-pack-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.ng-pack-row button { min-height: 44px; padding: 8px 6px 6px; border: 0; cursor: pointer; background: var(--panel); color: var(--ink);
+  font-family: Handjet, monospace; font-weight: 800; font-size: 19px; letter-spacing: .03em; text-transform: uppercase; }
+.ng-pack-row button:disabled { opacity: .45; cursor: not-allowed; }
+
+.ng-pack-saved h2 { margin: 0 0 4px; font-family: Handjet, monospace; font-weight: 800; font-size: 30px; }
+.ng-pack-saved ul { margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.ng-pack-saved li { display: flex; background: var(--panel); }
+.ng-pack-open { flex: 1; min-width: 0; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 12px; border: 0;
+  cursor: pointer; background: transparent; color: var(--ink); text-align: left; }
+.ng-pack-open strong { font-family: Handjet, monospace; font-weight: 800; font-size: 22px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ng-pack-open small { flex: none; font-size: 13px; color: var(--ink-2); }
+.ng-pack-open:hover { background: var(--panel-2); }
+.ng-pack-del { flex: none; width: 44px; border: 0; cursor: pointer; background: transparent; color: var(--ink-2); }
+.ng-pack-del:hover { background: var(--accent); color: var(--on-accent); }
+
+.ng-pack-mbar { display: none; }
+
+/* home banner and the game page's "Add to a pack" */
+.ng-pack-promo { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; padding: 24px 28px; background: var(--panel); box-shadow: var(--sh-b); }
+.ng-pack-promo h2 { margin: 0 0 6px; font-family: Handjet, monospace; font-weight: 800; font-size: clamp(34px, 7vw, 46px); line-height: .9; }
+.ng-pack-promo p { margin: 0; max-width: 620px; font-size: 16px; color: var(--ink-2); }
+.ng-pack-promo-icons { display: flex; }
+.ng-pack-promo-icons img { width: 44px; height: 45px; image-rendering: pixelated; box-shadow: var(--sh-o); margin-left: -10px; background: var(--screen); }
+.ng-pack-promo-icons img:first-child { margin-left: 0; }
+.ng-pack-promo a { margin-left: auto; display: inline-flex; align-items: center; gap: 10px; padding: 14px 18px 11px; text-decoration: none;
+  font-family: Handjet, monospace; font-weight: 800; font-size: 24px; letter-spacing: .04em; text-transform: uppercase; line-height: 1; }
+
+@media (max-width: 980px) {
+  .ng-pack-cols { grid-template-columns: minmax(0, 1fr); }
+  .ng-pack-side { position: static; max-height: none; overflow: visible; padding: 0; margin: 0; }
+  .ng-pack-side .ng-pack-dock { position: static; margin: 0; padding: 0; background: none; }
+  .ng-pack-mbar { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 30; display: flex; justify-content: space-between; align-items: center;
+    gap: 12px; padding: 14px 16px 11px; text-decoration: none; font-family: Handjet, monospace; font-weight: 800; font-size: 22px; letter-spacing: .03em; }
+  .ng-pack-mbar > span:last-child { display: inline-flex; align-items: center; gap: 6px; text-transform: uppercase; }
+}
+@media (max-width: 520px) {
+  .ng-pack-grid { grid-template-columns: minmax(0, 1fr); }
+  .ng-pack-stats dd { font-size: 22px; }
+  .ng-pack-promo a { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .ng-pack-prog i { transition: none; } }

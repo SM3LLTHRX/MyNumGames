@@ -1,0 +1,2900 @@
+[
+ {
+  "id": "fourplayer",
+  "t": "2 3 4 Players",
+  "icon": "icons/fourplayer.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/fourplayer/1.24.19/fourplayer.nwa",
+    "size": 129452,
+    "sha256": "787a96dbd43ca546e1be0bf204109350586d4c9e9988741cc68bc9c67cce371f"
+   },
+   "n0115": {
+    "path": "games/fourplayer/1.24.19/fourplayer.nwa",
+    "size": 129452,
+    "sha256": "787a96dbd43ca546e1be0bf204109350586d4c9e9988741cc68bc9c67cce371f"
+   },
+   "n0120": {
+    "path": "games/fourplayer/1.24.19/fourplayer.nwa",
+    "size": 129452,
+    "sha256": "787a96dbd43ca546e1be0bf204109350586d4c9e9988741cc68bc9c67cce371f"
+   }
+  }
+ },
+ {
+  "id": "twoplayer",
+  "t": "2 Players",
+  "icon": "icons/twoplayer.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/twoplayer/1.16.0/twoplayer.nwa",
+    "size": 45916,
+    "sha256": "df54ff5cd27a888b60151669aa9b2f567f170bade04620033f12d4605673c7ad"
+   },
+   "n0115": {
+    "path": "games/twoplayer/1.16.0/twoplayer.nwa",
+    "size": 45916,
+    "sha256": "df54ff5cd27a888b60151669aa9b2f567f170bade04620033f12d4605673c7ad"
+   },
+   "n0120": {
+    "path": "games/twoplayer/1.16.0/twoplayer.nwa",
+    "size": 45916,
+    "sha256": "df54ff5cd27a888b60151669aa9b2f567f170bade04620033f12d4605673c7ad"
+   }
+  }
+ },
+ {
+  "id": "g2048",
+  "t": "2048",
+  "icon": "icons/g2048.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/g2048/1.7.0/g2048.nwa",
+    "size": 24628,
+    "sha256": "c95de88b486658cafebf0669ca977aa6316bc3a93df673514259f2fbef3cb421"
+   },
+   "n0115": {
+    "path": "games/g2048/1.7.0/g2048.nwa",
+    "size": 24628,
+    "sha256": "c95de88b486658cafebf0669ca977aa6316bc3a93df673514259f2fbef3cb421"
+   },
+   "n0120": {
+    "path": "games/g2048/1.7.0/g2048.nwa",
+    "size": 24628,
+    "sha256": "c95de88b486658cafebf0669ca977aa6316bc3a93df673514259f2fbef3cb421"
+   }
+  }
+ },
+ {
+  "id": "ailesambre",
+  "t": "Ailes d’Ambre",
+  "icon": "icons/ailesambre.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/ailesambre/1.0.1/ailesambre-lite.nwa",
+    "size": 36616,
+    "sha256": "dba2b51cd79fb9724491f4233d4f78a2e22846d8502d2d19c50e5a30d204db8a"
+   },
+   "n0115": {
+    "path": "games/ailesambre/1.0.1/ailesambre-lite.nwa",
+    "size": 36616,
+    "sha256": "dba2b51cd79fb9724491f4233d4f78a2e22846d8502d2d19c50e5a30d204db8a"
+   },
+   "n0120": {
+    "path": "games/ailesambre/1.0.1/ailesambre.nwa",
+    "size": 39112,
+    "sha256": "3f1045b10345de4e9b8f3d757490441cc6617a5e650926f63e5bfdff0549a4cc"
+   }
+  }
+ },
+ {
+  "id": "amongus",
+  "t": "Among Us",
+  "icon": "icons/amongus.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/amongus/1.24.19/amongus.nwa",
+    "size": 1668372,
+    "sha256": "6d33344d044fba5a91257d3512cb35191156ffdfb21f770de126c30a99ec1340"
+   },
+   "n0115": {
+    "path": "games/amongus/1.24.19/amongus.nwa",
+    "size": 1668372,
+    "sha256": "6d33344d044fba5a91257d3512cb35191156ffdfb21f770de126c30a99ec1340"
+   },
+   "n0120": {
+    "path": "games/amongus/1.24.19/amongus.nwa",
+    "size": 1668372,
+    "sha256": "6d33344d044fba5a91257d3512cb35191156ffdfb21f770de126c30a99ec1340"
+   }
+  }
+ },
+ {
+  "id": "angrybirds",
+  "t": "Angry Birds",
+  "icon": "icons/angrybirds.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/angrybirds/1.24.19/angrybirds.nwa",
+    "size": 1800824,
+    "sha256": "42b2a16bdea47c8649c4eee3931f3441be33cf90270ab9cd2d2603a6e021b3d5"
+   },
+   "n0115": {
+    "path": "games/angrybirds/1.24.19/angrybirds.nwa",
+    "size": 1800824,
+    "sha256": "42b2a16bdea47c8649c4eee3931f3441be33cf90270ab9cd2d2603a6e021b3d5"
+   },
+   "n0120": {
+    "path": "games/angrybirds/1.24.19/angrybirds.nwa",
+    "size": 1800824,
+    "sha256": "42b2a16bdea47c8649c4eee3931f3441be33cf90270ab9cd2d2603a6e021b3d5"
+   }
+  }
+ },
+ {
+  "id": "archipelcourants",
+  "t": "Archipel des Courants",
+  "icon": "icons/archipelcourants.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/archipelcourants/1.0.1/archipelcourants-lite.nwa",
+    "size": 44392,
+    "sha256": "e85d11124bb7d84df729ddd1349154fdddfbd5822ed4b3e897bea7f5166c0ac6"
+   },
+   "n0115": {
+    "path": "games/archipelcourants/1.0.1/archipelcourants-lite.nwa",
+    "size": 44392,
+    "sha256": "e85d11124bb7d84df729ddd1349154fdddfbd5822ed4b3e897bea7f5166c0ac6"
+   },
+   "n0120": {
+    "path": "games/archipelcourants/1.0.1/archipelcourants.nwa",
+    "size": 47012,
+    "sha256": "98cd36e7cd40509dc51770da3d0ae4e1daa155aca29248eb2ca55b365c1311cc"
+   }
+  }
+ },
+ {
+  "id": "atelierspirale",
+  "t": "Atelier Spirale",
+  "icon": "icons/atelierspirale.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/atelierspirale/1.0.1/atelierspirale-lite.nwa",
+    "size": 40520,
+    "sha256": "2319c6c99428748ef47927e2cf058cb6d62c626dca1b1aefbe31601c1256733e"
+   },
+   "n0115": {
+    "path": "games/atelierspirale/1.0.1/atelierspirale-lite.nwa",
+    "size": 40520,
+    "sha256": "2319c6c99428748ef47927e2cf058cb6d62c626dca1b1aefbe31601c1256733e"
+   },
+   "n0120": {
+    "path": "games/atelierspirale/1.0.1/atelierspirale.nwa",
+    "size": 42668,
+    "sha256": "40e9922dc345d32ba17b7cca6104d42728dc5ea28509e7d7ebc861281eae6440"
+   }
+  }
+ },
+ {
+  "id": "badtime",
+  "t": "Bad Time Simulator",
+  "icon": "icons/badtime.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/badtime/1.24.19/badtime.nwa",
+    "size": 193164,
+    "sha256": "583b540f284eeb59e08cbf428231c69fb75bebf3f0b1de686ef18e0a6ada3547"
+   },
+   "n0115": {
+    "path": "games/badtime/1.24.19/badtime.nwa",
+    "size": 193164,
+    "sha256": "583b540f284eeb59e08cbf428231c69fb75bebf3f0b1de686ef18e0a6ada3547"
+   },
+   "n0120": {
+    "path": "games/badtime/1.24.19/badtime.nwa",
+    "size": 193164,
+    "sha256": "583b540f284eeb59e08cbf428231c69fb75bebf3f0b1de686ef18e0a6ada3547"
+   }
+  }
+ },
+ {
+  "id": "balatro",
+  "t": "Balatro",
+  "icon": "icons/balatro.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/balatro/1.7.0/balatro.nwa",
+    "size": 288932,
+    "sha256": "b3376014f37b0035c1c2c75e1f24a9805b0411370e21376159a6f35515c70a45"
+   },
+   "n0115": {
+    "path": "games/balatro/1.7.0/balatro.nwa",
+    "size": 288932,
+    "sha256": "b3376014f37b0035c1c2c75e1f24a9805b0411370e21376159a6f35515c70a45"
+   },
+   "n0120": {
+    "path": "games/balatro/1.7.0/balatro.nwa",
+    "size": 288932,
+    "sha256": "b3376014f37b0035c1c2c75e1f24a9805b0411370e21376159a6f35515c70a45"
+   }
+  }
+ },
+ {
+  "id": "blockblast",
+  "t": "Block Blast",
+  "icon": "icons/blockblast.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/blockblast/1.16.0/blockblast.nwa",
+    "size": 37180,
+    "sha256": "62776093650d40ebf47f8938d6a5e84ae6d2e8ec65d8d837e809a80e2b09ce70"
+   },
+   "n0115": {
+    "path": "games/blockblast/1.16.0/blockblast.nwa",
+    "size": 37180,
+    "sha256": "62776093650d40ebf47f8938d6a5e84ae6d2e8ec65d8d837e809a80e2b09ce70"
+   },
+   "n0120": {
+    "path": "games/blockblast/1.16.0/blockblast.nwa",
+    "size": 37180,
+    "sha256": "62776093650d40ebf47f8938d6a5e84ae6d2e8ec65d8d837e809a80e2b09ce70"
+   }
+  }
+ },
+ {
+  "id": "breakout",
+  "t": "Block Breaker",
+  "icon": "icons/breakout.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/breakout/1.7.0/breakout.nwa",
+    "size": 26132,
+    "sha256": "b602df04c0a3d8f1562e200da9ac8f9542faaa848c9e3d5686a76e92051d0acb"
+   },
+   "n0115": {
+    "path": "games/breakout/1.7.0/breakout.nwa",
+    "size": 26132,
+    "sha256": "b602df04c0a3d8f1562e200da9ac8f9542faaa848c9e3d5686a76e92051d0acb"
+   },
+   "n0120": {
+    "path": "games/breakout/1.7.0/breakout.nwa",
+    "size": 26132,
+    "sha256": "b602df04c0a3d8f1562e200da9ac8f9542faaa848c9e3d5686a76e92051d0acb"
+   }
+  }
+ },
+ {
+  "id": "buckshot",
+  "t": "Buckshot Roulette",
+  "icon": "icons/buckshot.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/buckshot/1.7.0/buckshot.nwa",
+    "size": 265956,
+    "sha256": "dca8f0f17f722e778f0537719246bf52f52cdd8e4e30f31dbc0bf41223ad4f74"
+   },
+   "n0115": {
+    "path": "games/buckshot/1.7.0/buckshot.nwa",
+    "size": 265956,
+    "sha256": "dca8f0f17f722e778f0537719246bf52f52cdd8e4e30f31dbc0bf41223ad4f74"
+   },
+   "n0120": {
+    "path": "games/buckshot/1.7.0/buckshot.nwa",
+    "size": 265956,
+    "sha256": "dca8f0f17f722e778f0537719246bf52f52cdd8e4e30f31dbc0bf41223ad4f74"
+   }
+  }
+ },
+ {
+  "id": "bunker",
+  "t": "Bunker",
+  "icon": "icons/bunker.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/bunker/1.0.0/bunker.nwa",
+    "size": 408688,
+    "sha256": "56cb2aee58f8b3a2346f0ae38501afff659e62575d956e3c092c1973238226b6"
+   },
+   "n0115": {
+    "path": "games/bunker/1.0.0/bunker.nwa",
+    "size": 408688,
+    "sha256": "56cb2aee58f8b3a2346f0ae38501afff659e62575d956e3c092c1973238226b6"
+   },
+   "n0120": {
+    "path": "games/bunker/1.0.0/bunker.nwa",
+    "size": 408688,
+    "sha256": "56cb2aee58f8b3a2346f0ae38501afff659e62575d956e3c092c1973238226b6"
+   }
+  }
+ },
+ {
+  "id": "capdrift",
+  "t": "Cap Drift",
+  "icon": "icons/capdrift.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/capdrift/1.0.1/capdrift-lite.nwa",
+    "size": 41504,
+    "sha256": "fbc7c744a663fccd42265dc9a4e53c3d5ae1c891813c56e583a4a05ea36337d0"
+   },
+   "n0115": {
+    "path": "games/capdrift/1.0.1/capdrift-lite.nwa",
+    "size": 41504,
+    "sha256": "fbc7c744a663fccd42265dc9a4e53c3d5ae1c891813c56e583a4a05ea36337d0"
+   },
+   "n0120": {
+    "path": "games/capdrift/1.0.1/capdrift.nwa",
+    "size": 44060,
+    "sha256": "3b942a2a7c315a2b08329347603cf16249533abb59972783ea63c856b810c3c0"
+   }
+  }
+ },
+ {
+  "id": "catninja",
+  "t": "Cat Ninja",
+  "icon": "icons/catninja.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/catninja/1.24.19/catninja.nwa",
+    "size": 236648,
+    "sha256": "e6e88dd1a06ebc8a5ba2cc93bd1151f5713c9d264a3c5d520d9aa6b51e91a5f3"
+   },
+   "n0115": {
+    "path": "games/catninja/1.24.19/catninja.nwa",
+    "size": 236648,
+    "sha256": "e6e88dd1a06ebc8a5ba2cc93bd1151f5713c9d264a3c5d520d9aa6b51e91a5f3"
+   },
+   "n0120": {
+    "path": "games/catninja/1.24.19/catninja.nwa",
+    "size": 236648,
+    "sha256": "e6e88dd1a06ebc8a5ba2cc93bd1151f5713c9d264a3c5d520d9aa6b51e91a5f3"
+   }
+  }
+ },
+ {
+  "id": "celeste",
+  "t": "Celeste",
+  "icon": "icons/celeste.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/celeste/1.7.0/celeste.nwa",
+    "size": 2595300,
+    "sha256": "ef977a8660fbaf9044ced95dea7616695c9daa78413fed218679c8fdb0fbfb32"
+   },
+   "n0115": {
+    "path": "games/celeste/1.7.0/celeste.nwa",
+    "size": 2595300,
+    "sha256": "ef977a8660fbaf9044ced95dea7616695c9daa78413fed218679c8fdb0fbfb32"
+   },
+   "n0120": {
+    "path": "games/celeste/1.7.0/celeste.nwa",
+    "size": 2595300,
+    "sha256": "ef977a8660fbaf9044ced95dea7616695c9daa78413fed218679c8fdb0fbfb32"
+   }
+  }
+ },
+ {
+  "id": "championisland",
+  "t": "Champion Island",
+  "icon": "icons/championisland.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/championisland/1.7.0/championisland.nwa",
+    "size": 2186072,
+    "sha256": "0602f24caf91760117e2697f2ca7dcc58984d82d7d22c1f390bffe7442873516"
+   },
+   "n0115": {
+    "path": "games/championisland/1.7.0/championisland.nwa",
+    "size": 2186072,
+    "sha256": "0602f24caf91760117e2697f2ca7dcc58984d82d7d22c1f390bffe7442873516"
+   },
+   "n0120": {
+    "path": "games/championisland/1.7.0/championisland.nwa",
+    "size": 2186072,
+    "sha256": "0602f24caf91760117e2697f2ca7dcc58984d82d7d22c1f390bffe7442873516"
+   }
+  }
+ },
+ {
+  "id": "dinorun",
+  "t": "Chrome Dino",
+  "icon": "icons/dinorun.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/dinorun/1.16.0/dinorun.nwa",
+    "size": 31656,
+    "sha256": "e72beea2e2e703dfbf668c684e09d2badb3d88050ca52576e367132248f2cef3"
+   },
+   "n0115": {
+    "path": "games/dinorun/1.16.0/dinorun.nwa",
+    "size": 31656,
+    "sha256": "e72beea2e2e703dfbf668c684e09d2badb3d88050ca52576e367132248f2cef3"
+   },
+   "n0120": {
+    "path": "games/dinorun/1.16.0/dinorun.nwa",
+    "size": 31656,
+    "sha256": "e72beea2e2e703dfbf668c684e09d2badb3d88050ca52576e367132248f2cef3"
+   }
+  }
+ },
+ {
+  "id": "circloo",
+  "t": "circloO",
+  "icon": "icons/circloo.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/circloo/1.24.19/circloo.nwa",
+    "size": 133020,
+    "sha256": "7a2bed46c466c61d7b2d5ba5108e861ebd7099a380dfbc3e7af17e0b6132f650"
+   },
+   "n0115": {
+    "path": "games/circloo/1.24.19/circloo.nwa",
+    "size": 133020,
+    "sha256": "7a2bed46c466c61d7b2d5ba5108e861ebd7099a380dfbc3e7af17e0b6132f650"
+   },
+   "n0120": {
+    "path": "games/circloo/1.24.19/circloo.nwa",
+    "size": 133020,
+    "sha256": "7a2bed46c466c61d7b2d5ba5108e861ebd7099a380dfbc3e7af17e0b6132f650"
+   }
+  }
+ },
+ {
+  "id": "circuitko",
+  "t": "Circuit KO",
+  "icon": "icons/circuitko.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/circuitko/1.0.1/circuitko-lite.nwa",
+    "size": 84936,
+    "sha256": "9c09a1224e4eb730f85b111e8ba1ecb13096e3abb34ff774e86af76c8c4d51ab"
+   },
+   "n0115": {
+    "path": "games/circuitko/1.0.1/circuitko-lite.nwa",
+    "size": 84936,
+    "sha256": "9c09a1224e4eb730f85b111e8ba1ecb13096e3abb34ff774e86af76c8c4d51ab"
+   },
+   "n0120": {
+    "path": "games/circuitko/1.0.1/circuitko.nwa",
+    "size": 87548,
+    "sha256": "261fe310691c83f24f4c6e547ff08bb6ab819b6c6fce37cd87978ac1107eca8c"
+   }
+  }
+ },
+ {
+  "id": "clashroyale",
+  "t": "Clash Royale",
+  "icon": "icons/clashroyale.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/clashroyale/1.24.19/clashroyale.nwa",
+    "size": 1347576,
+    "sha256": "a85e7a68afae5feaebdf1defa2b186927d15d50478df0ca8f42338e09b7bcf8a"
+   },
+   "n0115": {
+    "path": "games/clashroyale/1.24.19/clashroyale.nwa",
+    "size": 1347576,
+    "sha256": "a85e7a68afae5feaebdf1defa2b186927d15d50478df0ca8f42338e09b7bcf8a"
+   },
+   "n0120": {
+    "path": "games/clashroyale/1.24.19/clashroyale.nwa",
+    "size": 1347576,
+    "sha256": "a85e7a68afae5feaebdf1defa2b186927d15d50478df0ca8f42338e09b7bcf8a"
+   }
+  }
+ },
+ {
+  "id": "clubminuit",
+  "t": "Club Minuit",
+  "icon": "icons/clubminuit.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/clubminuit/1.0.1/clubminuit-lite.nwa",
+    "size": 97492,
+    "sha256": "2cf27ae77efc796ccdcf8b896c99a124bc7fa465ea428221dc824b02cedd1fe1"
+   },
+   "n0115": {
+    "path": "games/clubminuit/1.0.1/clubminuit-lite.nwa",
+    "size": 97492,
+    "sha256": "2cf27ae77efc796ccdcf8b896c99a124bc7fa465ea428221dc824b02cedd1fe1"
+   },
+   "n0120": {
+    "path": "games/clubminuit/1.0.1/clubminuit.nwa",
+    "size": 100204,
+    "sha256": "f41a20aff1eb2f0c582ef3bc017f12f427ef9ea8eab28580aae0269cdabce5d0"
+   }
+  }
+ },
+ {
+  "id": "comptoirbrume",
+  "t": "Comptoir Brume",
+  "icon": "icons/comptoirbrume.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/comptoirbrume/1.0.1/comptoirbrume-lite.nwa",
+    "size": 45296,
+    "sha256": "f2fb942ec90cb0e9f411bdfe8e0a68b2dd17eeea450c9415470aa7ed187ae2df"
+   },
+   "n0115": {
+    "path": "games/comptoirbrume/1.0.1/comptoirbrume-lite.nwa",
+    "size": 45296,
+    "sha256": "f2fb942ec90cb0e9f411bdfe8e0a68b2dd17eeea450c9415470aa7ed187ae2df"
+   },
+   "n0120": {
+    "path": "games/comptoirbrume/1.0.1/comptoirbrume.nwa",
+    "size": 47840,
+    "sha256": "aaa8bccd11661e5fea09897f362ddb7cdc63abbf0fae11922e76444916c56412"
+   }
+  }
+ },
+ {
+  "id": "connectfour",
+  "t": "Connect 4",
+  "icon": "icons/connectfour.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/connectfour/1.7.0/connectfour.nwa",
+    "size": 28788,
+    "sha256": "6d0dae32bb8c4152f3f8b8618b92794908208c62bf8c1ad8df52ab58cf8e51fd"
+   },
+   "n0115": {
+    "path": "games/connectfour/1.7.0/connectfour.nwa",
+    "size": 28788,
+    "sha256": "6d0dae32bb8c4152f3f8b8618b92794908208c62bf8c1ad8df52ab58cf8e51fd"
+   },
+   "n0120": {
+    "path": "games/connectfour/1.7.0/connectfour.nwa",
+    "size": 28788,
+    "sha256": "6d0dae32bb8c4152f3f8b8618b92794908208c62bf8c1ad8df52ab58cf8e51fd"
+   }
+  }
+ },
+ {
+  "id": "cookieclicker",
+  "t": "Cookie Clicker",
+  "icon": "icons/cookieclicker.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/cookieclicker/1.16.0/cookieclicker.nwa",
+    "size": 2080812,
+    "sha256": "20a4e4bf67ea49373d025fc145b572be5eaee07b4a52fd653df10409b6197466"
+   },
+   "n0115": {
+    "path": "games/cookieclicker/1.16.0/cookieclicker.nwa",
+    "size": 2080812,
+    "sha256": "20a4e4bf67ea49373d025fc145b572be5eaee07b4a52fd653df10409b6197466"
+   },
+   "n0120": {
+    "path": "games/cookieclicker/1.16.0/cookieclicker.nwa",
+    "size": 2080812,
+    "sha256": "20a4e4bf67ea49373d025fc145b572be5eaee07b4a52fd653df10409b6197466"
+   }
+  }
+ },
+ {
+  "id": "coreball",
+  "t": "Core Ball",
+  "icon": "icons/coreball.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/coreball/1.16.0/coreball.nwa",
+    "size": 30372,
+    "sha256": "10f5998ea5c8031ecc1b389bc708123e8e42a5b5706e9849564b4c5acc1a85b4"
+   },
+   "n0115": {
+    "path": "games/coreball/1.16.0/coreball.nwa",
+    "size": 30372,
+    "sha256": "10f5998ea5c8031ecc1b389bc708123e8e42a5b5706e9849564b4c5acc1a85b4"
+   },
+   "n0120": {
+    "path": "games/coreball/1.16.0/coreball.nwa",
+    "size": 30372,
+    "sha256": "10f5998ea5c8031ecc1b389bc708123e8e42a5b5706e9849564b4c5acc1a85b4"
+   }
+  }
+ },
+ {
+  "id": "courdumidi",
+  "t": "Cour du Midi",
+  "icon": "icons/courdumidi.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/courdumidi/1.0.1/courdumidi-lite.nwa",
+    "size": 47312,
+    "sha256": "39a04a1997365b25ba331652c65139021eb28014bf311af93e688b84c9623379"
+   },
+   "n0115": {
+    "path": "games/courdumidi/1.0.1/courdumidi-lite.nwa",
+    "size": 47312,
+    "sha256": "39a04a1997365b25ba331652c65139021eb28014bf311af93e688b84c9623379"
+   },
+   "n0120": {
+    "path": "games/courdumidi/1.0.1/courdumidi.nwa",
+    "size": 49472,
+    "sha256": "a4c2b6dde82560d65a3161e6f7d8e6b3c93fb7602df3dbc1aa674be52033479d"
+   }
+  }
+ },
+ {
+  "id": "creteblanche",
+  "t": "Crête Blanche",
+  "icon": "icons/creteblanche.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/creteblanche/1.0.1/creteblanche-lite.nwa",
+    "size": 38368,
+    "sha256": "0ab4d6862a94ab6ea120ebbe1e1d03e915af93aacb762c5da4932eded376509d"
+   },
+   "n0115": {
+    "path": "games/creteblanche/1.0.1/creteblanche-lite.nwa",
+    "size": 38368,
+    "sha256": "0ab4d6862a94ab6ea120ebbe1e1d03e915af93aacb762c5da4932eded376509d"
+   },
+   "n0120": {
+    "path": "games/creteblanche/1.0.1/creteblanche.nwa",
+    "size": 40960,
+    "sha256": "0ae48507194f0fcc83898dfd8f50dada063b56e978f4b0ae9e2f4fade1e0dd7d"
+   }
+  }
+ },
+ {
+  "id": "crossyroad",
+  "t": "Crossy Road",
+  "icon": "icons/crossyroad.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/crossyroad/1.7.0/crossyroad.nwa",
+    "size": 22200,
+    "sha256": "c3562e1b90710335b27e8ec7dbae0b636c5718db496654b8edd6c85b4fa6b841"
+   },
+   "n0115": {
+    "path": "games/crossyroad/1.7.0/crossyroad.nwa",
+    "size": 22200,
+    "sha256": "c3562e1b90710335b27e8ec7dbae0b636c5718db496654b8edd6c85b4fa6b841"
+   },
+   "n0120": {
+    "path": "games/crossyroad/1.7.0/crossyroad.nwa",
+    "size": 22200,
+    "sha256": "c3562e1b90710335b27e8ec7dbae0b636c5718db496654b8edd6c85b4fa6b841"
+   }
+  }
+ },
+ {
+  "id": "crowngrid",
+  "t": "CrownGrid",
+  "icon": "icons/crowngrid.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/crowngrid/1.0.0/crowngrid-current.nwa",
+    "size": 117632,
+    "sha256": "6f90f1c35f5e022bece6e008423c862c45259bbae34673a1b1fc4d65bfbc9853"
+   },
+   "n0115": {
+    "path": "games/crowngrid/1.0.0/crowngrid-current.nwa",
+    "size": 117632,
+    "sha256": "6f90f1c35f5e022bece6e008423c862c45259bbae34673a1b1fc4d65bfbc9853"
+   },
+   "n0120": {
+    "path": "games/crowngrid/1.0.0/crowngrid.nwa",
+    "size": 117632,
+    "sha256": "6f90f1c35f5e022bece6e008423c862c45259bbae34673a1b1fc4d65bfbc9853"
+   }
+  }
+ },
+ {
+  "id": "deltarune",
+  "t": "Deltarune",
+  "icon": "icons/deltarune.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/deltarune/1.24.19/deltarune.nwa",
+    "size": 1266852,
+    "sha256": "ce271487dcf41bd4de44ae671acdb6158f7e5e2ce9e87189eedb2123c6164016"
+   },
+   "n0115": {
+    "path": "games/deltarune/1.24.19/deltarune.nwa",
+    "size": 1266852,
+    "sha256": "ce271487dcf41bd4de44ae671acdb6158f7e5e2ce9e87189eedb2123c6164016"
+   },
+   "n0120": {
+    "path": "games/deltarune/1.24.19/deltarune.nwa",
+    "size": 1266852,
+    "sha256": "ce271487dcf41bd4de44ae671acdb6158f7e5e2ce9e87189eedb2123c6164016"
+   }
+  }
+ },
+ {
+  "id": "diepio",
+  "t": "Diep.io Solo",
+  "icon": "icons/diepio.png",
+  "v": "0.1.0",
+  "files": {
+   "n0110": {
+    "path": "games/diepio/0.1.0/diepio.nwa",
+    "size": 24524,
+    "sha256": "1a5a9369c720e4525eaabc4cd35ddcaed33f7643def750093ff9c1ab496b50f6"
+   },
+   "n0115": {
+    "path": "games/diepio/0.1.0/diepio.nwa",
+    "size": 24524,
+    "sha256": "1a5a9369c720e4525eaabc4cd35ddcaed33f7643def750093ff9c1ab496b50f6"
+   },
+   "n0120": {
+    "path": "games/diepio/0.1.0/diepio.nwa",
+    "size": 24524,
+    "sha256": "1a5a9369c720e4525eaabc4cd35ddcaed33f7643def750093ff9c1ab496b50f6"
+   }
+  }
+ },
+ {
+  "id": "donkeykong",
+  "t": "Donkey Kong",
+  "icon": "icons/donkeykong.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/donkeykong/1.16.0/donkeykong.nwa",
+    "size": 94796,
+    "sha256": "fff7efe62000ed7061d575a08432209835b3684b0d843eb5c8c2056d268f20b6"
+   },
+   "n0115": {
+    "path": "games/donkeykong/1.16.0/donkeykong.nwa",
+    "size": 94796,
+    "sha256": "fff7efe62000ed7061d575a08432209835b3684b0d843eb5c8c2056d268f20b6"
+   },
+   "n0120": {
+    "path": "games/donkeykong/1.16.0/donkeykong.nwa",
+    "size": 94796,
+    "sha256": "fff7efe62000ed7061d575a08432209835b3684b0d843eb5c8c2056d268f20b6"
+   }
+  }
+ },
+ {
+  "id": "doodlejump",
+  "t": "Doodle Jump",
+  "icon": "icons/doodlejump.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/doodlejump/1.16.0/doodlejump.nwa",
+    "size": 37704,
+    "sha256": "bfe782beb73b6b64b9dd8937b89e6b53a78c491384a5c0d661675d4650b83975"
+   },
+   "n0115": {
+    "path": "games/doodlejump/1.16.0/doodlejump.nwa",
+    "size": 37704,
+    "sha256": "bfe782beb73b6b64b9dd8937b89e6b53a78c491384a5c0d661675d4650b83975"
+   },
+   "n0120": {
+    "path": "games/doodlejump/1.16.0/doodlejump.nwa",
+    "size": 37704,
+    "sha256": "bfe782beb73b6b64b9dd8937b89e6b53a78c491384a5c0d661675d4650b83975"
+   }
+  }
+ },
+ {
+  "id": "doom",
+  "t": "Doom",
+  "icon": "icons/doom.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/doom/1.16.0/doom.nwa",
+    "size": 2052524,
+    "sha256": "a860130ce00d9d942d65ec24554d35cb99a9bb4a80b7b7e994cea71eb952b7a6"
+   },
+   "n0115": {
+    "path": "games/doom/1.16.0/doom.nwa",
+    "size": 2052524,
+    "sha256": "a860130ce00d9d942d65ec24554d35cb99a9bb4a80b7b7e994cea71eb952b7a6"
+   },
+   "n0120": {
+    "path": "games/doom/1.16.0/doom.nwa",
+    "size": 2052524,
+    "sha256": "a860130ce00d9d942d65ec24554d35cb99a9bb4a80b7b7e994cea71eb952b7a6"
+   }
+  }
+ },
+ {
+  "id": "dune",
+  "t": "Dune",
+  "icon": "icons/dune.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/dune/1.16.0/dune.nwa",
+    "size": 397840,
+    "sha256": "cd0501fbc6c9e2f89852ab25d15dabed1332c3bb19e8259df1656d2097d23677"
+   },
+   "n0115": {
+    "path": "games/dune/1.16.0/dune.nwa",
+    "size": 397840,
+    "sha256": "cd0501fbc6c9e2f89852ab25d15dabed1332c3bb19e8259df1656d2097d23677"
+   },
+   "n0120": {
+    "path": "games/dune/1.16.0/dune.nwa",
+    "size": 397840,
+    "sha256": "cd0501fbc6c9e2f89852ab25d15dabed1332c3bb19e8259df1656d2097d23677"
+   }
+  }
+ },
+ {
+  "id": "famidash",
+  "t": "Famidash",
+  "icon": "icons/famidash.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/famidash/1.24.19/famidash.nwa",
+    "size": 1808292,
+    "sha256": "0a2e1df7a3c01f245157cd4108b70fac0229dddadd709922045c3d5ca91a54c9"
+   },
+   "n0115": {
+    "path": "games/famidash/1.24.19/famidash.nwa",
+    "size": 1808292,
+    "sha256": "0a2e1df7a3c01f245157cd4108b70fac0229dddadd709922045c3d5ca91a54c9"
+   },
+   "n0120": {
+    "path": "games/famidash/1.24.19/famidash.nwa",
+    "size": 1808292,
+    "sha256": "0a2e1df7a3c01f245157cd4108b70fac0229dddadd709922045c3d5ca91a54c9"
+   }
+  }
+ },
+ {
+  "id": "fildorage",
+  "t": "Fil d’Orage",
+  "icon": "icons/fildorage.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/fildorage/1.0.1/fildorage-lite.nwa",
+    "size": 40544,
+    "sha256": "bf837639e6b8caaf101d0b81f31bf65d702cd1cd3c1b3fa8faf6170ffb0d51fd"
+   },
+   "n0115": {
+    "path": "games/fildorage/1.0.1/fildorage-lite.nwa",
+    "size": 40544,
+    "sha256": "bf837639e6b8caaf101d0b81f31bf65d702cd1cd3c1b3fa8faf6170ffb0d51fd"
+   },
+   "n0120": {
+    "path": "games/fildorage/1.0.1/fildorage.nwa",
+    "size": 42396,
+    "sha256": "894f10536e8b7db9c108bbbacb291005f63544380de86523834261238eef3868"
+   }
+  }
+ },
+ {
+  "id": "fnaf",
+  "t": "Five Nights at Freddy's",
+  "icon": "icons/fnaf.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/fnaf/1.16.0/fnaf.nwa",
+    "size": 1098680,
+    "sha256": "0f7a4852385967bbcc8f1ffc082bbfd91277a552f8570509b22900dd5c3403a7"
+   },
+   "n0115": {
+    "path": "games/fnaf/1.16.0/fnaf.nwa",
+    "size": 1098680,
+    "sha256": "0f7a4852385967bbcc8f1ffc082bbfd91277a552f8570509b22900dd5c3403a7"
+   },
+   "n0120": {
+    "path": "games/fnaf/1.16.0/fnaf.nwa",
+    "size": 1098680,
+    "sha256": "0f7a4852385967bbcc8f1ffc082bbfd91277a552f8570509b22900dd5c3403a7"
+   }
+  }
+ },
+ {
+  "id": "fnaf2",
+  "t": "Five Nights at Freddy's 2",
+  "icon": "icons/fnaf2.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/fnaf2/1.24.19/fnaf2.nwa",
+    "size": 1814200,
+    "sha256": "bf993698760431abf83bf5e45c46cc60a8d395a8df9fac9ec1544a09ae869f6a"
+   },
+   "n0115": {
+    "path": "games/fnaf2/1.24.19/fnaf2.nwa",
+    "size": 1814200,
+    "sha256": "bf993698760431abf83bf5e45c46cc60a8d395a8df9fac9ec1544a09ae869f6a"
+   },
+   "n0120": {
+    "path": "games/fnaf2/1.24.19/fnaf2.nwa",
+    "size": 1814200,
+    "sha256": "bf993698760431abf83bf5e45c46cc60a8d395a8df9fac9ec1544a09ae869f6a"
+   }
+  }
+ },
+ {
+  "id": "fnaf3",
+  "t": "Five Nights at Freddy's 3",
+  "icon": "icons/fnaf3.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/fnaf3/1.24.19/fnaf3.nwa",
+    "size": 1377816,
+    "sha256": "2a1c9714f5c26d0a37e5fe814cb25ec8bbc053baf7216c691d8f9f152f9dd7d6"
+   },
+   "n0115": {
+    "path": "games/fnaf3/1.24.19/fnaf3.nwa",
+    "size": 1377816,
+    "sha256": "2a1c9714f5c26d0a37e5fe814cb25ec8bbc053baf7216c691d8f9f152f9dd7d6"
+   },
+   "n0120": {
+    "path": "games/fnaf3/1.24.19/fnaf3.nwa",
+    "size": 1377816,
+    "sha256": "2a1c9714f5c26d0a37e5fe814cb25ec8bbc053baf7216c691d8f9f152f9dd7d6"
+   }
+  }
+ },
+ {
+  "id": "fnaf4",
+  "t": "Five Nights at Freddy's 4",
+  "icon": "icons/fnaf4.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/fnaf4/1.24.19/fnaf4.nwa",
+    "size": 1294356,
+    "sha256": "1854428d1e91ae3e625a993ca2efff641979d20399f945024ddf24ab8dd584b4"
+   },
+   "n0115": {
+    "path": "games/fnaf4/1.24.19/fnaf4.nwa",
+    "size": 1294356,
+    "sha256": "1854428d1e91ae3e625a993ca2efff641979d20399f945024ddf24ab8dd584b4"
+   },
+   "n0120": {
+    "path": "games/fnaf4/1.24.19/fnaf4.nwa",
+    "size": 1294356,
+    "sha256": "1854428d1e91ae3e625a993ca2efff641979d20399f945024ddf24ab8dd584b4"
+   }
+  }
+ },
+ {
+  "id": "flappybird",
+  "t": "Flappy Bird",
+  "icon": "icons/flappybird.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/flappybird/1.7.0/flappybird.nwa",
+    "size": 30368,
+    "sha256": "51321c1bdddafa9baf6cb7716be9482e90a94ac06c5a621279bd804947dc7f02"
+   },
+   "n0115": {
+    "path": "games/flappybird/1.7.0/flappybird.nwa",
+    "size": 30368,
+    "sha256": "51321c1bdddafa9baf6cb7716be9482e90a94ac06c5a621279bd804947dc7f02"
+   },
+   "n0120": {
+    "path": "games/flappybird/1.7.0/flappybird.nwa",
+    "size": 30368,
+    "sha256": "51321c1bdddafa9baf6cb7716be9482e90a94ac06c5a621279bd804947dc7f02"
+   }
+  }
+ },
+ {
+  "id": "flappydunk",
+  "t": "Flappy Dunk",
+  "icon": "icons/flappydunk.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/flappydunk/1.16.0/flappydunk.nwa",
+    "size": 38848,
+    "sha256": "e5f600caed03bc8a520d35094b84ebfb83edc125062333e8f7bf67d06555d067"
+   },
+   "n0115": {
+    "path": "games/flappydunk/1.16.0/flappydunk.nwa",
+    "size": 38848,
+    "sha256": "e5f600caed03bc8a520d35094b84ebfb83edc125062333e8f7bf67d06555d067"
+   },
+   "n0120": {
+    "path": "games/flappydunk/1.16.0/flappydunk.nwa",
+    "size": 38848,
+    "sha256": "e5f600caed03bc8a520d35094b84ebfb83edc125062333e8f7bf67d06555d067"
+   }
+  }
+ },
+ {
+  "id": "fnf",
+  "t": "Friday Night Funkin'",
+  "icon": "icons/fnf.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/fnf/1.24.19/fnf.nwa",
+    "size": 1767456,
+    "sha256": "1be70265eee6d7aaa46aa2c2919b8d114690cca5aceb06f4814a59805e28ce7e"
+   },
+   "n0115": {
+    "path": "games/fnf/1.24.19/fnf.nwa",
+    "size": 1767456,
+    "sha256": "1be70265eee6d7aaa46aa2c2919b8d114690cca5aceb06f4814a59805e28ce7e"
+   },
+   "n0120": {
+    "path": "games/fnf/1.24.19/fnf.nwa",
+    "size": 1767456,
+    "sha256": "1be70265eee6d7aaa46aa2c2919b8d114690cca5aceb06f4814a59805e28ce7e"
+   }
+  }
+ },
+ {
+  "id": "galetmiroir",
+  "t": "Galet Miroir",
+  "icon": "icons/galetmiroir.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/galetmiroir/1.0.1/galetmiroir-lite.nwa",
+    "size": 43708,
+    "sha256": "c6c64e53333b5e7e93e7a4d403793cb4cb70f35c82cfcdb0ba374edd96d3877d"
+   },
+   "n0115": {
+    "path": "games/galetmiroir/1.0.1/galetmiroir-lite.nwa",
+    "size": 43708,
+    "sha256": "c6c64e53333b5e7e93e7a4d403793cb4cb70f35c82cfcdb0ba374edd96d3877d"
+   },
+   "n0120": {
+    "path": "games/galetmiroir/1.0.1/galetmiroir.nwa",
+    "size": 45652,
+    "sha256": "3f933db2d36988927e792645120bc72e6acbab9b16fb98545e5a9b5c55cdff02"
+   }
+  }
+ },
+ {
+  "id": "garedesombres",
+  "t": "Gare des Ombres",
+  "icon": "icons/garedesombres.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/garedesombres/1.0.1/garedesombres-lite.nwa",
+    "size": 43720,
+    "sha256": "ae48af62aabd4e659a774a77989c43942dfcbffe06376e5b327f7d06287e4b17"
+   },
+   "n0115": {
+    "path": "games/garedesombres/1.0.1/garedesombres-lite.nwa",
+    "size": 43720,
+    "sha256": "ae48af62aabd4e659a774a77989c43942dfcbffe06376e5b327f7d06287e4b17"
+   },
+   "n0120": {
+    "path": "games/garedesombres/1.0.1/garedesombres.nwa",
+    "size": 45888,
+    "sha256": "458c03d3418db4681127113094d4b5bb80460706abd13e75f262fe367f4fd8c5"
+   }
+  }
+ },
+ {
+  "id": "hillclimb",
+  "t": "Hill Climb Racing",
+  "icon": "icons/hillclimb.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/hillclimb/1.16.0/hillclimb.nwa",
+    "size": 1634800,
+    "sha256": "be2d5baeab89832314f2f1aceaddeafa85c0350ad31d70e83de7bbb77a46d716"
+   },
+   "n0115": {
+    "path": "games/hillclimb/1.16.0/hillclimb.nwa",
+    "size": 1634800,
+    "sha256": "be2d5baeab89832314f2f1aceaddeafa85c0350ad31d70e83de7bbb77a46d716"
+   },
+   "n0120": {
+    "path": "games/hillclimb/1.16.0/hillclimb.nwa",
+    "size": 1634800,
+    "sha256": "be2d5baeab89832314f2f1aceaddeafa85c0350ad31d70e83de7bbb77a46d716"
+   }
+  }
+ },
+ {
+  "id": "hollowknight",
+  "t": "Hollow Knight",
+  "icon": "icons/hollowknight.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/hollowknight/1.7.0/hollowknight.nwa",
+    "size": 2207840,
+    "sha256": "3dbe249654c5224b83f84b6277ab23f64d4b29c7bb7cc73b1f09ee0137ebd6be"
+   },
+   "n0115": {
+    "path": "games/hollowknight/1.7.0/hollowknight.nwa",
+    "size": 2207840,
+    "sha256": "3dbe249654c5224b83f84b6277ab23f64d4b29c7bb7cc73b1f09ee0137ebd6be"
+   },
+   "n0120": {
+    "path": "games/hollowknight/1.7.0/hollowknight.nwa",
+    "size": 2207840,
+    "sha256": "3dbe249654c5224b83f84b6277ab23f64d4b29c7bb7cc73b1f09ee0137ebd6be"
+   }
+  }
+ },
+ {
+  "id": "hkfungal",
+  "t": "Hollow Knight: Fungal Wastes",
+  "icon": "icons/hkfungal.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/hkfungal/1.24.19/hkfungal.nwa",
+    "size": 1685448,
+    "sha256": "db80330bc61d9d63afea5e20a20b2d180e2475d085ccaa3c59b40f740b0822a5"
+   },
+   "n0115": {
+    "path": "games/hkfungal/1.24.19/hkfungal.nwa",
+    "size": 1685448,
+    "sha256": "db80330bc61d9d63afea5e20a20b2d180e2475d085ccaa3c59b40f740b0822a5"
+   },
+   "n0120": {
+    "path": "games/hkfungal/1.24.19/hkfungal.nwa",
+    "size": 1685448,
+    "sha256": "db80330bc61d9d63afea5e20a20b2d180e2475d085ccaa3c59b40f740b0822a5"
+   }
+  }
+ },
+ {
+  "id": "horizoncourrier",
+  "t": "Horizon Courrier",
+  "icon": "icons/horizoncourrier.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/horizoncourrier/1.0.1/horizoncourrier-lite.nwa",
+    "size": 44632,
+    "sha256": "03a0d6afb28c663ce55192a2b6dd774bd8b3d6c12d504fa31daeda209c69d17d"
+   },
+   "n0115": {
+    "path": "games/horizoncourrier/1.0.1/horizoncourrier-lite.nwa",
+    "size": 44632,
+    "sha256": "03a0d6afb28c663ce55192a2b6dd774bd8b3d6c12d504fa31daeda209c69d17d"
+   },
+   "n0120": {
+    "path": "games/horizoncourrier/1.0.1/horizoncourrier.nwa",
+    "size": 47232,
+    "sha256": "78f9a0ba0b5a1a6bed2ee991131db0251e185ed443e1a286163bf49b4b332829"
+   }
+  }
+ },
+ {
+  "id": "ilotszenith",
+  "t": "Îlots du Zénith",
+  "icon": "icons/ilotszenith.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/ilotszenith/1.0.1/ilotszenith-lite.nwa",
+    "size": 66988,
+    "sha256": "b61058c7e08821da9a73fc5958dcee1d09577b12fbce0ddd70596feede219ab8"
+   },
+   "n0115": {
+    "path": "games/ilotszenith/1.0.1/ilotszenith-lite.nwa",
+    "size": 66988,
+    "sha256": "b61058c7e08821da9a73fc5958dcee1d09577b12fbce0ddd70596feede219ab8"
+   },
+   "n0120": {
+    "path": "games/ilotszenith/1.0.1/ilotszenith.nwa",
+    "size": 68644,
+    "sha256": "ab4a6e47970a97a4909f2a5652bfbb68c734687cb64236b6cce237ba7ae8b2ee"
+   }
+  }
+ },
+ {
+  "id": "imposter",
+  "t": "Imposter",
+  "icon": "icons/imposter.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/imposter/1.24.19/imposter.nwa",
+    "size": 77536,
+    "sha256": "e6ae30a937f7e4266e6ddd6a87c25a6283f7a130c78590e3f4e77c85406e7413"
+   },
+   "n0115": {
+    "path": "games/imposter/1.24.19/imposter.nwa",
+    "size": 77536,
+    "sha256": "e6ae30a937f7e4266e6ddd6a87c25a6283f7a130c78590e3f4e77c85406e7413"
+   },
+   "n0120": {
+    "path": "games/imposter/1.24.19/imposter.nwa",
+    "size": 77536,
+    "sha256": "e6ae30a937f7e4266e6ddd6a87c25a6283f7a130c78590e3f4e77c85406e7413"
+   }
+  }
+ },
+ {
+  "id": "jardinsecume",
+  "t": "Jardins d’Écume",
+  "icon": "icons/jardinsecume.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/jardinsecume/1.0.1/jardinsecume-lite.nwa",
+    "size": 42580,
+    "sha256": "01f06e73d4589f2c90d1a2bc4dd403d27d45c0e4915597fe8b6e9be142b20833"
+   },
+   "n0115": {
+    "path": "games/jardinsecume/1.0.1/jardinsecume-lite.nwa",
+    "size": 42580,
+    "sha256": "01f06e73d4589f2c90d1a2bc4dd403d27d45c0e4915597fe8b6e9be142b20833"
+   },
+   "n0120": {
+    "path": "games/jardinsecume/1.0.1/jardinsecume.nwa",
+    "size": 44824,
+    "sha256": "b841aad953be623f52af2bf384d3fee213e0a75dbc5c7c2c3f1dd8ca0a342bbe"
+   }
+  }
+ },
+ {
+  "id": "jetpackjoyride",
+  "t": "Jetpack Joyride",
+  "icon": "icons/jetpackjoyride.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/jetpackjoyride/1.16.0/jetpackjoyride.nwa",
+    "size": 199664,
+    "sha256": "f06b2d9e408042845dd1797283d358ef00b9e1b9f1d67da0e32ea588821e4e86"
+   },
+   "n0115": {
+    "path": "games/jetpackjoyride/1.16.0/jetpackjoyride.nwa",
+    "size": 199664,
+    "sha256": "f06b2d9e408042845dd1797283d358ef00b9e1b9f1d67da0e32ea588821e4e86"
+   },
+   "n0120": {
+    "path": "games/jetpackjoyride/1.16.0/jetpackjoyride.nwa",
+    "size": 199664,
+    "sha256": "f06b2d9e408042845dd1797283d358ef00b9e1b9f1d67da0e32ea588821e4e86"
+   }
+  }
+ },
+ {
+  "id": "kingdomrush",
+  "t": "Kingdom Rush",
+  "icon": "icons/kingdomrush.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/kingdomrush/1.24.19/kingdomrush.nwa",
+    "size": 1766904,
+    "sha256": "bb3821ae80bf0306bc8bc05fbd6290c549594f55228a7d2b5ed50656b539bd81"
+   },
+   "n0115": {
+    "path": "games/kingdomrush/1.24.19/kingdomrush.nwa",
+    "size": 1766904,
+    "sha256": "bb3821ae80bf0306bc8bc05fbd6290c549594f55228a7d2b5ed50656b539bd81"
+   },
+   "n0120": {
+    "path": "games/kingdomrush/1.24.19/kingdomrush.nwa",
+    "size": 1766904,
+    "sha256": "bb3821ae80bf0306bc8bc05fbd6290c549594f55228a7d2b5ed50656b539bd81"
+   }
+  }
+ },
+ {
+  "id": "leveldevil",
+  "t": "Level Devil",
+  "icon": "icons/leveldevil.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/leveldevil/1.16.0/leveldevil.nwa",
+    "size": 81036,
+    "sha256": "9bef89fcfb0a3a34d87e4dce863f3e14f8056ec111b6c6d2851f72509e205bad"
+   },
+   "n0115": {
+    "path": "games/leveldevil/1.16.0/leveldevil.nwa",
+    "size": 81036,
+    "sha256": "9bef89fcfb0a3a34d87e4dce863f3e14f8056ec111b6c6d2851f72509e205bad"
+   },
+   "n0120": {
+    "path": "games/leveldevil/1.16.0/leveldevil.nwa",
+    "size": 81036,
+    "sha256": "9bef89fcfb0a3a34d87e4dce863f3e14f8056ec111b6c6d2851f72509e205bad"
+   }
+  }
+ },
+ {
+  "id": "lucioles",
+  "t": "Lucioles",
+  "icon": "icons/lucioles.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/lucioles/1.0.1/lucioles-lite.nwa",
+    "size": 45408,
+    "sha256": "678f0cddaafd28c600c0fd982b3a1be898943999d1040f54fd4385dfbbf5d943"
+   },
+   "n0115": {
+    "path": "games/lucioles/1.0.1/lucioles-lite.nwa",
+    "size": 45408,
+    "sha256": "678f0cddaafd28c600c0fd982b3a1be898943999d1040f54fd4385dfbbf5d943"
+   },
+   "n0120": {
+    "path": "games/lucioles/1.0.1/lucioles.nwa",
+    "size": 47904,
+    "sha256": "ebdf12a4fb45b69b818ebe0d5afdcc46a25280f79f6ae84f06508d57aa553287"
+   }
+  }
+ },
+ {
+  "id": "mahjong",
+  "t": "Mahjong",
+  "icon": "icons/mahjong.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/mahjong/1.24.19/mahjong.nwa",
+    "size": 51512,
+    "sha256": "7d8fd378d6a82f0d197ccd124f6dd314943c4a58ae1127b269da40e892850e05"
+   },
+   "n0115": {
+    "path": "games/mahjong/1.24.19/mahjong.nwa",
+    "size": 51512,
+    "sha256": "7d8fd378d6a82f0d197ccd124f6dd314943c4a58ae1127b269da40e892850e05"
+   },
+   "n0120": {
+    "path": "games/mahjong/1.24.19/mahjong.nwa",
+    "size": 51512,
+    "sha256": "7d8fd378d6a82f0d197ccd124f6dd314943c4a58ae1127b269da40e892850e05"
+   }
+  }
+ },
+ {
+  "id": "meowdoku",
+  "t": "Meowdoku",
+  "icon": "icons/meowdoku.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/meowdoku/1.24.19/meowdoku.nwa",
+    "size": 52392,
+    "sha256": "badefcf6908a0d90024bf8e6fa8d81d7fbda59b5c6ff47638da79e4f4931b2d7"
+   },
+   "n0115": {
+    "path": "games/meowdoku/1.24.19/meowdoku.nwa",
+    "size": 52392,
+    "sha256": "badefcf6908a0d90024bf8e6fa8d81d7fbda59b5c6ff47638da79e4f4931b2d7"
+   },
+   "n0120": {
+    "path": "games/meowdoku/1.24.19/meowdoku.nwa",
+    "size": 52392,
+    "sha256": "badefcf6908a0d90024bf8e6fa8d81d7fbda59b5c6ff47638da79e4f4931b2d7"
+   }
+  }
+ },
+ {
+  "id": "minesweeper",
+  "t": "Minesweeper",
+  "icon": "icons/minesweeper.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/minesweeper/1.7.0/minesweeper.nwa",
+    "size": 29772,
+    "sha256": "71f63648b391f5217f09657f69c1d7ab6388274be2805e5a8a77da500b6c2b0c"
+   },
+   "n0115": {
+    "path": "games/minesweeper/1.7.0/minesweeper.nwa",
+    "size": 29772,
+    "sha256": "71f63648b391f5217f09657f69c1d7ab6388274be2805e5a8a77da500b6c2b0c"
+   },
+   "n0120": {
+    "path": "games/minesweeper/1.7.0/minesweeper.nwa",
+    "size": 29772,
+    "sha256": "71f63648b391f5217f09657f69c1d7ab6388274be2805e5a8a77da500b6c2b0c"
+   }
+  }
+ },
+ {
+  "id": "minimetro",
+  "t": "Mini Metro",
+  "icon": "icons/minimetro.png",
+  "v": "0.1.0",
+  "files": {
+   "n0110": {
+    "path": "games/minimetro/0.1.0/minimetro.nwa",
+    "size": 24520,
+    "sha256": "64354da9682fb3b3790486cbdda051eab79601eae8f7451d3faa38e6335c0a5e"
+   },
+   "n0115": {
+    "path": "games/minimetro/0.1.0/minimetro.nwa",
+    "size": 24520,
+    "sha256": "64354da9682fb3b3790486cbdda051eab79601eae8f7451d3faa38e6335c0a5e"
+   },
+   "n0120": {
+    "path": "games/minimetro/0.1.0/minimetro.nwa",
+    "size": 24520,
+    "sha256": "64354da9682fb3b3790486cbdda051eab79601eae8f7451d3faa38e6335c0a5e"
+   }
+  }
+ },
+ {
+  "id": "monkeymart",
+  "t": "Monkey Mart",
+  "icon": "icons/monkeymart.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/monkeymart/1.16.0/monkeymart.nwa",
+    "size": 636136,
+    "sha256": "cd69da43c166b87ba80b664134cb28181554b57517014f9d91fa6d03acce5273"
+   },
+   "n0115": {
+    "path": "games/monkeymart/1.16.0/monkeymart.nwa",
+    "size": 636136,
+    "sha256": "cd69da43c166b87ba80b664134cb28181554b57517014f9d91fa6d03acce5273"
+   },
+   "n0120": {
+    "path": "games/monkeymart/1.16.0/monkeymart.nwa",
+    "size": 636136,
+    "sha256": "cd69da43c166b87ba80b664134cb28181554b57517014f9d91fa6d03acce5273"
+   }
+  }
+ },
+ {
+  "id": "motox3m",
+  "t": "Moto X3M",
+  "icon": "icons/motox3m.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/motox3m/1.24.19/motox3m.nwa",
+    "size": 1920236,
+    "sha256": "2171052218c2d54f6a7e8335717a6f301409d0088c66e9953de28909d8681e87"
+   },
+   "n0115": {
+    "path": "games/motox3m/1.24.19/motox3m.nwa",
+    "size": 1920236,
+    "sha256": "2171052218c2d54f6a7e8335717a6f301409d0088c66e9953de28909d8681e87"
+   },
+   "n0120": {
+    "path": "games/motox3m/1.24.19/motox3m.nwa",
+    "size": 1920236,
+    "sha256": "2171052218c2d54f6a7e8335717a6f301409d0088c66e9953de28909d8681e87"
+   }
+  }
+ },
+ {
+  "id": "mrbullet",
+  "t": "Mr Bullet",
+  "icon": "icons/mrbullet.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/mrbullet/1.24.19/mrbullet.nwa",
+    "size": 512540,
+    "sha256": "23f7937a389a6576af923743043f8fe54694634d751afba006442e799f1b5e42"
+   },
+   "n0115": {
+    "path": "games/mrbullet/1.24.19/mrbullet.nwa",
+    "size": 512540,
+    "sha256": "23f7937a389a6576af923743043f8fe54694634d751afba006442e799f1b5e42"
+   },
+   "n0120": {
+    "path": "games/mrbullet/1.24.19/mrbullet.nwa",
+    "size": 512540,
+    "sha256": "23f7937a389a6576af923743043f8fe54694634d751afba006442e799f1b5e42"
+   }
+  }
+ },
+ {
+  "id": "nightwatch",
+  "t": "Nightwatch: Five Shifts",
+  "icon": "icons/nightwatch.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/nightwatch/1.0.0/nightwatch.nwa",
+    "size": 211240,
+    "sha256": "ef45a5407288673e22607b4029a27527c0ed2bd61e5f5d6e4f69776b93819770"
+   },
+   "n0115": {
+    "path": "games/nightwatch/1.0.0/nightwatch.nwa",
+    "size": 211240,
+    "sha256": "ef45a5407288673e22607b4029a27527c0ed2bd61e5f5d6e4f69776b93819770"
+   },
+   "n0120": {
+    "path": "games/nightwatch/1.0.0/nightwatch.nwa",
+    "size": 211240,
+    "sha256": "ef45a5407288673e22607b4029a27527c0ed2bd61e5f5d6e4f69776b93819770"
+   }
+  }
+ },
+ {
+  "id": "numbelote",
+  "t": "NumBelote",
+  "icon": "icons/numbelote.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numbelote/1.0.1/numbelote-lite.nwa",
+    "size": 36556,
+    "sha256": "6cd104b4f2db65dc2bf96b67acc72573fb4cd09d015f09826054861036e7434f"
+   },
+   "n0115": {
+    "path": "games/numbelote/1.0.1/numbelote-lite.nwa",
+    "size": 36556,
+    "sha256": "6cd104b4f2db65dc2bf96b67acc72573fb4cd09d015f09826054861036e7434f"
+   },
+   "n0120": {
+    "path": "games/numbelote/1.0.1/numbelote.nwa",
+    "size": 38396,
+    "sha256": "8b56a6a44172dab18a03e350a129d29d5c8dd862f5721ad664e1d3d4b708e70f"
+   }
+  }
+ },
+ {
+  "id": "numblocks",
+  "t": "NumBlocks",
+  "icon": "icons/numblocks.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/numblocks/1.7.0/numblocks.nwa",
+    "size": 624976,
+    "sha256": "01330cf3577da1ddee05bfe83fbecf379c188a2dca8fba63fd37d41d6cb3440b"
+   },
+   "n0115": {
+    "path": "games/numblocks/1.7.0/numblocks.nwa",
+    "size": 624976,
+    "sha256": "01330cf3577da1ddee05bfe83fbecf379c188a2dca8fba63fd37d41d6cb3440b"
+   },
+   "n0120": {
+    "path": "games/numblocks/1.7.0/numblocks.nwa",
+    "size": 624976,
+    "sha256": "01330cf3577da1ddee05bfe83fbecf379c188a2dca8fba63fd37d41d6cb3440b"
+   }
+  }
+ },
+ {
+  "id": "numboss",
+  "t": "NumBoss",
+  "icon": "icons/numboss.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numboss/1.0.1/numboss-lite.nwa",
+    "size": 51368,
+    "sha256": "7eaf93b26e0d8475ad080a32fe71fed4e52379618b63e7c0877bade97ad0c112"
+   },
+   "n0115": {
+    "path": "games/numboss/1.0.1/numboss-lite.nwa",
+    "size": 51368,
+    "sha256": "7eaf93b26e0d8475ad080a32fe71fed4e52379618b63e7c0877bade97ad0c112"
+   },
+   "n0120": {
+    "path": "games/numboss/1.0.1/numboss.nwa",
+    "size": 53980,
+    "sha256": "d38b453119693a53b0af2ccfe56dce1a65f0c7360fe2bc0322e552502757cdd0"
+   }
+  }
+ },
+ {
+  "id": "numbrawl",
+  "t": "NumBrawl",
+  "icon": "icons/numbrawl.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numbrawl/1.0.1/numbrawl-lite.nwa",
+    "size": 54760,
+    "sha256": "c1f76e4ba62d35c0ea0053b30d12d28afd56259589db3e1f908b0babf8c14c6f"
+   },
+   "n0115": {
+    "path": "games/numbrawl/1.0.1/numbrawl-lite.nwa",
+    "size": 54760,
+    "sha256": "c1f76e4ba62d35c0ea0053b30d12d28afd56259589db3e1f908b0babf8c14c6f"
+   },
+   "n0120": {
+    "path": "games/numbrawl/1.0.1/numbrawl.nwa",
+    "size": 57372,
+    "sha256": "4cd3b2b33dddc0c8cf368a7f4e10b4bbfeedb242ce8c8b10e1b790c5ea42d96f"
+   }
+  }
+ },
+ {
+  "id": "numcards",
+  "t": "NumCards",
+  "icon": "icons/numcards.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numcards/1.0.1/numcards-lite.nwa",
+    "size": 118600,
+    "sha256": "7574aed513b80b3ed62ede7051c65ea9b7324a7d00a594446f79f451f2ff8389"
+   },
+   "n0115": {
+    "path": "games/numcards/1.0.1/numcards-lite.nwa",
+    "size": 118600,
+    "sha256": "7574aed513b80b3ed62ede7051c65ea9b7324a7d00a594446f79f451f2ff8389"
+   },
+   "n0120": {
+    "path": "games/numcards/1.0.1/numcards.nwa",
+    "size": 121172,
+    "sha256": "1057a5f809a20996386d35c69c1fe887c23974c015d9bba9f169af1718091dc7"
+   }
+  }
+ },
+ {
+  "id": "chess",
+  "t": "NumChess",
+  "icon": "icons/chess.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/chess/1.7.0/chess.nwa",
+    "size": 33576,
+    "sha256": "4a4d2d5490e90dd484f4e899570648884e07e49b9276b1ff68f2b0d0cc1cad0a"
+   },
+   "n0115": {
+    "path": "games/chess/1.7.0/chess.nwa",
+    "size": 33576,
+    "sha256": "4a4d2d5490e90dd484f4e899570648884e07e49b9276b1ff68f2b0d0cc1cad0a"
+   },
+   "n0120": {
+    "path": "games/chess/1.7.0/chess.nwa",
+    "size": 33576,
+    "sha256": "4a4d2d5490e90dd484f4e899570648884e07e49b9276b1ff68f2b0d0cc1cad0a"
+   }
+  }
+ },
+ {
+  "id": "numcity",
+  "t": "NumCity",
+  "icon": "icons/numcity.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numcity/1.0.1/numcity.nwa",
+    "size": 585884,
+    "sha256": "ae94780fd615a01ee9b9aa9c524030f40a4acdfd9c27ffa6bc0c77a40df71bfa"
+   },
+   "n0115": {
+    "path": "games/numcity/1.0.1/numcity.nwa",
+    "size": 585884,
+    "sha256": "ae94780fd615a01ee9b9aa9c524030f40a4acdfd9c27ffa6bc0c77a40df71bfa"
+   },
+   "n0120": {
+    "path": "games/numcity/1.0.1/numcity.nwa",
+    "size": 585884,
+    "sha256": "ae94780fd615a01ee9b9aa9c524030f40a4acdfd9c27ffa6bc0c77a40df71bfa"
+   }
+  }
+ },
+ {
+  "id": "numcookie",
+  "t": "NumCookie",
+  "icon": "icons/numcookie.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/numcookie/1.0.0/numcookie.nwa",
+    "size": 123640,
+    "sha256": "f3787c912166e22485885a60f9f849a622b4101c6c7d75687b004ba13b246b05"
+   },
+   "n0115": {
+    "path": "games/numcookie/1.0.0/numcookie.nwa",
+    "size": 123640,
+    "sha256": "f3787c912166e22485885a60f9f849a622b4101c6c7d75687b004ba13b246b05"
+   },
+   "n0120": {
+    "path": "games/numcookie/1.0.0/numcookie.nwa",
+    "size": 123640,
+    "sha256": "f3787c912166e22485885a60f9f849a622b4101c6c7d75687b004ba13b246b05"
+   }
+  }
+ },
+ {
+  "id": "numdash",
+  "t": "NumDash",
+  "icon": "icons/numdash.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/numdash/1.0.0/numdash-nosave.nwa",
+    "size": 222716,
+    "sha256": "33ccd012dff89bd951d15d1779ffaf83b996a195ad0ab4b0b54e07bb513b408d"
+   },
+   "n0115": {
+    "path": "games/numdash/1.0.0/numdash-nosave.nwa",
+    "size": 222716,
+    "sha256": "33ccd012dff89bd951d15d1779ffaf83b996a195ad0ab4b0b54e07bb513b408d"
+   },
+   "n0120": {
+    "path": "games/numdash/1.0.0/numdash.nwa",
+    "size": 321424,
+    "sha256": "3d76584e35c0c66ce2a4459007ea9c2247da10e0c53e2c54f5313e8a8874569e"
+   }
+  }
+ },
+ {
+  "id": "numdrive",
+  "t": "NumDrive",
+  "icon": "icons/numdrive.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/numdrive/1.7.0/numdrive.nwa",
+    "size": 245392,
+    "sha256": "84d092e23940a2527fbbca4e884ca3abc1eea4145c06471b613ac9e3c4f78551"
+   },
+   "n0115": {
+    "path": "games/numdrive/1.7.0/numdrive.nwa",
+    "size": 245392,
+    "sha256": "84d092e23940a2527fbbca4e884ca3abc1eea4145c06471b613ac9e3c4f78551"
+   },
+   "n0120": {
+    "path": "games/numdrive/1.7.0/numdrive.nwa",
+    "size": 245392,
+    "sha256": "84d092e23940a2527fbbca4e884ca3abc1eea4145c06471b613ac9e3c4f78551"
+   }
+  }
+ },
+ {
+  "id": "numfighter",
+  "t": "NumFighter",
+  "icon": "icons/numfighter.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numfighter/1.0.1/numfighter-lite.nwa",
+    "size": 79856,
+    "sha256": "7e8278be989c30125ad146a3c3293f7b6fba14f9d0a6adb31ec99540a3875812"
+   },
+   "n0115": {
+    "path": "games/numfighter/1.0.1/numfighter-lite.nwa",
+    "size": 79856,
+    "sha256": "7e8278be989c30125ad146a3c3293f7b6fba14f9d0a6adb31ec99540a3875812"
+   },
+   "n0120": {
+    "path": "games/numfighter/1.0.1/numfighter.nwa",
+    "size": 82484,
+    "sha256": "4915d9f7eba8d7c114253220aca7c239dac7a58a48c6d8132371a9d660c50d51"
+   }
+  }
+ },
+ {
+  "id": "numfootball",
+  "t": "NumFootball",
+  "icon": "icons/numfootball.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numfootball/1.0.1/numfootball-lite.nwa",
+    "size": 45892,
+    "sha256": "24e3361092679f829fec9a647296d6bc585a7aa772d138c44d94999a0e4a6a8a"
+   },
+   "n0115": {
+    "path": "games/numfootball/1.0.1/numfootball-lite.nwa",
+    "size": 45892,
+    "sha256": "24e3361092679f829fec9a647296d6bc585a7aa772d138c44d94999a0e4a6a8a"
+   },
+   "n0120": {
+    "path": "games/numfootball/1.0.1/numfootball.nwa",
+    "size": 48580,
+    "sha256": "939ee991a4248f4115cf461114d1f7a8dd9f1d2afdc30966402109e4e7397279"
+   }
+  }
+ },
+ {
+  "id": "numformula",
+  "t": "NumFormula",
+  "icon": "icons/numformula.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numformula/1.0.1/numformula-lite.nwa",
+    "size": 103100,
+    "sha256": "01ef8067e8224b6334a094b65556a67c0a83d3434e74f1f57648d99e0ab76068"
+   },
+   "n0115": {
+    "path": "games/numformula/1.0.1/numformula-lite.nwa",
+    "size": 103100,
+    "sha256": "01ef8067e8224b6334a094b65556a67c0a83d3434e74f1f57648d99e0ab76068"
+   },
+   "n0120": {
+    "path": "games/numformula/1.0.1/numformula.nwa",
+    "size": 106084,
+    "sha256": "44147a1f003c6aee8362ab478bd44de43a458faf2eb01adaf63a501c835e47db"
+   }
+  }
+ },
+ {
+  "id": "numgridiron",
+  "t": "NumGridiron",
+  "icon": "icons/numgridiron.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/numgridiron/1.0.0/numgridiron.nwa",
+    "size": 282100,
+    "sha256": "3ec9db4bc6bfe76611895e32560b16db71aad939fdf57e6e6cf183d9bc26c7f6"
+   },
+   "n0115": {
+    "path": "games/numgridiron/1.0.0/numgridiron.nwa",
+    "size": 282100,
+    "sha256": "3ec9db4bc6bfe76611895e32560b16db71aad939fdf57e6e6cf183d9bc26c7f6"
+   },
+   "n0120": {
+    "path": "games/numgridiron/1.0.0/numgridiron.nwa",
+    "size": 282100,
+    "sha256": "3ec9db4bc6bfe76611895e32560b16db71aad939fdf57e6e6cf183d9bc26c7f6"
+   }
+  }
+ },
+ {
+  "id": "numhop",
+  "t": "NumHop",
+  "icon": "icons/numhop.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/numhop/1.0.0/numhop.nwa",
+    "size": 470160,
+    "sha256": "4914fcf0c9c9ffa19b85a202c4fbca3592c2c6e793cc0a2a7fe49fa044d7d666"
+   },
+   "n0115": {
+    "path": "games/numhop/1.0.0/numhop.nwa",
+    "size": 470160,
+    "sha256": "4914fcf0c9c9ffa19b85a202c4fbca3592c2c6e793cc0a2a7fe49fa044d7d666"
+   },
+   "n0120": {
+    "path": "games/numhop/1.0.0/numhop.nwa",
+    "size": 470160,
+    "sha256": "4914fcf0c9c9ffa19b85a202c4fbca3592c2c6e793cc0a2a7fe49fa044d7d666"
+   }
+  }
+ },
+ {
+  "id": "nummonsters",
+  "t": "NumMonsters",
+  "icon": "icons/nummonsters.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/nummonsters/1.0.1/nummonsters-lite.nwa",
+    "size": 94668,
+    "sha256": "0131b878e693befb5ee7f2641b1140b5b42fc71ff64c334fc40600af3336abfc"
+   },
+   "n0115": {
+    "path": "games/nummonsters/1.0.1/nummonsters-lite.nwa",
+    "size": 94668,
+    "sha256": "0131b878e693befb5ee7f2641b1140b5b42fc71ff64c334fc40600af3336abfc"
+   },
+   "n0120": {
+    "path": "games/nummonsters/1.0.1/nummonsters.nwa",
+    "size": 97084,
+    "sha256": "f613b06692f5a4f152ad5ca14a964f0798b39dc6989c49da9b2405fab9a68ab8"
+   }
+  }
+ },
+ {
+  "id": "numpowder",
+  "t": "NumPowder",
+  "icon": "icons/numpowder.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/numpowder/1.16.0/numpowder.nwa",
+    "size": 583020,
+    "sha256": "d6d68251841afd6512cf0621431d6411ca07370af7cd178d72d6422005f1b73d"
+   },
+   "n0115": {
+    "path": "games/numpowder/1.16.0/numpowder.nwa",
+    "size": 583020,
+    "sha256": "d6d68251841afd6512cf0621431d6411ca07370af7cd178d72d6422005f1b73d"
+   },
+   "n0120": {
+    "path": "games/numpowder/1.16.0/numpowder.nwa",
+    "size": 583020,
+    "sha256": "d6d68251841afd6512cf0621431d6411ca07370af7cd178d72d6422005f1b73d"
+   }
+  }
+ },
+ {
+  "id": "numqb",
+  "t": "NumQB",
+  "icon": "icons/numqb.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/numqb/1.0.0/numqb.nwa",
+    "size": 2103820,
+    "sha256": "bbac684bb08529528a6e07d1a06051c6b27944efd2cbe2bb924cbec846557b8c"
+   },
+   "n0115": {
+    "path": "games/numqb/1.0.0/numqb.nwa",
+    "size": 2103820,
+    "sha256": "bbac684bb08529528a6e07d1a06051c6b27944efd2cbe2bb924cbec846557b8c"
+   },
+   "n0120": {
+    "path": "games/numqb/1.0.0/numqb.nwa",
+    "size": 2103820,
+    "sha256": "bbac684bb08529528a6e07d1a06051c6b27944efd2cbe2bb924cbec846557b8c"
+   }
+  }
+ },
+ {
+  "id": "numquest",
+  "t": "NumQuest",
+  "icon": "icons/numquest.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numquest/1.0.1/numquest-lite.nwa",
+    "size": 35452,
+    "sha256": "95c733d54fa862efc2d6d87db32be7fc961f698b47e598de422b3edbb4c6d270"
+   },
+   "n0115": {
+    "path": "games/numquest/1.0.1/numquest-lite.nwa",
+    "size": 35452,
+    "sha256": "95c733d54fa862efc2d6d87db32be7fc961f698b47e598de422b3edbb4c6d270"
+   },
+   "n0120": {
+    "path": "games/numquest/1.0.1/numquest.nwa",
+    "size": 37372,
+    "sha256": "7e7ad44a116ea68da477f056f58d27e03c384efce0fac60b4eb6ad31e2fe022d"
+   }
+  }
+ },
+ {
+  "id": "numrise",
+  "t": "NumRise",
+  "icon": "icons/numrise.png",
+  "v": "1.0.0",
+  "files": {
+   "n0110": {
+    "path": "games/numrise/1.0.0/numrise-lite.nwa",
+    "size": 598132,
+    "sha256": "559290ece775ebdde1580d93bcdd4df5db233bd8e85b91cf3346eba1b650a90e"
+   },
+   "n0115": {
+    "path": "games/numrise/1.0.0/numrise-lite.nwa",
+    "size": 598132,
+    "sha256": "559290ece775ebdde1580d93bcdd4df5db233bd8e85b91cf3346eba1b650a90e"
+   },
+   "n0120": {
+    "path": "games/numrise/1.0.0/numrise.nwa",
+    "size": 600660,
+    "sha256": "e1ff95952530e65f7c856767986ef8cecaab1a3fffe45a372120a267414fe608"
+   }
+  }
+ },
+ {
+  "id": "numroyale",
+  "t": "NumRoyale",
+  "icon": "icons/numroyale.png",
+  "v": "0.1.0",
+  "files": {
+   "n0110": {
+    "path": "games/numroyale/0.1.0/numroyale.nwa",
+    "size": 281860,
+    "sha256": "0a32d90cc164a7ec1a357c1a811d5c596a9c307be71facf2324803cb5b483f93"
+   },
+   "n0115": {
+    "path": "games/numroyale/0.1.0/numroyale.nwa",
+    "size": 281860,
+    "sha256": "0a32d90cc164a7ec1a357c1a811d5c596a9c307be71facf2324803cb5b483f93"
+   },
+   "n0120": {
+    "path": "games/numroyale/0.1.0/numroyale.nwa",
+    "size": 281860,
+    "sha256": "0a32d90cc164a7ec1a357c1a811d5c596a9c307be71facf2324803cb5b483f93"
+   }
+  }
+ },
+ {
+  "id": "numslither",
+  "t": "NumSlither",
+  "icon": "icons/numslither.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numslither/1.0.1/numslither-lite.nwa",
+    "size": 53284,
+    "sha256": "f6cd7fc41e1c1cb2432e0d3533893ed9e429b90f3ae928d24f873ed378dbd518"
+   },
+   "n0115": {
+    "path": "games/numslither/1.0.1/numslither-lite.nwa",
+    "size": 53284,
+    "sha256": "f6cd7fc41e1c1cb2432e0d3533893ed9e429b90f3ae928d24f873ed378dbd518"
+   },
+   "n0120": {
+    "path": "games/numslither/1.0.1/numslither.nwa",
+    "size": 55960,
+    "sha256": "1e6fe8c93d54ba338a5f7bc9c208dff4cf6e111d2b590048a054a859cd96e6ce"
+   }
+  }
+ },
+ {
+  "id": "numterritory",
+  "t": "NumTerritory",
+  "icon": "icons/numterritory.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/numterritory/1.0.1/numterritory-lite.nwa",
+    "size": 39888,
+    "sha256": "f13ac22afb8ac09cbf118562a32872b6bac5c856a18592d2297ac1f8941688f0"
+   },
+   "n0115": {
+    "path": "games/numterritory/1.0.1/numterritory-lite.nwa",
+    "size": 39888,
+    "sha256": "f13ac22afb8ac09cbf118562a32872b6bac5c856a18592d2297ac1f8941688f0"
+   },
+   "n0120": {
+    "path": "games/numterritory/1.0.1/numterritory.nwa",
+    "size": 42556,
+    "sha256": "54f454040ea3e1017e9aad8321b173af80e20486421f6e7bc37119278f6c8266"
+   }
+  }
+ },
+ {
+  "id": "numvisuals",
+  "t": "NumVisuals",
+  "icon": "icons/numvisuals.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/numvisuals/1.24.19/numvisuals.nwa",
+    "size": 27636,
+    "sha256": "0de59950eea29e20b59ebc96bec07a7b3cf0b5f0676c589ae557da5f28378b23"
+   },
+   "n0115": {
+    "path": "games/numvisuals/1.24.19/numvisuals.nwa",
+    "size": 27636,
+    "sha256": "0de59950eea29e20b59ebc96bec07a7b3cf0b5f0676c589ae557da5f28378b23"
+   },
+   "n0120": {
+    "path": "games/numvisuals/1.24.19/numvisuals.nwa",
+    "size": 27636,
+    "sha256": "0de59950eea29e20b59ebc96bec07a7b3cf0b5f0676c589ae557da5f28378b23"
+   }
+  }
+ },
+ {
+  "id": "orbitejumelle",
+  "t": "Orbite Jumelle",
+  "icon": "icons/orbitejumelle.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/orbitejumelle/1.0.1/orbitejumelle-lite.nwa",
+    "size": 35484,
+    "sha256": "acfb24523405b691a3649eece0a3b88a445aaab2e7a49e18aaae0a18fdb9272e"
+   },
+   "n0115": {
+    "path": "games/orbitejumelle/1.0.1/orbitejumelle-lite.nwa",
+    "size": 35484,
+    "sha256": "acfb24523405b691a3649eece0a3b88a445aaab2e7a49e18aaae0a18fdb9272e"
+   },
+   "n0120": {
+    "path": "games/orbitejumelle/1.0.1/orbitejumelle.nwa",
+    "size": 38116,
+    "sha256": "7fc3566ab2d6430032d20d325641c5f3aad7bd9852927b1fdddabce92463d35c"
+   }
+  }
+ },
+ {
+  "id": "pacman",
+  "t": "Pac-Man",
+  "icon": "icons/pacman.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/pacman/1.7.0/pacman.nwa",
+    "size": 28564,
+    "sha256": "9b847b5bd11fb30a324c76e976e231b953cd749f96695c8e13d4b496b25b0d8d"
+   },
+   "n0115": {
+    "path": "games/pacman/1.7.0/pacman.nwa",
+    "size": 28564,
+    "sha256": "9b847b5bd11fb30a324c76e976e231b953cd749f96695c8e13d4b496b25b0d8d"
+   },
+   "n0120": {
+    "path": "games/pacman/1.7.0/pacman.nwa",
+    "size": 28564,
+    "sha256": "9b847b5bd11fb30a324c76e976e231b953cd749f96695c8e13d4b496b25b0d8d"
+   }
+  }
+ },
+ {
+  "id": "pixelracer",
+  "t": "Pixel Racer",
+  "icon": "icons/pixelracer.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/pixelracer/1.0.1/pixelracer-lite.nwa",
+    "size": 57420,
+    "sha256": "a974fda33ca643f70fe0a0a4a643be821ad6ad22de6623ba6f6f5b88137b8839"
+   },
+   "n0115": {
+    "path": "games/pixelracer/1.0.1/pixelracer-lite.nwa",
+    "size": 57420,
+    "sha256": "a974fda33ca643f70fe0a0a4a643be821ad6ad22de6623ba6f6f5b88137b8839"
+   },
+   "n0120": {
+    "path": "games/pixelracer/1.0.1/pixelracer.nwa",
+    "size": 60976,
+    "sha256": "69e3cc3cf0e460bb913b6ae39227b5d5bcd79c8de9e27df817515a1467c44e08"
+   }
+  }
+ },
+ {
+  "id": "pvz",
+  "t": "Plants vs. Zombies",
+  "icon": "icons/pvz.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/pvz/1.16.0/pvz.nwa",
+    "size": 1879808,
+    "sha256": "efdf1eee90fdb2da5a8357bb48172066d5121828188a9f4640a86d31584e989a"
+   },
+   "n0115": {
+    "path": "games/pvz/1.16.0/pvz.nwa",
+    "size": 1879808,
+    "sha256": "efdf1eee90fdb2da5a8357bb48172066d5121828188a9f4640a86d31584e989a"
+   },
+   "n0120": {
+    "path": "games/pvz/1.16.0/pvz.nwa",
+    "size": 1879808,
+    "sha256": "efdf1eee90fdb2da5a8357bb48172066d5121828188a9f4640a86d31584e989a"
+   }
+  }
+ },
+ {
+  "id": "polytrack",
+  "t": "PolyTrack",
+  "icon": "icons/polytrack.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/polytrack/1.24.19/polytrack.nwa",
+    "size": 1335512,
+    "sha256": "7f6136d13311c9ad1106c70a6067b79908905176bd0e12e2cfdb2148fc8d0dec"
+   },
+   "n0115": {
+    "path": "games/polytrack/1.24.19/polytrack.nwa",
+    "size": 1335512,
+    "sha256": "7f6136d13311c9ad1106c70a6067b79908905176bd0e12e2cfdb2148fc8d0dec"
+   },
+   "n0120": {
+    "path": "games/polytrack/1.24.19/polytrack.nwa",
+    "size": 1335512,
+    "sha256": "7f6136d13311c9ad1106c70a6067b79908905176bd0e12e2cfdb2148fc8d0dec"
+   }
+  }
+ },
+ {
+  "id": "portal",
+  "t": "Portal Returns",
+  "icon": "icons/portal.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/portal/1.7.0/portal.nwa",
+    "size": 45812,
+    "sha256": "a2f1e2c048a9e1409bb32316b2891730c447464f7fc9e7e15484490273864606"
+   },
+   "n0115": {
+    "path": "games/portal/1.7.0/portal.nwa",
+    "size": 45812,
+    "sha256": "a2f1e2c048a9e1409bb32316b2891730c447464f7fc9e7e15484490273864606"
+   },
+   "n0120": {
+    "path": "games/portal/1.7.0/portal.nwa",
+    "size": 45812,
+    "sha256": "a2f1e2c048a9e1409bb32316b2891730c447464f7fc9e7e15484490273864606"
+   }
+  }
+ },
+ {
+  "id": "pulses",
+  "t": "Pulses",
+  "icon": "icons/pulses.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/pulses/1.0.1/pulses-lite.nwa",
+    "size": 57940,
+    "sha256": "8349a904b92899f97220cd222527329cdec0037fa0c437040e654c5ca0a9b565"
+   },
+   "n0115": {
+    "path": "games/pulses/1.0.1/pulses-lite.nwa",
+    "size": 57940,
+    "sha256": "8349a904b92899f97220cd222527329cdec0037fa0c437040e654c5ca0a9b565"
+   },
+   "n0120": {
+    "path": "games/pulses/1.0.1/pulses.nwa",
+    "size": 60484,
+    "sha256": "007c1592129d859b9b9ea489ac703473195938ecc002b79753f16ccee5e21c59"
+   }
+  }
+ },
+ {
+  "id": "quaisargile",
+  "t": "Quais d’Argile",
+  "icon": "icons/quaisargile.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/quaisargile/1.0.1/quaisargile-lite.nwa",
+    "size": 56628,
+    "sha256": "bacb8c6e99927a6501ebfe3da2dc532856874ab91dd061725cec7770fa41eecd"
+   },
+   "n0115": {
+    "path": "games/quaisargile/1.0.1/quaisargile-lite.nwa",
+    "size": 56628,
+    "sha256": "bacb8c6e99927a6501ebfe3da2dc532856874ab91dd061725cec7770fa41eecd"
+   },
+   "n0120": {
+    "path": "games/quaisargile/1.0.1/quaisargile.nwa",
+    "size": 59284,
+    "sha256": "d89e5e9975df99656615fa5a723c9424233dce1c34ee45b0d3fb9d32c5c24edc"
+   }
+  }
+ },
+ {
+  "id": "raildash",
+  "t": "Rail Dash",
+  "icon": "icons/raildash.png",
+  "v": "0.1.0",
+  "files": {
+   "n0110": {
+    "path": "games/raildash/0.1.0/raildash-lite.nwa",
+    "size": 58788,
+    "sha256": "517b9b095d2c7cc6a8e75415f591fff6ed4c4e67ff1605dacf5ad083697c617d"
+   },
+   "n0115": {
+    "path": "games/raildash/0.1.0/raildash-lite.nwa",
+    "size": 58788,
+    "sha256": "517b9b095d2c7cc6a8e75415f591fff6ed4c4e67ff1605dacf5ad083697c617d"
+   },
+   "n0120": {
+    "path": "games/raildash/0.1.0/raildash.nwa",
+    "size": 61584,
+    "sha256": "7171f42502b8242ca32ed55f989ecea91e6d919fdf4c664c12eac809559693a5"
+   }
+  }
+ },
+ {
+  "id": "rider",
+  "t": "Rider",
+  "icon": "icons/rider.png",
+  "v": "0.1.0",
+  "files": {
+   "n0110": {
+    "path": "games/rider/0.1.0/rider.nwa",
+    "size": 28156,
+    "sha256": "85052ed9f697cf4c266226ce13bb0e5a285156ece4b781ad7b79eb2b7df203c2"
+   },
+   "n0115": {
+    "path": "games/rider/0.1.0/rider.nwa",
+    "size": 28156,
+    "sha256": "85052ed9f697cf4c266226ce13bb0e5a285156ece4b781ad7b79eb2b7df203c2"
+   },
+   "n0120": {
+    "path": "games/rider/0.1.0/rider.nwa",
+    "size": 28156,
+    "sha256": "85052ed9f697cf4c266226ce13bb0e5a285156ece4b781ad7b79eb2b7df203c2"
+   }
+  }
+ },
+ {
+  "id": "rivelettres",
+  "t": "Rivelettres",
+  "icon": "icons/rivelettres.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/rivelettres/1.0.1/rivelettres-lite.nwa",
+    "size": 214180,
+    "sha256": "e2ad655fa56fa9a3bbaa257e3881941651b9c703863443666eed20600fcf7426"
+   },
+   "n0115": {
+    "path": "games/rivelettres/1.0.1/rivelettres-lite.nwa",
+    "size": 214180,
+    "sha256": "e2ad655fa56fa9a3bbaa257e3881941651b9c703863443666eed20600fcf7426"
+   },
+   "n0120": {
+    "path": "games/rivelettres/1.0.1/rivelettres.nwa",
+    "size": 216624,
+    "sha256": "f3fb7c143b6e3a487f302e29fe8d0d3e59f9518ed27087ea79fd288455704784"
+   }
+  }
+ },
+ {
+  "id": "sandtris",
+  "t": "Sandtris",
+  "icon": "icons/sandtris.png",
+  "v": "0.1.0",
+  "files": {
+   "n0110": {
+    "path": "games/sandtris/0.1.0/sandtris.nwa",
+    "size": 19968,
+    "sha256": "4f23622d174c0e5b3e9a48e4eb107392e5a56fd837e6e748cbc6ea9917fdeca2"
+   },
+   "n0115": {
+    "path": "games/sandtris/0.1.0/sandtris.nwa",
+    "size": 19968,
+    "sha256": "4f23622d174c0e5b3e9a48e4eb107392e5a56fd837e6e748cbc6ea9917fdeca2"
+   },
+   "n0120": {
+    "path": "games/sandtris/0.1.0/sandtris.nwa",
+    "size": 19968,
+    "sha256": "4f23622d174c0e5b3e9a48e4eb107392e5a56fd837e6e748cbc6ea9917fdeca2"
+   }
+  }
+ },
+ {
+  "id": "snake",
+  "t": "Snake",
+  "icon": "icons/snake.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/snake/1.7.0/snake.nwa",
+    "size": 34424,
+    "sha256": "f82ad730c03f0302718a10533933d6c434c718bc8d6c766ae99f16bc0f2f5965"
+   },
+   "n0115": {
+    "path": "games/snake/1.7.0/snake.nwa",
+    "size": 34424,
+    "sha256": "f82ad730c03f0302718a10533933d6c434c718bc8d6c766ae99f16bc0f2f5965"
+   },
+   "n0120": {
+    "path": "games/snake/1.7.0/snake.nwa",
+    "size": 34424,
+    "sha256": "f82ad730c03f0302718a10533933d6c434c718bc8d6c766ae99f16bc0f2f5965"
+   }
+  }
+ },
+ {
+  "id": "snowrider",
+  "t": "Snow Rider 3D",
+  "icon": "icons/snowrider.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/snowrider/1.24.19/snowrider.nwa",
+    "size": 554832,
+    "sha256": "98f7af5d601411bd9e6149fe0af2fe126243ec150935b6178a50c849d09531cb"
+   },
+   "n0115": {
+    "path": "games/snowrider/1.24.19/snowrider.nwa",
+    "size": 554832,
+    "sha256": "98f7af5d601411bd9e6149fe0af2fe126243ec150935b6178a50c849d09531cb"
+   },
+   "n0120": {
+    "path": "games/snowrider/1.24.19/snowrider.nwa",
+    "size": 554832,
+    "sha256": "98f7af5d601411bd9e6149fe0af2fe126243ec150935b6178a50c849d09531cb"
+   }
+  }
+ },
+ {
+  "id": "sokoban",
+  "t": "Sokoban",
+  "icon": "icons/sokoban.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/sokoban/1.16.0/sokoban.nwa",
+    "size": 38524,
+    "sha256": "b2568b8449e2eada2c970207492d444966f4d69c294b78d60ef1b229c8324ccb"
+   },
+   "n0115": {
+    "path": "games/sokoban/1.16.0/sokoban.nwa",
+    "size": 38524,
+    "sha256": "b2568b8449e2eada2c970207492d444966f4d69c294b78d60ef1b229c8324ccb"
+   },
+   "n0120": {
+    "path": "games/sokoban/1.16.0/sokoban.nwa",
+    "size": 38524,
+    "sha256": "b2568b8449e2eada2c970207492d444966f4d69c294b78d60ef1b229c8324ccb"
+   }
+  }
+ },
+ {
+  "id": "solitaire",
+  "t": "Solitaire",
+  "icon": "icons/solitaire.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/solitaire/1.7.0/solitaire.nwa",
+    "size": 31800,
+    "sha256": "42e8b41efa94578478feafaa506e602bf8f8ed0adba613216d080aaf42146943"
+   },
+   "n0115": {
+    "path": "games/solitaire/1.7.0/solitaire.nwa",
+    "size": 31800,
+    "sha256": "42e8b41efa94578478feafaa506e602bf8f8ed0adba613216d080aaf42146943"
+   },
+   "n0120": {
+    "path": "games/solitaire/1.7.0/solitaire.nwa",
+    "size": 31800,
+    "sha256": "42e8b41efa94578478feafaa506e602bf8f8ed0adba613216d080aaf42146943"
+   }
+  }
+ },
+ {
+  "id": "sonic",
+  "t": "Sonic the Hedgehog",
+  "icon": "icons/sonic.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/sonic/1.16.0/sonic.nwa",
+    "size": 992448,
+    "sha256": "350448f64dc0d265a52d9d39229d8d08aaef78c4c81093f350040b7ff2c2be36"
+   },
+   "n0115": {
+    "path": "games/sonic/1.16.0/sonic.nwa",
+    "size": 992448,
+    "sha256": "350448f64dc0d265a52d9d39229d8d08aaef78c4c81093f350040b7ff2c2be36"
+   },
+   "n0120": {
+    "path": "games/sonic/1.16.0/sonic.nwa",
+    "size": 992448,
+    "sha256": "350448f64dc0d265a52d9d39229d8d08aaef78c4c81093f350040b7ff2c2be36"
+   }
+  }
+ },
+ {
+  "id": "invaders",
+  "t": "Space Invaders",
+  "icon": "icons/invaders.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/invaders/1.16.0/invaders.nwa",
+    "size": 22208,
+    "sha256": "01c09b8a3b08569bd0f792031756ce7690710ce7174c7eeacd1c7ca3b87cb1e5"
+   },
+   "n0115": {
+    "path": "games/invaders/1.16.0/invaders.nwa",
+    "size": 22208,
+    "sha256": "01c09b8a3b08569bd0f792031756ce7690710ce7174c7eeacd1c7ca3b87cb1e5"
+   },
+   "n0120": {
+    "path": "games/invaders/1.16.0/invaders.nwa",
+    "size": 22208,
+    "sha256": "01c09b8a3b08569bd0f792031756ce7690710ce7174c7eeacd1c7ca3b87cb1e5"
+   }
+  }
+ },
+ {
+  "id": "stickmanhook",
+  "t": "Stickman Hook",
+  "icon": "icons/stickmanhook.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/stickmanhook/1.16.0/stickmanhook.nwa",
+    "size": 218080,
+    "sha256": "33e5f5efc4b2a65853c30ad77e7b76fa92bf6201c236a0e1fb93e3af86e5f31d"
+   },
+   "n0115": {
+    "path": "games/stickmanhook/1.16.0/stickmanhook.nwa",
+    "size": 218080,
+    "sha256": "33e5f5efc4b2a65853c30ad77e7b76fa92bf6201c236a0e1fb93e3af86e5f31d"
+   },
+   "n0120": {
+    "path": "games/stickmanhook/1.16.0/stickmanhook.nwa",
+    "size": 218080,
+    "sha256": "33e5f5efc4b2a65853c30ad77e7b76fa92bf6201c236a0e1fb93e3af86e5f31d"
+   }
+  }
+ },
+ {
+  "id": "subway",
+  "t": "Subway Surfers",
+  "icon": "icons/subway.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/subway/1.16.0/subway.nwa",
+    "size": 1768204,
+    "sha256": "fd007d9223627fe5196a9f10ae93eddc1103baab222914803c3f86071b77d0e6"
+   },
+   "n0115": {
+    "path": "games/subway/1.16.0/subway.nwa",
+    "size": 1768204,
+    "sha256": "fd007d9223627fe5196a9f10ae93eddc1103baab222914803c3f86071b77d0e6"
+   },
+   "n0120": {
+    "path": "games/subway/1.16.0/subway.nwa",
+    "size": 1768204,
+    "sha256": "fd007d9223627fe5196a9f10ae93eddc1103baab222914803c3f86071b77d0e6"
+   }
+  }
+ },
+ {
+  "id": "sudoku",
+  "t": "Sudoku",
+  "icon": "icons/sudoku.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/sudoku/1.16.0/sudoku.nwa",
+    "size": 33976,
+    "sha256": "94dfb748d921f67c0574beb3ddc7297186bcc07c2b870a354f148cadba11428b"
+   },
+   "n0115": {
+    "path": "games/sudoku/1.16.0/sudoku.nwa",
+    "size": 33976,
+    "sha256": "94dfb748d921f67c0574beb3ddc7297186bcc07c2b870a354f148cadba11428b"
+   },
+   "n0120": {
+    "path": "games/sudoku/1.16.0/sudoku.nwa",
+    "size": 33976,
+    "sha256": "94dfb748d921f67c0574beb3ddc7297186bcc07c2b870a354f148cadba11428b"
+   }
+  }
+ },
+ {
+  "id": "suika",
+  "t": "Suika Game",
+  "icon": "icons/suika.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/suika/1.16.0/suika.nwa",
+    "size": 41352,
+    "sha256": "18a2ac9936f6754db44a67e77281a020ee3f312dc5bcc393022613e1d8f962cf"
+   },
+   "n0115": {
+    "path": "games/suika/1.16.0/suika.nwa",
+    "size": 41352,
+    "sha256": "18a2ac9936f6754db44a67e77281a020ee3f312dc5bcc393022613e1d8f962cf"
+   },
+   "n0120": {
+    "path": "games/suika/1.16.0/suika.nwa",
+    "size": 41352,
+    "sha256": "18a2ac9936f6754db44a67e77281a020ee3f312dc5bcc393022613e1d8f962cf"
+   }
+  }
+ },
+ {
+  "id": "templerun",
+  "t": "Temple Run",
+  "icon": "icons/templerun.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/templerun/1.24.19/templerun.nwa",
+    "size": 1935464,
+    "sha256": "a876d153689e729793311f7df12f56ea94704b44c224279e78fe4f9db7bcace6"
+   },
+   "n0115": {
+    "path": "games/templerun/1.24.19/templerun.nwa",
+    "size": 1935464,
+    "sha256": "a876d153689e729793311f7df12f56ea94704b44c224279e78fe4f9db7bcace6"
+   },
+   "n0120": {
+    "path": "games/templerun/1.24.19/templerun.nwa",
+    "size": 1935464,
+    "sha256": "a876d153689e729793311f7df12f56ea94704b44c224279e78fe4f9db7bcace6"
+   }
+  }
+ },
+ {
+  "id": "tetris",
+  "t": "Tetris",
+  "icon": "icons/tetris.png",
+  "v": "1.7.0",
+  "files": {
+   "n0110": {
+    "path": "games/tetris/1.7.0/tetris.nwa",
+    "size": 167100,
+    "sha256": "be909152562325c6dbea1458b848f2b362dbb96eb1578b678aa889ca52a0611e"
+   },
+   "n0115": {
+    "path": "games/tetris/1.7.0/tetris.nwa",
+    "size": 167100,
+    "sha256": "be909152562325c6dbea1458b848f2b362dbb96eb1578b678aa889ca52a0611e"
+   },
+   "n0120": {
+    "path": "games/tetris/1.7.0/tetris.nwa",
+    "size": 167100,
+    "sha256": "be909152562325c6dbea1458b848f2b362dbb96eb1578b678aa889ca52a0611e"
+   }
+  }
+ },
+ {
+  "id": "isaac",
+  "t": "The Binding of Isaac",
+  "icon": "icons/isaac.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/isaac/1.16.0/isaac.nwa",
+    "size": 1250752,
+    "sha256": "0ed55b1be8525dfab7c736a9c344e95e35dc8a2a773a35f5cdd20f64e88be161"
+   },
+   "n0115": {
+    "path": "games/isaac/1.16.0/isaac.nwa",
+    "size": 1250752,
+    "sha256": "0ed55b1be8525dfab7c736a9c344e95e35dc8a2a773a35f5cdd20f64e88be161"
+   },
+   "n0120": {
+    "path": "games/isaac/1.16.0/isaac.nwa",
+    "size": 1250752,
+    "sha256": "0ed55b1be8525dfab7c736a9c344e95e35dc8a2a773a35f5cdd20f64e88be161"
+   }
+  }
+ },
+ {
+  "id": "finalearth2",
+  "t": "The Final Earth 2",
+  "icon": "icons/finalearth2.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/finalearth2/1.16.0/finalearth2.nwa",
+    "size": 1199980,
+    "sha256": "d2a2e6b084718636d004b93803b1eb6d539c8887eea4b0684f256976d7d23efa"
+   },
+   "n0115": {
+    "path": "games/finalearth2/1.16.0/finalearth2.nwa",
+    "size": 1199980,
+    "sha256": "d2a2e6b084718636d004b93803b1eb6d539c8887eea4b0684f256976d7d23efa"
+   },
+   "n0120": {
+    "path": "games/finalearth2/1.16.0/finalearth2.nwa",
+    "size": 1199980,
+    "sha256": "d2a2e6b084718636d004b93803b1eb6d539c8887eea4b0684f256976d7d23efa"
+   }
+  }
+ },
+ {
+  "id": "tombofthemask",
+  "t": "Tomb of the Mask",
+  "icon": "icons/tombofthemask.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/tombofthemask/1.16.0/tombofthemask.nwa",
+    "size": 243200,
+    "sha256": "a712aa4499fddee199cac9976ba33f4b62ec2c1fb6590014e2ef8d3f2df4619e"
+   },
+   "n0115": {
+    "path": "games/tombofthemask/1.16.0/tombofthemask.nwa",
+    "size": 243200,
+    "sha256": "a712aa4499fddee199cac9976ba33f4b62ec2c1fb6590014e2ef8d3f2df4619e"
+   },
+   "n0120": {
+    "path": "games/tombofthemask/1.16.0/tombofthemask.nwa",
+    "size": 243200,
+    "sha256": "a712aa4499fddee199cac9976ba33f4b62ec2c1fb6590014e2ef8d3f2df4619e"
+   }
+  }
+ },
+ {
+  "id": "towerblock",
+  "t": "Tower Blocks",
+  "icon": "icons/towerblock.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/towerblock/1.16.0/towerblock.nwa",
+    "size": 33004,
+    "sha256": "e878f1a2e000d994a8cf75836705b5150895ca6d844a8856952a509f17b84669"
+   },
+   "n0115": {
+    "path": "games/towerblock/1.16.0/towerblock.nwa",
+    "size": 33004,
+    "sha256": "e878f1a2e000d994a8cf75836705b5150895ca6d844a8856952a509f17b84669"
+   },
+   "n0120": {
+    "path": "games/towerblock/1.16.0/towerblock.nwa",
+    "size": 33004,
+    "sha256": "e878f1a2e000d994a8cf75836705b5150895ca6d844a8856952a509f17b84669"
+   }
+  }
+ },
+ {
+  "id": "turboarena",
+  "t": "Turbo Arène",
+  "icon": "icons/turboarena.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/turboarena/1.0.1/turboarena-lite.nwa",
+    "size": 53232,
+    "sha256": "1ca94a1264490085ca1b96d8468f7fae35b28959a65b127a34bf6c442483d901"
+   },
+   "n0115": {
+    "path": "games/turboarena/1.0.1/turboarena-lite.nwa",
+    "size": 53232,
+    "sha256": "1ca94a1264490085ca1b96d8468f7fae35b28959a65b127a34bf6c442483d901"
+   },
+   "n0120": {
+    "path": "games/turboarena/1.0.1/turboarena.nwa",
+    "size": 55820,
+    "sha256": "b621121d64d09c43dd89e9280a27128b6f10d12ec31ae4462a3f8b6d12aa707a"
+   }
+  }
+ },
+ {
+  "id": "uttt",
+  "t": "Ultimate Tic-Tac-Toe",
+  "icon": "icons/uttt.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/uttt/1.16.0/uttt.nwa",
+    "size": 35692,
+    "sha256": "f5c49c1f5b0c19fdb2dde08ed3502d64596eb8fd4fd2af190424240cb5836697"
+   },
+   "n0115": {
+    "path": "games/uttt/1.16.0/uttt.nwa",
+    "size": 35692,
+    "sha256": "f5c49c1f5b0c19fdb2dde08ed3502d64596eb8fd4fd2af190424240cb5836697"
+   },
+   "n0120": {
+    "path": "games/uttt/1.16.0/uttt.nwa",
+    "size": 35692,
+    "sha256": "f5c49c1f5b0c19fdb2dde08ed3502d64596eb8fd4fd2af190424240cb5836697"
+   }
+  }
+ },
+ {
+  "id": "undertale",
+  "t": "Undertale",
+  "icon": "icons/undertale.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/undertale/1.16.0/undertale.nwa",
+    "size": 1955440,
+    "sha256": "6327abcdd2b62763f247246ec7de4a7da2542895bb71a2851e5b5cd8745b2edf"
+   },
+   "n0115": {
+    "path": "games/undertale/1.16.0/undertale.nwa",
+    "size": 1955440,
+    "sha256": "6327abcdd2b62763f247246ec7de4a7da2542895bb71a2851e5b5cd8745b2edf"
+   },
+   "n0120": {
+    "path": "games/undertale/1.16.0/undertale.nwa",
+    "size": 1955440,
+    "sha256": "6327abcdd2b62763f247246ec7de4a7da2542895bb71a2851e5b5cd8745b2edf"
+   }
+  }
+ },
+ {
+  "id": "paperclips",
+  "t": "Universal Paperclips",
+  "icon": "icons/paperclips.png",
+  "v": "1.24.19",
+  "files": {
+   "n0110": {
+    "path": "games/paperclips/1.24.19/paperclips.nwa",
+    "size": 180916,
+    "sha256": "c19f6a34cddfdaca3c1f53f5211706844a184417a4b582fe7c91c38145c4166a"
+   },
+   "n0115": {
+    "path": "games/paperclips/1.24.19/paperclips.nwa",
+    "size": 180916,
+    "sha256": "c19f6a34cddfdaca3c1f53f5211706844a184417a4b582fe7c91c38145c4166a"
+   },
+   "n0120": {
+    "path": "games/paperclips/1.24.19/paperclips.nwa",
+    "size": 180916,
+    "sha256": "c19f6a34cddfdaca3c1f53f5211706844a184417a4b582fe7c91c38145c4166a"
+   }
+  }
+ },
+ {
+  "id": "uno",
+  "t": "UNO",
+  "icon": "icons/uno.png",
+  "v": "1.16.0",
+  "files": {
+   "n0110": {
+    "path": "games/uno/1.16.0/uno.nwa",
+    "size": 83992,
+    "sha256": "77efb27463eba19abecc718f7f05d7e79a87b71175d7678bc8459ca6bcf6c8ad"
+   },
+   "n0115": {
+    "path": "games/uno/1.16.0/uno.nwa",
+    "size": 83992,
+    "sha256": "77efb27463eba19abecc718f7f05d7e79a87b71175d7678bc8459ca6bcf6c8ad"
+   },
+   "n0120": {
+    "path": "games/uno/1.16.0/uno.nwa",
+    "size": 83992,
+    "sha256": "77efb27463eba19abecc718f7f05d7e79a87b71175d7678bc8459ca6bcf6c8ad"
+   }
+  }
+ },
+ {
+  "id": "verriere7",
+  "t": "Verrière 7",
+  "icon": "icons/verriere7.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/verriere7/1.0.1/verriere7-lite.nwa",
+    "size": 38852,
+    "sha256": "197b16b725aa8922504622e9eda686a370818a76f3a380daf6c7727b624ba161"
+   },
+   "n0115": {
+    "path": "games/verriere7/1.0.1/verriere7-lite.nwa",
+    "size": 38852,
+    "sha256": "197b16b725aa8922504622e9eda686a370818a76f3a380daf6c7727b624ba161"
+   },
+   "n0120": {
+    "path": "games/verriere7/1.0.1/verriere7.nwa",
+    "size": 41468,
+    "sha256": "de3dfdf17905a2fdeeebb90ccae79ffc5c4785623230294adfba30e855a462d7"
+   }
+  }
+ },
+ {
+  "id": "zombierush",
+  "t": "Zombie Rush",
+  "icon": "icons/zombierush.png",
+  "v": "1.0.1",
+  "files": {
+   "n0110": {
+    "path": "games/zombierush/1.0.1/zombierush-lite.nwa",
+    "size": 75648,
+    "sha256": "764081722d34583d4af714f820e4cc307eb839977486702a51cef14e49834564"
+   },
+   "n0115": {
+    "path": "games/zombierush/1.0.1/zombierush-lite.nwa",
+    "size": 75648,
+    "sha256": "764081722d34583d4af714f820e4cc307eb839977486702a51cef14e49834564"
+   },
+   "n0120": {
+    "path": "games/zombierush/1.0.1/zombierush.nwa",
+    "size": 78256,
+    "sha256": "63e69998a1ca6a56a94e1a22d63eb282b266e6606893aaae41fe5a7190b39365"
+   }
+  }
+ }
+]

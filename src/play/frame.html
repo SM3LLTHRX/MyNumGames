@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- The bare player: embedded by the home page and the NumRise contest page (iframes), and used for local
+     development at the repository root. Visitors open /play/ and /fr/jouer/, rendered in the site layout by
+     website/site/render.mjs (playPage) around the same markup (taken from this file). -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Play on the calculator · NumGames</title>
+    <link rel="stylesheet" href="./player.css?v=site" />
+  </head>
+  <body class="ng-frame">
+    <main class="ng-player">
+      <header>
+        <a href="/" target="_top">NUM<span>GAMES</span></a>
+      </header>
+      <div class="bar">
+        <select aria-label="Game"></select>
+        <button id="restart" type="button">Restart</button>
+        <button id="view" type="button" aria-pressed="false">3D view</button>
+      </div>
+      <div class="play-layout">
+        <div class="stage">
+          <div class="device">
+            <div class="shell">
+              <div class="case-back" aria-hidden="true">
+                <div class="case-feet">
+                  <i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <span class="reset-recess">RESET</span>
+              </div>
+              <div class="face">
+                <div class="bezel">
+                  <canvas
+                    width="320"
+                    height="240"
+                    tabindex="0"
+                    aria-label="Game screen"
+                  ></canvas>
+                </div>
+                <div id="keys"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            id="orbit"
+            tabindex="0"
+            role="group"
+            aria-describedby="orbit-help"
+            hidden
+          ></div>
+        </div>
+        <div class="game-display" aria-hidden="true">
+          <canvas id="game-display" width="320" height="240"></canvas>
+        </div>
+      </div>
+      <p id="orbit-help" hidden></p>
+      <p id="status" role="status"></p>
+      <footer>
+        <span id="instructions"></span> ·
+        <a id="source" href="./source.zip">Source</a>
+      </footer>
+    </main>
+    <script type="module" src="./player.mjs?v=site"></script>
+  </body>
+</html>

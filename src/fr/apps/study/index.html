@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NumStudy AI | Tes fiches de révision sur ta NumWorks</title>
+<meta name="description" content="Choisis tes chapitres et mets des fiches de révision vérifiées sur ta NumWorks, hors ligne, avec une recherche par question.">
+<link rel="canonical" href="https://mynumgames.com/fr/apps/study/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="alternate" hreflang="en" href="https://mynumgames.com/apps/study/"><link rel="alternate" hreflang="fr" href="https://mynumgames.com/fr/apps/study/"><link rel="alternate" hreflang="x-default" href="https://mynumgames.com/apps/study/">
+<meta property="og:site_name" content="NumGames">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NumStudy AI | Tes fiches de révision sur ta NumWorks">
+<meta property="og:description" content="Choisis tes chapitres et mets des fiches de révision vérifiées sur ta NumWorks, hors ligne, avec une recherche par question.">
+<meta property="og:url" content="https://mynumgames.com/fr/apps/study/">
+<meta property="og:image" content="https://mynumgames.com/study-assets/b37ebec5385e/og.png">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="520">
+<meta property="og:image:alt" content="NumStudy AI">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2224">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/handjet-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/site.css?v=848b65bf15">
+<link rel="stylesheet" href="/website/social/links.css">
+<link rel="stylesheet" href="/study-assets/b37ebec5385e/study.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap top-in">
+<a class="logo" href="/fr/" aria-label="NumGames"><img src="/favicon.svg" width="26" height="31" alt=""><span>NUM<b>GAMES</b></span></a>
+<nav class="nav" aria-label="Main"><a href="/fr/?view=games">Jeux</a><a href="/fr/apps/" aria-current="page">Apps</a><a href="/fr/?view=calc">Ma calculatrice</a><a href="/fr/?view=calculators">Calculatrices</a><a href="/fr/?view=help">Aide</a></nav>
+<a class="lang" href="/apps/study/" hreflang="en" lang="en" title="Read in English">English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="ns" data-numstudy data-assets="/study-assets/b37ebec5385e/" data-solve="/fr/apps/numsolve/">
+  <p class="ns-back"><a href="/fr/apps/">Applis</a> <span aria-hidden="true">/</span> NumStudy AI</p>
+  <section class="ns-hero"><h1>Tes fiches de révision sur ta NumWorks</h1><p class="lead">Choisis tes chapitres, on fabrique l’appli. Sur la calculatrice, tu lis les fiches et tu poses tes questions, sans internet.</p><p class="note ns-honest">Une IA hors ligne, sans modèle de langage ni internet : chaque réponse vient d’une fiche écrite par Num Games d’après le programme officiel. Si ta question n’est pas dans tes chapitres, l’appli te le dit.</p></section>
+  <noscript><p class="ns-error">Active JavaScript pour choisir tes chapitres.</p></noscript>
+  <p class="ns-empty" id="ns-empty" hidden>Les premiers chapitres sont en cours de vérification. Reviens bientôt.</p>
+  <div class="ns-workspace" id="ns-workspace" hidden>
+    <div class="ns-choose">
+      <section class="ns-panel ns-toolbar" aria-label="Filtres">
+        <div class="ns-search">
+          <label class="ns-sr" for="ns-q">Chercher un chapitre ou une notion</label>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M10 3a7 7 0 0 1 5.6 11.2l5 5-1.4 1.4-5-5A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg>
+          <input id="ns-q" type="search" placeholder="Cherche un chapitre ou une notion : dérivée, Révolution, ADN…" autocomplete="off" spellcheck="false">
+          <button type="button" class="ns-clear-q" id="ns-q-clear" aria-label="Effacer la recherche" hidden>×</button>
+        </div>
+        <div class="ns-level-row"><span class="ns-level-label" id="ns-level-label">Niveau</span>
+          <div class="ns-seg" id="ns-levels" role="group" aria-labelledby="ns-level-label"></div></div>
+      </section>
+      <div class="ns-tabs" role="tablist" aria-label="Filtres">
+        <button type="button" role="tab" class="ns-tab" id="ns-tab-packs" aria-controls="ns-pane-packs">Packs prêts <span class="ns-tab-n" id="ns-n-packs"></span></button>
+        <button type="button" role="tab" class="ns-tab" id="ns-tab-chapters" aria-controls="ns-pane-chapters">Chapitres <span class="ns-tab-n" id="ns-n-chapters"></span></button>
+      </div>
+      <section class="ns-panel ns-pane" id="ns-pane-packs" role="tabpanel" aria-labelledby="ns-tab-packs">
+        <p class="note ns-pane-help">Un pack ajoute d’un coup tous les chapitres d’une matière ou d’un examen. Tu peux ensuite en retirer.</p>
+        <div id="ns-packs"></div>
+        <p class="ns-none" id="ns-packs-none" hidden></p>
+      </section>
+      <section class="ns-panel ns-pane" id="ns-pane-chapters" role="tabpanel" aria-labelledby="ns-tab-chapters" hidden>
+        <div class="ns-subject-nav" id="ns-subject-nav" role="group" aria-label="Matières"></div>
+        <div class="ns-list-head" id="ns-list-head"></div>
+        <div id="ns-subjects"></div>
+        <p class="ns-none" id="ns-chapters-none" hidden></p>
+      </section>
+    </div>
+    <aside class="ns-side" aria-labelledby="ns-app-title">
+      <section class="ns-panel ns-sticky">
+        <h2 id="ns-app-title">Ton appli</h2>
+        <p class="ns-count" id="ns-count" aria-live="polite"></p>
+        <div class="ns-sel-head"><h3>Ta sélection</h3><button type="button" class="ns-text-button" id="ns-clear-all" hidden>Tout retirer</button></div>
+        <ul class="ns-picked" id="ns-picked"></ul>
+        <p class="note" id="ns-picked-empty">Choisis un pack ou des chapitres.</p>
+        <label class="ns-field">Nom affiché dans l’appli<input id="ns-title" maxlength="31" placeholder="Mes fiches" autocomplete="off"></label>
+        <h3>Place sur la calculatrice</h3>
+        <div class="ns-meter" id="ns-meter" role="img"><span class="ns-m-engine" id="ns-m-engine"></span><span class="ns-m-content" id="ns-m-content"></span></div>
+        <p class="ns-legend"><span class="ns-key ns-key-engine"></span>appli <span class="ns-key ns-key-content"></span>fiches <span class="ns-key ns-key-free"></span>libre</p>
+        <p class="ns-total" id="ns-total" aria-live="polite"></p>
+        <label class="ns-field">Place que tu veux utiliser<select id="ns-budget"></select></label>
+        <p class="note">Garde de la place pour tes jeux, ou prends tout.</p>
+        <button type="button" class="ns-text-button" id="ns-read-calc">Lire la place libre de ma calculatrice</button>
+        <p class="note" id="ns-calc-status" role="status"></p>
+        <div class="ns-actions">
+          <button type="button" class="btn" id="ns-send" disabled>Envoyer sur ma calculatrice</button>
+        </div>
+        <progress id="ns-progress" max="100" value="0" hidden></progress>
+        <p class="note" id="ns-status" role="status"></p>
+        <p class="ns-error" id="ns-error" role="alert" hidden></p>
+        <p class="note" id="ns-usb-note" hidden>L’envoi en un clic demande Chrome ou Edge sur ordinateur, avec la calculatrice branchée en USB.</p>
+        <p class="note" id="ns-account-note">Gratuit. Tu choisis sans compte ; il en faut un (gratuit) au moment d’envoyer.</p>
+      </section>
+    </aside>
+  </div>
+  <div class="ns-bar" id="ns-bar" hidden><span id="ns-bar-text"></span><a class="btn" href="#ns-app-title">Mon appli</a></div>
+  <section class="ns-how" aria-labelledby="ns-how-title">
+    <h2 id="ns-how-title">Comment c’est fait</h2>
+    <ul><li>Chaque chapitre est écrit d’après le programme officiel de son niveau. Un programme vérifie que chaque question type trouve la bonne fiche et que la calculatrice sait afficher chaque caractère.</li><li>Des profs relisent les chapitres au fur et à mesure : un chapitre relu porte le nom de son relecteur.</li><li>Chaque fiche porte un code (par exemple maths-tle-suites v1). Une erreur ? Signale-la avec ce code : on corrige et on publie une nouvelle version.</li><li>En mode examen, la NumWorks masque les applis comme celle-ci.</li></ul>
+    <p class="note">Ton choix de chapitres reste dans ton navigateur. Rien n’est envoyé à part la fabrication de l’appli, qui se fait ici même.</p>
+  </section>
+  <dialog class="ns-dialog" id="ns-preview" aria-labelledby="ns-preview-title">
+    <div class="ns-dialog-head"><h2 id="ns-preview-title"></h2><button type="button" class="btn btn-2" id="ns-preview-close">Fermer</button></div>
+    <div class="ns-screen" id="ns-preview-body"></div>
+    <p class="note" id="ns-preview-meta"></p>
+  </dialog>
+</div>
+<script type="module" src="/study-assets/b37ebec5385e/app.mjs"></script>
+<p class="ctas"><a class="btn btn-2" href="/fr/?view=help&amp;lang=fr&amp;pip=1&amp;pip_page=app&amp;pip_app=study">Obtenir de l’aide</a></p>
+</main>
+<section class="contact-band" aria-labelledby="contact-h"><div class="wrap contact-in"><div><h2 id="contact-h">Une question ? Un partenariat ? La presse ?</h2><p>Écris-nous à cette adresse :</p></div><a class="contact-mail" href="mailto:mynumgames@gmail.com">mynumgames@gmail.com</a></div></section>
+<footer class="foot"><div class="wrap foot-in">
+<div><p class="logo-t">NUM<b>GAMES</b></p><p>Des jeux gratuits pour NumWorks, Casio et TI.</p><p class="foot-contact"><span class="foot-h">Nous contacter</span>Questions, partenariats, presse : <a href="mailto:mynumgames@gmail.com">mynumgames@gmail.com</a></p><div class="ng-social ng-social--footer" data-no-tr>
+    <div><p class="ng-social-title">Suis NumGames</p></div>
+    <div class="ng-social-links" role="group" aria-label="Suis NumGames"><a href="https://www.youtube.com/@mynumgames" target="_blank" rel="noopener noreferrer">YouTube<span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@numgames2" target="_blank" rel="noopener noreferrer">TikTok<span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/mynumgames/" target="_blank" rel="noopener noreferrer">Instagram<span aria-hidden="true">↗</span></a></div>
+  </div></div>
+<div><p class="foot-h">Jeux</p><ul><li><a href="/fr/jeux/">Tous les jeux</a></li><li><a href="/fr/apps/">Apps</a></li><li><a href="/fr/apps/maker/">NumMaker</a></li><li><a href="/fr/apps/video/">NumVideo</a></li></ul></div>
+<div><p class="foot-h">Par calculatrice</p><ul><li><a href="/fr/calculatrices/n0110/">NumWorks N0110</a></li><li><a href="/fr/calculatrices/n0115/">NumWorks N0115</a></li><li><a href="/fr/calculatrices/n0120/">NumWorks N0120</a></li><li><a href="/fr/calculatrices/graph35e2/">Casio Graph 35+E II</a></li><li><a href="/fr/calculatrices/graph90e/">Casio Graph 90+E</a></li><li><a href="/fr/calculatrices/graphmathplus/">Casio Graph Math+</a></li><li><a href="/fr/calculatrices/fxcg50/">Casio fx-CG50</a></li><li><a href="/fr/calculatrices/fxcg100/">Casio fx-CG100</a></li><li><a href="/fr/calculatrices/fxcg10/">Casio fx-CG10</a></li><li><a href="/fr/calculatrices/fxcg20/">Casio fx-CG20</a></li><li><a href="/fr/calculatrices/ti84pce/">TI-84 Plus CE</a></li><li><a href="/fr/calculatrices/ti84pcepython/">TI-84 Plus CE Python</a></li><li><a href="/fr/calculatrices/ti83pce/">TI-83 Premium CE</a></li><li><a href="/fr/calculatrices/ti84evo/">TI-84 Evo</a></li><li><a href="/fr/calculatrices/tinspirecx/">TI-Nspire CX</a></li><li><a href="/fr/calculatrices/tinspirecxcas/">TI-Nspire CX CAS</a></li><li><a href="/fr/calculatrices/tinspirecx2/">TI-Nspire CX II</a></li><li><a href="/fr/calculatrices/tinspirecx2cas/">TI-Nspire CX II CAS</a></li></ul></div>
+<div><p class="foot-h">Guides</p><ul><li><a href="/fr/installer-des-jeux-sur-numworks/">Installer</a></li><li><a href="/fr/installer-un-fichier-nwa-sur-numworks/">Installer un fichier .nwa</a></li><li><a href="/fr/alternative-numstore/">NumGames ou NumStore</a></li><li><a href="/fr/mode-examen-numworks/">Mode examen</a></li><li><a href="/fr/a-propos/">À propos</a></li></ul></div>
+<div><p class="foot-h">Légal</p><ul><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/conditions/">Conditions d’utilisation</a></li><li><a href="/fr/sous-traitants/">Sous-traitants</a></li><li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/choix-confidentialite/">Choix de confidentialité</a></li></ul></div>
+</div><p class="wrap fine">NumGames est un projet de fans, sans lien avec NumWorks. NumWorks est une marque de NumWorks SAS. Les noms des jeux appartiennent à leurs propriétaires.</p></footer>
+</body>
+</html>

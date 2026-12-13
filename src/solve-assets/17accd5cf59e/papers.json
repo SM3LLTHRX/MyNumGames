@@ -1,0 +1,217 @@
+{
+  "about": "Full mock papers (sujets blancs) for NumSolve's web page, written by Num Games (not past papers). Each question has the NumSolve input that answers it and a piece of the engine's answer: apps/solve/web/test/papers.test.mjs runs every input through the engine and fails if the answer changes or the points don't add up. levels: the curriculum.json levels a paper is offered to (Mode libre sees them all). French only, like the exams.",
+  "papers": [
+    {
+      "id": "brevet-1", "exam": "brevet", "title": "Brevet blanc n° 1", "duration": "2 h", "points": 100, "levels": ["3e"],
+      "intro": "Calculatrice autorisée. Toutes les réponses doivent être justifiées : un résultat sans explication ne rapporte pas tous les points.",
+      "exercises": [
+        {"title": "Calculs", "points": 20, "text": "",
+         "questions": [
+           {"q": "Calculer A = 3/4 + 5/6 × 2/5. Donner le résultat sous forme d'une fraction irréductible.", "points": 4, "input": "3/4+5/6*2/5", "answer": "13/12",
+            "tip": "Écris l'étape de la multiplication avant l'addition : c'est elle qui montre que tu connais les priorités."},
+           {"q": "Calculer B = 2⁵ × 2³ / 2⁴.", "points": 3, "input": "2^5*2^3/2^4", "answer": "16",
+            "tip": "Écris B = 2⁵⁺³⁻⁴ = 2⁴ avant de donner 16."},
+           {"q": "Écrire C = √50 + √18 sous la forme a√2, avec a entier.", "points": 4, "input": "racine(50)+racine(18)", "answer": "8√2",
+            "tip": "Montre les décompositions √50 = 5√2 et √18 = 3√2."},
+           {"q": "Décomposer 360 en produit de facteurs premiers.", "points": 4, "input": "decomposer(360)", "answer": "2³ × 3² × 5",
+            "tip": "Présente les divisions successives par 2, puis 3, puis 5."},
+           {"q": "Un fleuriste a 84 roses et 36 tulipes. Il veut faire le plus grand nombre de bouquets identiques en utilisant toutes ses fleurs. Combien de bouquets peut-il faire ?", "points": 5, "input": "pgcd(84;36)", "answer": "= 12",
+            "tip": "Dis pourquoi c'est un PGCD (le nombre de bouquets divise 84 et 36, et on veut le plus grand), puis conclus par une phrase : 12 bouquets de 7 roses et 3 tulipes."}
+         ]},
+        {"title": "Géométrie", "points": 25, "text": "ABC est un triangle rectangle en A tel que AB = 6 cm et AC = 8 cm. M est le point de [AB] tel que AM = 4,5 cm ; la parallèle à (BC) passant par M coupe [AC] en N.",
+         "questions": [
+           {"q": "Calculer la longueur BC.", "points": 6, "input": "pythagore(6;8)", "answer": "= 10",
+            "tip": "Rédaction attendue : « Le triangle ABC est rectangle en A, donc d'après le théorème de Pythagore BC² = AB² + AC² », puis remplace, calcule et conclus avec l'unité : BC = 10 cm."},
+           {"q": "Calculer la longueur AN.", "points": 5, "input": "thales(AM=4,5;AB=6;AC=8)", "answer": "AN = 6",
+            "tip": "Cite les hypothèses du théorème de Thalès : M ∈ [AB], N ∈ [AC] et (MN) ∥ (BC). Écris les rapports égaux AM/AB = AN/AC avant de calculer."},
+           {"q": "Calculer la mesure de l'angle ABC, arrondie au degré.", "points": 5, "input": "trigo(adj=6;hyp=10)", "answer": "53,1301",
+            "tip": "Dans ABC rectangle en A, cos(ABC) = AB/BC (côté adjacent sur hypoténuse). Donne l'arrondi demandé : 53°."},
+           {"q": "Un triangle DEF vérifie DE = 5 cm, EF = 12 cm et DF = 13 cm. Est-il rectangle ?", "points": 4, "input": "reciproque_pythagore(5;12;13)", "answer": "rectangle",
+            "tip": "Calcule séparément DF² et DE² + EF² (le plus grand côté à part), constate l'égalité, puis cite la réciproque du théorème de Pythagore."},
+           {"q": "Calculer l'aire du triangle ABC.", "points": 5, "input": "aire(triangle;b=8;h=6)", "answer": "Aire = 24",
+            "tip": "Le triangle est rectangle en A : [AB] est une hauteur relative à [AC]. Donne l'unité : 24 cm²."}
+         ]},
+        {"title": "Calcul littéral et équations", "points": 20, "text": "",
+         "questions": [
+           {"q": "Développer et réduire D = (2x − 3)².", "points": 4, "input": "developper((2x-3)^2)", "answer": "4x² − 12x + 9",
+            "tip": "Utilise l'identité remarquable (a − b)² = a² − 2ab + b² en écrivant a = 2x et b = 3."},
+           {"q": "Factoriser E = x² − 9.", "points": 4, "input": "factoriser(x^2-9)", "answer": "(x − 3)(x + 3)",
+            "tip": "Reconnais a² − b² avec a = x et b = 3."},
+           {"q": "Résoudre l'équation 5x − 3 = 2x + 9.", "points": 4, "input": "5x-3=2x+9", "answer": "S = {4}",
+            "tip": "Une transformation par ligne, et vérifie : 5 × 4 − 3 = 17 = 2 × 4 + 9."},
+           {"q": "Résoudre l'équation (x − 3)(2x + 1) = 0.", "points": 4, "input": "(x-3)(2x+1)=0", "answer": "S = {−1/2 ; 3}",
+            "tip": "Cite la règle : un produit est nul si et seulement si l'un de ses facteurs est nul."},
+           {"q": "Résoudre l'inéquation 3x + 2 < 11.", "points": 4, "input": "3x+2<11", "answer": "]−∞ ; 3[",
+            "tip": "On divise par 3, qui est positif : le sens de l'inégalité ne change pas. Dis-le."}
+         ]},
+        {"title": "Statistiques et probabilités", "points": 15, "text": "Voici les notes obtenues par cinq élèves à un contrôle : 12 ; 15 ; 9 ; 14 ; 10.",
+         "questions": [
+           {"q": "Calculer la moyenne de ces notes.", "points": 5, "input": "stats(12;15;9;14;10)", "answer": "moyenne 12",
+            "tip": "Écris la somme des notes divisée par l'effectif : 60/5 = 12."},
+           {"q": "Déterminer la médiane et l'étendue de cette série.", "points": 5, "input": "stats(12;15;9;14;10)", "answer": "étendue 6",
+            "tip": "Range d'abord les notes dans l'ordre croissant ; la médiane est la 3ᵉ valeur sur 5."},
+           {"q": "Une urne contient 3 boules rouges et 5 boules vertes. On tire une boule au hasard. Quelle est la probabilité qu'elle soit rouge ?", "points": 5, "input": "3/(3+5)", "answer": "3/8",
+            "tip": "Situation d'équiprobabilité : nombre d'issues favorables sur nombre total d'issues."}
+         ]},
+        {"title": "Pourcentages et proportionnalité", "points": 20, "text": "",
+         "questions": [
+           {"q": "Le prix d'un casque passe de 80 € à 92 €. Calculer le pourcentage d'augmentation.", "points": 5, "input": "evolution(80;92)", "answer": "Hausse de 15 %",
+            "tip": "Taux = (valeur finale − valeur initiale) / valeur initiale, puis × 100."},
+           {"q": "Un article coûte 50 € hors taxes. La TVA est de 20 %. Calculer son prix TTC.", "points": 5, "input": "ttc(50;20)", "answer": "TTC = 60",
+            "tip": "Augmenter de 20 %, c'est multiplier par 1,2."},
+           {"q": "Une action augmente de 10 % puis baisse de 20 %. Quelle est son évolution globale ?", "points": 5, "input": "evolutions(10;-20)", "answer": "−12 %",
+            "tip": "Les coefficients multiplicateurs se multiplient : 1,1 × 0,8 = 0,88. Les pourcentages ne s'additionnent pas."},
+           {"q": "Sur une carte, 4 cm représentent 2 km. Quelle est l'échelle de la carte ?", "points": 5, "input": "echelle(4;200000)", "answer": "1/50 000",
+            "tip": "Convertis d'abord dans la même unité : 2 km = 200 000 cm."}
+         ]}
+      ]
+    },
+    {
+      "id": "brevet-2", "exam": "brevet", "title": "Brevet blanc n° 2", "duration": "2 h", "points": 100, "levels": ["3e"],
+      "intro": "Calculatrice autorisée. Toutes les réponses doivent être justifiées : un résultat sans explication ne rapporte pas tous les points.",
+      "exercises": [
+        {"title": "Arithmétique", "points": 20, "text": "",
+         "questions": [
+           {"q": "Le nombre 97 est-il premier ?", "points": 4, "input": "premier(97)", "answer": "97 est un nombre premier",
+            "tip": "Il suffit de tester les nombres premiers jusqu'à √97 ≈ 9,8 : 2, 3, 5 et 7."},
+           {"q": "Calculer le PGCD de 126 et 84.", "points": 5, "input": "pgcd(126;84)", "answer": "= 42",
+            "tip": "Présente l'algorithme d'Euclide ou les décompositions en facteurs premiers."},
+           {"q": "Deux bus partent ensemble à 8 h. L'un repasse toutes les 12 minutes, l'autre toutes les 18 minutes. Au bout de combien de minutes repartiront-ils ensemble pour la première fois ?", "points": 6, "input": "ppcm(12;18)", "answer": "= 36",
+            "tip": "C'est le plus petit multiple commun : explique-le, puis conclus avec l'heure (8 h 36)."},
+           {"q": "Calculer 2 × 10³ × 4 × 10⁻⁵ et donner l'écriture décimale.", "points": 5, "input": "2*10^3*4*10^-5", "answer": "0,08",
+            "tip": "Regroupe les nombres et les puissances de 10 : 8 × 10⁻² = 0,08."}
+         ]},
+        {"title": "Fonctions", "points": 20, "text": "On considère les fonctions f(x) = 3x − 2 et g(x) = x².",
+         "questions": [
+           {"q": "Calculer l'image de 4 par f.", "points": 4, "input": "3*4-2", "answer": "10",
+            "tip": "Écris f(4) = 3 × 4 − 2 = 10."},
+           {"q": "Déterminer l'antécédent de 7 par f.", "points": 5, "input": "3x-2=7", "answer": "S = {3}",
+            "tip": "Chercher un antécédent, c'est résoudre f(x) = 7."},
+           {"q": "Déterminer les antécédents de 16 par g.", "points": 5, "input": "x^2=16", "answer": "S = {−4 ; 4}",
+            "tip": "N'oublie pas la solution négative : (−4)² = 16."},
+           {"q": "Résoudre f(x) = g(x).", "points": 6, "input": "3x-2=x^2", "answer": "S = {1 ; 2}",
+            "tip": "Ramène tout d'un côté : x² − 3x + 2 = 0, puis factorise (x − 1)(x − 2)."}
+         ]},
+        {"title": "Géométrie dans l'espace", "points": 20, "text": "Les longueurs sont en centimètres.",
+         "questions": [
+           {"q": "Calculer le volume exact d'un cylindre de rayon 2 et de hauteur 5.", "points": 5, "input": "volume(cylindre;r=2;h=5)", "answer": "20π",
+            "tip": "V = π r² h ; donne la valeur exacte puis, si on te le demande, l'arrondi (≈ 62,8 cm³)."},
+           {"q": "Calculer le volume exact d'un cône de rayon 3 et de hauteur 4.", "points": 5, "input": "volume(cone;r=3;h=4)", "answer": "12π",
+            "tip": "V = (1/3) π r² h : n'oublie pas le tiers."},
+           {"q": "Calculer le volume exact d'une boule de rayon 3.", "points": 5, "input": "volume(sphere;r=3)", "answer": "36π",
+            "tip": "V = (4/3) π r³."},
+           {"q": "Calculer le périmètre exact d'un cercle de rayon 5.", "points": 5, "input": "perimetre(cercle;r=5)", "answer": "10π",
+            "tip": "P = 2 π r ; garde π dans la valeur exacte."}
+         ]},
+        {"title": "Problème", "points": 20, "text": "Au cinéma, 3 places adulte et 2 places enfant coûtent 41 €. 2 places adulte et 3 places enfant coûtent 39 €.",
+         "questions": [
+           {"q": "En notant x le prix d'une place adulte et y celui d'une place enfant, écrire un système et le résoudre.", "points": 10, "input": "3x+2y=41;2x+3y=39", "answer": "x = 9 ; y = 7",
+            "tip": "Dis ce que représentent x et y, écris le système, résous-le, puis réponds par une phrase : 9 € la place adulte, 7 € la place enfant."},
+           {"q": "Au marché, 3 kg de pommes coûtent 12 €. Combien coûtent 5 kg ?", "points": 5, "input": "proportion(3;12;5)", "answer": "20",
+            "tip": "Situation de proportionnalité : produit en croix ou prix au kilogramme (4 €)."},
+           {"q": "Un capital de 1 000 € est placé à 2 % par an. Écrire son montant après 10 ans comme un calcul, puis l'arrondir au centime.", "points": 5, "input": "1000*1,02^10", "answer": "1218,99",
+            "tip": "Chaque année on multiplie par 1,02 : 1 000 × 1,02¹⁰ ≈ 1 218,99 €."}
+         ]},
+        {"title": "Statistiques et probabilités", "points": 20, "text": "Voici le nombre de livres lus en un an par sept élèves : 2 ; 4 ; 4 ; 5 ; 7 ; 9 ; 12.",
+         "questions": [
+           {"q": "Déterminer la médiane et l'étendue de la série.", "points": 6, "input": "stats(2;4;4;5;7;9;12)", "answer": "médiane 5",
+            "tip": "La série est déjà rangée : la médiane est la 4ᵉ valeur sur 7."},
+           {"q": "Calculer la moyenne, arrondie au dixième.", "points": 6, "input": "stats(2;4;4;5;7;9;12)", "answer": "moyenne 43/7",
+            "tip": "43/7 ≈ 6,1 livres : donne l'arrondi demandé."},
+           {"q": "On lance un dé équilibré à six faces. Quelle est la probabilité d'obtenir un multiple de 3 ?", "points": 4, "input": "2/6", "answer": "1/3",
+            "tip": "Les issues favorables sont 3 et 6 : 2 issues sur 6."},
+           {"q": "La probabilité qu'il pleuve demain est 0,35. Quelle est la probabilité qu'il ne pleuve pas ?", "points": 4, "input": "1-0,35", "answer": "0,65",
+            "tip": "Événement contraire : p(non A) = 1 − p(A)."}
+         ]}
+      ]
+    },
+    {
+      "id": "bac-1", "exam": "bac", "title": "Bac blanc n° 1 (spécialité maths)", "duration": "4 h", "points": 20, "levels": ["tle-spe", "tle-comp"],
+      "intro": "Calculatrice autorisée en mode examen. Le sujet comporte quatre exercices indépendants.",
+      "exercises": [
+        {"title": "Fonction exponentielle", "points": 6, "text": "On considère la fonction f définie sur [0 ; +∞[ par f(x) = x e^(−x).",
+         "questions": [
+           {"q": "Calculer f'(x).", "points": 1.5, "input": "deriver(x*e^(-x))", "answer": "(1 − x) e^(−x)",
+            "tip": "Forme u × v avec u = x et v = e^(−x) ; factorise par e^(−x)."},
+           {"q": "Étudier les variations de f et donner son maximum.", "points": 1.5, "input": "etude(x*e^(-x))", "answer": "maximum local e^(−1) en x = 1",
+            "tip": "e^(−x) > 0 : f'(x) a le signe de 1 − x. Dresse le tableau de variations."},
+           {"q": "Déterminer la limite de f en +∞.", "points": 1, "input": "limite(x*e^(-x);inf)", "answer": "= 0",
+            "tip": "Croissances comparées : x/eˣ tend vers 0."},
+           {"q": "À l'aide d'une intégration par parties, déterminer une primitive de f.", "points": 1, "input": "primitive(x*e^(-x))", "answer": "(−x − 1) e^(−x)",
+            "tip": "Pose u = x et v' = e^(−x) ; écris la formule avant de l'appliquer."},
+           {"q": "Calculer I = ∫₀¹ f(x) dx.", "points": 1, "input": "integrale(x*e^(-x);0;1)", "answer": "1 − 2 e^(−1)",
+            "tip": "I = F(1) − F(0) ; donne la valeur exacte puis une valeur approchée."}
+         ]},
+        {"title": "Suites", "points": 5, "text": "On considère la suite (uₙ) définie par u₀ = 2 et, pour tout entier n, uₙ₊₁ = 0,5 uₙ + 3.",
+         "questions": [
+           {"q": "Calculer u₅.", "points": 2, "input": "recurrence(u0=2;u(n+1)=0,5u(n)+3;n=5)", "answer": "u5 = 5,875",
+            "tip": "Calcule les termes un par un, ou utilise la forme explicite de la question suivante."},
+           {"q": "On pose vₙ = uₙ − 6. Montrer que (vₙ) est géométrique et en déduire uₙ en fonction de n.", "points": 1.5, "input": "recurrence(u0=2;u(n+1)=0,5u(n)+3;n=5)", "answer": "u(n) = 6 − 4 × 0,5^n",
+            "tip": "Calcule vₙ₊₁ = uₙ₊₁ − 6 = 0,5uₙ − 3 = 0,5vₙ : raison 0,5, premier terme v₀ = −4."},
+           {"q": "Déterminer la limite de (uₙ).", "points": 1.5, "input": "recurrence(u0=2;u(n+1)=0,5u(n)+3;n=5)", "answer": "limite 6",
+            "tip": "−1 < 0,5 < 1 donc 0,5ⁿ tend vers 0 : dis-le avant de conclure."}
+         ]},
+        {"title": "Probabilités", "points": 5, "text": "Dans un lycée, 30 % des élèves pratiquent un sport en club. On interroge 10 élèves au hasard ; X compte ceux qui pratiquent un sport en club (on assimile ce choix à des tirages avec remise).",
+         "questions": [
+           {"q": "Calculer P(X = 4).", "points": 1.5, "input": "binomiale(10;0,3;4)", "answer": "0,200120949",
+            "tip": "Justifie la loi binomiale B(10 ; 0,3) : 10 épreuves identiques et indépendantes à deux issues."},
+           {"q": "Calculer la probabilité qu'au moins deux élèves pratiquent un sport en club.", "points": 1.5, "input": "binomiale_sup(10;0,3;2)", "answer": "0,8506916541",
+            "tip": "P(X ≥ 2) = 1 − P(X ≤ 1) ; arrondis au millième si l'énoncé le demande."},
+           {"q": "Parmi les sportifs, 60 % ont un bon sommeil ; parmi les autres, 20 %. On choisit un élève au hasard : calculer la probabilité qu'il ait un bon sommeil.", "points": 2, "input": "arbre(p(A)=0,3;pA(B)=0,6;pnonA(B)=0,2)", "answer": "P(B) = 0,32",
+            "tip": "Fais l'arbre, puis la formule des probabilités totales : P(B) = 0,3 × 0,6 + 0,7 × 0,2."}
+         ]},
+        {"title": "Logarithme et exponentielle", "points": 4, "text": "",
+         "questions": [
+           {"q": "Résoudre dans ]0 ; +∞[ l'inéquation ln(x) > 1.", "points": 1, "input": "ln(x)>1", "answer": "]e ; +∞[",
+            "tip": "La fonction exponentielle est strictement croissante : ln(x) > 1 ⇔ x > e."},
+           {"q": "Résoudre l'équation e^(2x) = 3.", "points": 1, "input": "e^(2x)=3", "answer": "ln(3)/2",
+            "tip": "Applique ln aux deux membres : 2x = ln 3."},
+           {"q": "Calculer la dérivée de g(x) = ln(x² + 1).", "points": 1, "input": "deriver(ln(x^2+1))", "answer": "2x/(x² + 1)",
+            "tip": "(ln u)' = u'/u avec u(x) = x² + 1 > 0."},
+           {"q": "Donner l'équation de la tangente à la courbe de h(x) = x² au point d'abscisse 1.", "points": 1, "input": "tangente(x^2;1)", "answer": "y = 2x − 1",
+            "tip": "y = h'(1)(x − 1) + h(1) : calcule h(1) et h'(1) d'abord."}
+         ]}
+      ]
+    },
+    {
+      "id": "bac-2", "exam": "bac", "title": "Bac blanc n° 2 (spécialité maths)", "duration": "4 h", "points": 20, "levels": ["tle-spe", "tle-comp"],
+      "intro": "Calculatrice autorisée en mode examen. Le sujet comporte quatre exercices indépendants.",
+      "exercises": [
+        {"title": "Géométrie dans l'espace", "points": 5, "text": "Dans un repère orthonormé de l'espace, on considère A(1 ; 0 ; 0), B(0 ; 1 ; 0) et C(0 ; 0 ; 1).",
+         "questions": [
+           {"q": "Déterminer une équation cartésienne du plan (ABC).", "points": 2, "input": "plan(A(1;0;0);B(0;1;0);C(0;0;1))", "answer": "x + y + z − 1 = 0",
+            "tip": "Trouve un vecteur normal n orthogonal à AB et AC, puis utilise un point du plan."},
+           {"q": "Calculer la distance entre les points D(1 ; 2 ; 3) et E(4 ; 6 ; 3).", "points": 1, "input": "distance(A(1;2;3);B(4;6;3))", "answer": "AB = 5",
+            "tip": "DE = √((x_E − x_D)² + (y_E − y_D)² + (z_E − z_D)²)."},
+           {"q": "Les vecteurs u(1 ; 2 ; 3) et v(2 ; −1 ; 0) sont-ils orthogonaux ?", "points": 2, "input": "scalaire((1;2;3);(2;-1;0))", "answer": "u·v = 0",
+            "tip": "Calcule le produit scalaire et conclus : nul, donc orthogonaux."}
+         ]},
+        {"title": "Équations différentielles", "points": 5, "text": "",
+         "questions": [
+           {"q": "Résoudre y' = 2y avec y(0) = 3.", "points": 2, "input": "equadiff(y'=2y;y(0)=3)", "answer": "y(x) = 3 e^(2x)",
+            "tip": "Les solutions de y' = ay sont x ↦ C e^(ax) ; la condition initiale donne C."},
+           {"q": "Résoudre y' = 3y + x avec y(0) = 0.", "points": 3, "input": "equadiff(y' = 3y + x ; y(0) = 0)", "answer": "e^(3x)/9",
+            "tip": "Cherche une solution particulière affine y = ax + b, ajoute les solutions de y' = 3y, puis utilise y(0) = 0."}
+         ]},
+        {"title": "Étude de fonctions", "points": 5, "text": "",
+         "questions": [
+           {"q": "Étudier les variations de f(x) = x³ − 3x sur ℝ.", "points": 2, "input": "variations(x^3-3x)", "answer": "maximum local 2 en x = −1",
+            "tip": "f'(x) = 3(x − 1)(x + 1) : étudie son signe dans un tableau."},
+           {"q": "Étudier le signe de x² − 5x + 6.", "points": 1.5, "input": "signe(x^2-5x+6)", "answer": "négative sur ]2 ; 3[",
+            "tip": "Racines 2 et 3, a = 1 > 0 : positif à l'extérieur des racines."},
+           {"q": "Déterminer la limite en +∞ de (2x + 1)/(x − 3).", "points": 1.5, "input": "limite((2x+1)/(x-3);inf)", "answer": "= 2",
+            "tip": "Factorise par x au numérateur et au dénominateur."}
+         ]},
+        {"title": "Probabilités et dénombrement", "points": 5, "text": "",
+         "questions": [
+           {"q": "X prend les valeurs 0, 1 et 2 avec les probabilités 1/4, 1/2 et 1/4. Calculer E(X) et V(X).", "points": 2, "input": "esperance((0;1;2);(1/4;1/2;1/4))", "answer": "E(X) = 1",
+            "tip": "E(X) = Σ xᵢ pᵢ ; V(X) = Σ pᵢ (xᵢ − E(X))²."},
+           {"q": "Y suit la loi normale de moyenne 100 et d'écart type 15. Calculer P(85 ≤ Y ≤ 115).", "points": 1.5, "input": "normale(100;15;85;115)", "answer": "0,6827",
+            "tip": "C'est l'intervalle [μ − σ ; μ + σ] : environ 68 %."},
+           {"q": "De combien de façons peut-on choisir 2 délégués parmi 5 candidats ?", "points": 1.5, "input": "combinaison(5;2)", "answer": "= 10",
+            "tip": "L'ordre ne compte pas : c'est une combinaison C(5 ; 2)."}
+         ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NumVideo | Application vidéo pour NumWorks</title>
+<meta name="description" content="Découpe une vidéo dans ton navigateur et crée une application NumWorks avec ton extrait intégré.">
+<link rel="canonical" href="https://mynumgames.com/fr/apps/video/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="alternate" hreflang="en" href="https://mynumgames.com/apps/video/"><link rel="alternate" hreflang="fr" href="https://mynumgames.com/fr/apps/video/"><link rel="alternate" hreflang="x-default" href="https://mynumgames.com/apps/video/">
+<meta property="og:site_name" content="NumGames">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NumVideo | Application vidéo pour NumWorks">
+<meta property="og:description" content="Découpe une vidéo dans ton navigateur et crée une application NumWorks avec ton extrait intégré.">
+<meta property="og:url" content="https://mynumgames.com/fr/apps/video/">
+<meta property="og:image" content="https://mynumgames.com/video-assets/4b9334fae370/demo.png">
+<meta property="og:image:width" content="320">
+<meta property="og:image:height" content="240">
+<meta property="og:image:alt" content="NumVideo">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2224">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/handjet-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/site.css?v=848b65bf15">
+<link rel="stylesheet" href="/website/social/links.css">
+<link rel="stylesheet" href="/video-assets/4b9334fae370/video.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap top-in">
+<a class="logo" href="/fr/" aria-label="NumGames"><img src="/favicon.svg" width="26" height="31" alt=""><span>NUM<b>GAMES</b></span></a>
+<nav class="nav" aria-label="Main"><a href="/fr/?view=games">Jeux</a><a href="/fr/apps/" aria-current="page">Apps</a><a href="/fr/?view=calc">Ma calculatrice</a><a href="/fr/?view=calculators">Calculatrices</a><a href="/fr/?view=help">Aide</a></nav>
+<a class="lang" href="/apps/video/" hreflang="en" lang="en" title="Read in English">English</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="nv" data-numvideo data-assets="/video-assets/4b9334fae370/">
+  <p class="nv-back"><a href="/fr/apps/">Apps</a> <span aria-hidden="true">/</span> NumVideo</p>
+  <section class="nv-hero"><h1>Crée une vidéo pour ta NumWorks</h1><p class="lead">Choisis une vidéo, découpe un extrait et envoie l’application avec ta vidéo intégrée directement sur ta calculatrice, en USB.</p></section>
+  <div class="nv-workspace">
+    <div class="nv-editor">
+      <section class="nv-panel" aria-labelledby="nv-source-title">
+        <h2 id="nv-source-title">Choisis ta vidéo</h2>
+        <p class="note">Formats conseillés : MP4 et WebM. Jusqu’à 150 Mio.</p>
+        <div class="nv-drop" id="nv-drop">
+          <label class="btn nv-file" for="nv-file">Choisir un fichier<input id="nv-file" type="file" accept="video/*,.mp4,.webm,.mov"></label>
+          <span>ou dépose une vidéo ici</span>
+        </div>
+        <form class="nv-url" id="nv-link-form">
+          <label for="nv-url">Lien direct vers la vidéo</label>
+          <div class="nv-inline">
+            <input type="url" id="nv-url" placeholder="https://exemple.fr/video.mp4" autocomplete="off" required aria-describedby="nv-link-tip">
+            <button type="submit" class="btn btn-2">Ouvrir le lien</button>
+          </div>
+          <p class="note" id="nv-link-tip">Utilise un lien HTTPS vers un fichier vidéo accessible au navigateur. Pour une page vidéo, choisis le fichier enregistré.</p>
+        </form>
+        <div class="nv-source-actions">
+          <button type="button" class="nv-text-button" id="nv-demo">Essayer un exemple</button>
+          <button type="button" class="nv-text-button" id="nv-source-cancel" hidden>Annuler</button>
+        </div>
+        <p class="note">Les fichiers locaux et la conversion restent dans ton navigateur.</p>
+        <p id="nv-source-status" class="nv-status" role="status"></p>
+        <p id="nv-source-error" class="nv-error" role="alert" hidden></p>
+        <noscript><p class="nv-error">Active JavaScript pour convertir une vidéo dans ce navigateur.</p></noscript>
+      </section>
+
+      <section class="nv-panel" id="nv-settings" aria-labelledby="nv-trim-title" hidden>
+        <h2 id="nv-trim-title">Découpe et cadrage</h2>
+        <p class="note">Choisis jusqu’à 30 secondes. Pour gagner de la place, utilise Compact ou raccourcis l’extrait.</p>
+        <form id="nv-build-form">
+          <fieldset id="nv-fields">
+            <div class="nv-settings-grid">
+              <label>Début (secondes)<input id="nv-start" type="number" min="0" step="0.001" required></label>
+              <label>Fin (secondes)<input id="nv-end" type="number" min="0" step="0.001" required></label>
+              <button type="button" class="nv-text-button nv-mark" id="nv-mark-start">Prendre le temps actuel comme début</button>
+              <button type="button" class="nv-text-button nv-mark" id="nv-mark-end">Prendre le temps actuel comme fin</button>
+              <label>Préréglage<select id="nv-preset"><option value="standard">Standard · 10 i/s</option><option value="compact">Compact · 8 i/s</option><option value="smooth">Fluide · 15 i/s</option></select></label>
+              <label>Cadrage<select id="nv-fit"><option value="fit">Ajuster · image entière</option><option value="fill">Remplir · rogner les bords</option></select></label>
+              <label>Taille maximale de l’extrait<select id="nv-budget"><option value="524288">512 KiB</option><option value="1048576" selected>1 MiB</option><option value="2097152">2 MiB</option><option value="4194304">4 MiB</option></select></label>
+            </div>
+            <button class="btn nv-build" type="submit">Créer l’extrait pour NumWorks</button>
+          </fieldset>
+          <div id="nv-build-progress" class="nv-build-progress" hidden>
+            <progress id="nv-progress" aria-label="Créer l’extrait pour NumWorks"></progress>
+            <button type="button" class="btn btn-2" id="nv-build-cancel">Annuler</button>
+          </div>
+          <p id="nv-build-status" class="nv-status" role="status"></p>
+          <p id="nv-build-error" class="nv-error" role="alert" hidden></p>
+        </form>
+      </section>
+    </div>
+
+    <aside class="nv-output" aria-labelledby="nv-screen-title">
+      <h2 id="nv-screen-title">Aperçu sur la calculatrice</h2>
+      <div class="nv-calc">
+        <div class="nv-lcd">
+          <img id="nv-poster" src="/video-assets/4b9334fae370/demo.png" width="320" height="240" alt="">
+          <video id="nv-video" preload="auto" playsinline controls aria-label="Vidéo source" hidden></video>
+          <canvas id="nv-canvas" width="320" height="240" aria-label="Aperçu de l’extrait sur la calculatrice" role="img" hidden></canvas>
+        </div>
+        <div class="nv-calc-mark" aria-hidden="true">NUM<span>VIDEO</span></div>
+      </div>
+      <p class="note" id="nv-preview-caption">Choisis une vidéo pour l’afficher ici.</p>
+      <div class="nv-preview-controls" id="nv-preview-controls" hidden>
+        <button type="button" class="nv-text-button" id="nv-view">Source</button>
+        <button type="button" class="nv-text-button" id="nv-play">Lire l’aperçu</button>
+        <input id="nv-scrub" type="range" min="0" max="0" value="0" aria-label="Aperçu de l’extrait sur la calculatrice">
+      </div>
+      <section id="nv-result" class="nv-panel nv-result" aria-labelledby="nv-install-title" hidden>
+        <h2 id="nv-install-title" tabindex="-1">Installe sur ta calculatrice</h2>
+        <p class="note" id="nv-result-stats"></p>
+        <ol id="nv-install-steps"><li>Branche ta calculatrice à cet ordinateur avec son câble USB.</li><li>Appuie sur Envoyer sur ma calculatrice et choisis-la dans la fenêtre du navigateur. Laisse le câble branché jusqu’à « terminé ».</li><li>Ouvre NumVideo depuis l’écran d’accueil de ta calculatrice.</li></ol>
+        <button type="button" class="btn" id="nv-send">Envoyer sur ma calculatrice</button>
+        <progress id="nv-send-progress" max="100" value="0" hidden></progress>
+        <p class="note" id="nv-send-status" role="status"></p>
+        <p class="note" id="nv-send-error" role="alert" hidden></p>
+        <p class="note">Le logiciel de la calculatrice doit prendre en charge les apps externes. L’espace disponible varie. Une réinitialisation peut supprimer les apps installées.</p>
+      </section>
+    </aside>
+  </div>
+</div>
+<script type="module" src="/video-assets/4b9334fae370/app.mjs"></script>
+<p class="ctas"><a class="btn btn-2" href="/fr/?view=help&amp;lang=fr&amp;pip=1&amp;pip_page=app&amp;pip_app=video">Obtenir de l’aide</a></p>
+</main>
+<section class="contact-band" aria-labelledby="contact-h"><div class="wrap contact-in"><div><h2 id="contact-h">Une question ? Un partenariat ? La presse ?</h2><p>Écris-nous à cette adresse :</p></div><a class="contact-mail" href="mailto:mynumgames@gmail.com">mynumgames@gmail.com</a></div></section>
+<footer class="foot"><div class="wrap foot-in">
+<div><p class="logo-t">NUM<b>GAMES</b></p><p>Des jeux gratuits pour NumWorks, Casio et TI.</p><p class="foot-contact"><span class="foot-h">Nous contacter</span>Questions, partenariats, presse : <a href="mailto:mynumgames@gmail.com">mynumgames@gmail.com</a></p><div class="ng-social ng-social--footer" data-no-tr>
+    <div><p class="ng-social-title">Suis NumGames</p></div>
+    <div class="ng-social-links" role="group" aria-label="Suis NumGames"><a href="https://www.youtube.com/@mynumgames" target="_blank" rel="noopener noreferrer">YouTube<span aria-hidden="true">↗</span></a><a href="https://www.tiktok.com/@numgames2" target="_blank" rel="noopener noreferrer">TikTok<span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/mynumgames/" target="_blank" rel="noopener noreferrer">Instagram<span aria-hidden="true">↗</span></a></div>
+  </div></div>
+<div><p class="foot-h">Jeux</p><ul><li><a href="/fr/jeux/">Tous les jeux</a></li><li><a href="/fr/apps/">Apps</a></li><li><a href="/fr/apps/maker/">NumMaker</a></li><li><a href="/fr/apps/video/">NumVideo</a></li></ul></div>
+<div><p class="foot-h">Par calculatrice</p><ul><li><a href="/fr/calculatrices/n0110/">NumWorks N0110</a></li><li><a href="/fr/calculatrices/n0115/">NumWorks N0115</a></li><li><a href="/fr/calculatrices/n0120/">NumWorks N0120</a></li><li><a href="/fr/calculatrices/graph35e2/">Casio Graph 35+E II</a></li><li><a href="/fr/calculatrices/graph90e/">Casio Graph 90+E</a></li><li><a href="/fr/calculatrices/graphmathplus/">Casio Graph Math+</a></li><li><a href="/fr/calculatrices/fxcg50/">Casio fx-CG50</a></li><li><a href="/fr/calculatrices/fxcg100/">Casio fx-CG100</a></li><li><a href="/fr/calculatrices/fxcg10/">Casio fx-CG10</a></li><li><a href="/fr/calculatrices/fxcg20/">Casio fx-CG20</a></li><li><a href="/fr/calculatrices/ti84pce/">TI-84 Plus CE</a></li><li><a href="/fr/calculatrices/ti84pcepython/">TI-84 Plus CE Python</a></li><li><a href="/fr/calculatrices/ti83pce/">TI-83 Premium CE</a></li><li><a href="/fr/calculatrices/ti84evo/">TI-84 Evo</a></li><li><a href="/fr/calculatrices/tinspirecx/">TI-Nspire CX</a></li><li><a href="/fr/calculatrices/tinspirecxcas/">TI-Nspire CX CAS</a></li><li><a href="/fr/calculatrices/tinspirecx2/">TI-Nspire CX II</a></li><li><a href="/fr/calculatrices/tinspirecx2cas/">TI-Nspire CX II CAS</a></li></ul></div>
+<div><p class="foot-h">Guides</p><ul><li><a href="/fr/installer-des-jeux-sur-numworks/">Installer</a></li><li><a href="/fr/installer-un-fichier-nwa-sur-numworks/">Installer un fichier .nwa</a></li><li><a href="/fr/alternative-numstore/">NumGames ou NumStore</a></li><li><a href="/fr/mode-examen-numworks/">Mode examen</a></li><li><a href="/fr/a-propos/">À propos</a></li></ul></div>
+<div><p class="foot-h">Légal</p><ul><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/conditions/">Conditions d’utilisation</a></li><li><a href="/fr/sous-traitants/">Sous-traitants</a></li><li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/choix-confidentialite/">Choix de confidentialité</a></li></ul></div>
+</div><p class="wrap fine">NumGames est un projet de fans, sans lien avec NumWorks. NumWorks est une marque de NumWorks SAS. Les noms des jeux appartiennent à leurs propriétaires.</p></footer>
+</body>
+</html>
